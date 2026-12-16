@@ -21,7 +21,7 @@ export function TimelineView({
   onSelect,
 }: TimelineViewProps) {
   return (
-    <div className="flex flex-col gap-2.5 sm:gap-3">
+    <div className="flex flex-col gap-1.5 sm:gap-2">
       {movies.map((movie) => {
         const watched = isWatched(movie);
 
@@ -29,33 +29,53 @@ export function TimelineView({
           <article
             key={movie.id}
             onClick={() => onSelect(movie)}
-            className={`group flex cursor-pointer items-center gap-3 rounded-xl border p-2.5 transition sm:gap-4 sm:rounded-2xl sm:p-4 ${
+            className={`group flex cursor-pointer items-center gap-2.5 rounded-lg border px-2.5 py-1.5 transition sm:gap-3 sm:rounded-xl sm:px-3.5 sm:py-2 ${
               watched
                 ? 'border-emerald-500/30 bg-neutral-900/50 hover:border-emerald-400/50'
                 : 'border-neutral-800/90 bg-neutral-900/70 hover:border-amber-500/40 hover:bg-neutral-900'
             }`}
           >
-            <div className="w-14 shrink-0 overflow-hidden rounded-lg border border-neutral-800 aspect-[2/3] sm:w-20">
+            <div className="w-9 shrink-0 overflow-hidden rounded border border-neutral-800 aspect-[2/3] sm:w-11 sm:rounded-md">
               <PosterImage movie={movie} size="w342" compact />
             </div>
 
             <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center gap-1 sm:gap-1.5">
+              <div className="flex items-center gap-1.5">
+                <h3 className="truncate text-xs font-semibold text-neutral-100 group-hover:text-amber-300 sm:text-sm">
+                  {movie.title}
+                </h3>
+                <span className="shrink-0 text-[11px] text-neutral-500 tabular-nums">
+                  {movie.release_year}
+                </span>
+                {typeof movie.imdb_rating === 'number' && (
+                  <span className="ml-auto inline-flex shrink-0 items-center gap-0.5 rounded border border-amber-400/35 bg-neutral-950 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 tabular-nums">
+                    <Star className="h-2.5 w-2.5 fill-amber-400 text-amber-400" />
+                    <span>{movie.imdb_rating.toFixed(1)}</span>
+                  </span>
+                )}
+              </div>
+
+              <div className="mt-0.5 flex flex-wrap items-center gap-1 text-[11px] text-neutral-400">
+                <span className="max-w-[140px] truncate sm:max-w-xs">
+                  {movie.directors.join(', ')}
+                </span>
+
                 {movie.awards.map((aw, idx) => {
                   const fest = FESTIVALS[aw.festival];
                   const active = aw.festival === selectedCollection;
                   return (
                     <span
                       key={`${aw.festival}-${aw.ceremony_year}-${idx}`}
-                      className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold sm:px-2.5 sm:text-[11px] ${
+                      title={`${aw.ceremony_year} ${fest.name} · ${aw.category}`}
+                      className={`inline-flex items-center gap-0.5 rounded-full border px-1.5 py-0 text-[10px] font-semibold leading-4 sm:px-2 ${
                         active
                           ? 'border-amber-300 bg-amber-400 text-neutral-950'
                           : 'border-amber-400/30 bg-amber-500/10 text-amber-300'
                       }`}
                     >
-                      <FestivalIcon festival={aw.festival} className="h-2.5 w-2.5 sm:h-3 sm:w-3" />
+                      <FestivalIcon festival={aw.festival} className="h-2.5 w-2.5 shrink-0" />
                       <span>
-                        {aw.ceremony_year} {fest.shortName} · {aw.category}
+                        {aw.ceremony_year} {fest.shortName}
                       </span>
                     </span>
                   );
@@ -68,13 +88,13 @@ export function TimelineView({
                   return (
                     <span
                       key={`${rec.list}-${idx}`}
-                      className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold sm:px-2.5 sm:text-[11px] ${
+                      className={`inline-flex items-center gap-0.5 rounded-full border px-1.5 py-0 text-[10px] font-semibold leading-4 sm:px-2 ${
                         active
                           ? 'border-cyan-300 bg-cyan-400 text-neutral-950'
                           : meta.badgeClass
                       }`}
                     >
-                      <Sparkles className="h-2.5 w-2.5 sm:h-3 sm:w-3" />
+                      <Sparkles className="h-2.5 w-2.5 shrink-0" />
                       <span>
                         {rankPrefix}
                         {meta.shortName}
@@ -82,27 +102,7 @@ export function TimelineView({
                     </span>
                   );
                 })}
-                {typeof movie.imdb_rating === 'number' && (
-                  <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/35 bg-neutral-950 px-2 py-0.5 text-[10px] font-bold text-amber-300 tabular-nums sm:text-[11px]">
-                    <Star className="h-2.5 w-2.5 fill-amber-400 text-amber-400 sm:h-3 sm:w-3" />
-                    <span>IMDb {movie.imdb_rating.toFixed(1)}</span>
-                  </span>
-                )}
               </div>
-
-              <h3 className="mt-1 truncate text-sm font-semibold text-neutral-100 group-hover:text-amber-300 sm:mt-1.5 sm:text-lg">
-                {movie.title}
-              </h3>
-              <p className="mt-0.5 truncate text-[11px] text-neutral-400 sm:text-sm">
-                {movie.original_title} ({movie.release_year}) ·{' '}
-                {movie.directors.join(', ')}
-              </p>
-
-              {movie.overview && (
-                <p className="mt-1 line-clamp-1 text-[11px] text-neutral-500 sm:mt-1.5 sm:line-clamp-2 sm:text-xs">
-                  {movie.overview}
-                </p>
-              )}
             </div>
 
             <button
@@ -112,13 +112,13 @@ export function TimelineView({
                 onToggleWatched(movie);
               }}
               aria-label={watched ? '관람 완료 취소' : '관람 완료로 표시'}
-              className={`flex shrink-0 items-center gap-1.5 rounded-xl border px-2.5 py-2 text-xs font-semibold transition sm:px-3 ${
+              className={`flex h-8 w-8 shrink-0 items-center justify-center gap-1 rounded-lg border text-xs font-semibold transition sm:h-auto sm:w-auto sm:px-2.5 sm:py-1.5 ${
                 watched
                   ? 'border-emerald-400/40 bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30'
                   : 'border-neutral-700 bg-neutral-800 text-neutral-300 hover:border-amber-400/60 hover:text-amber-200'
               }`}
             >
-              <Check className="h-4 w-4" />
+              <Check className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">
                 {watched ? '관람완료' : '봤어요'}
               </span>

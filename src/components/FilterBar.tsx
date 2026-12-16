@@ -213,32 +213,34 @@ export function FilterBar({
               <option value="title_asc">제목순</option>
             </select>
 
-            <div className="flex items-center rounded-xl border border-neutral-800 bg-neutral-900 p-0.5 sm:p-1">
+            <div className="flex items-center rounded-xl border border-neutral-800 bg-neutral-900 p-1">
               <button
                 type="button"
                 onClick={() => onViewModeChange('grid')}
-                className={`rounded-lg p-1 transition sm:p-1.5 ${
+                className={`inline-flex min-h-[32px] items-center justify-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-medium transition sm:min-h-0 sm:p-1.5 ${
                   viewMode === 'grid'
                     ? 'bg-neutral-800 text-amber-300'
-                    : 'text-neutral-500 hover:text-neutral-200'
+                    : 'text-neutral-400 hover:text-neutral-200'
                 }`}
                 title="포스터 그리드 보기"
                 aria-label="포스터 그리드 보기"
               >
-                <LayoutGrid className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                <LayoutGrid className="h-4 w-4 shrink-0" />
+                <span className="sm:hidden">그리드</span>
               </button>
               <button
                 type="button"
                 onClick={() => onViewModeChange('timeline')}
-                className={`rounded-lg p-1 transition sm:p-1.5 ${
+                className={`inline-flex min-h-[32px] items-center justify-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-medium transition sm:min-h-0 sm:p-1.5 ${
                   viewMode === 'timeline'
                     ? 'bg-neutral-800 text-amber-300'
-                    : 'text-neutral-500 hover:text-neutral-200'
+                    : 'text-neutral-400 hover:text-neutral-200'
                 }`}
                 title="리스트 보기"
                 aria-label="리스트 보기"
               >
-                <List className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                <List className="h-4 w-4 shrink-0" />
+                <span className="sm:hidden">리스트</span>
               </button>
             </div>
 

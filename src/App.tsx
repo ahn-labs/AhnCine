@@ -64,7 +64,9 @@ export function App() {
   const [selectedDecade, setSelectedDecade] = useState<DecadeFilter>('all');
   const [watchedFilter, setWatchedFilter] = useState<WatchedFilter>('all');
   const [sortBy, setSortBy] = useState<SortOption>('ceremony_desc');
-  const [viewMode, setViewMode] = useState<ViewMode>('grid');
+  const [viewMode, setViewMode] = useState<ViewMode>(() =>
+    typeof window !== 'undefined' && window.innerWidth < 640 ? 'timeline' : 'grid'
+  );
   const [selectedMovieId, setSelectedMovieId] = useState<string | null>(() => {
     const params = new URLSearchParams(window.location.search);
     return params.get('movie');
