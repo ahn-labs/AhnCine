@@ -34,7 +34,14 @@ export type DirectorId =
   | 'ridley_scott'
   | 'denis_villeneuve'
   | 'guillermo_del_toro'
-  | 'lars_von_trier';
+  | 'lars_von_trier'
+  | 'ang_lee'
+  | 'hirokazu_koreeda'
+  | 'shohei_imamura'
+  | 'wes_anderson'
+  | 'robert_zemeckis'
+  | 'dardenne_brothers'
+  | 'ken_loach';
 
 export type CollectionFilter = 'all' | FestivalId | ListId;
 

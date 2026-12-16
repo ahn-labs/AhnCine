@@ -29,6 +29,13 @@ export const DIRECTOR_ORDER: DirectorId[] = [
   'denis_villeneuve',
   'guillermo_del_toro',
   'lars_von_trier',
+  'ang_lee',
+  'hirokazu_koreeda',
+  'shohei_imamura',
+  'wes_anderson',
+  'robert_zemeckis',
+  'dardenne_brothers',
+  'ken_loach',
 ];
 
 export const DIRECTORS_META: Record<DirectorId, DirectorMeta> = {
@@ -53,4 +60,11 @@ export const DIRECTORS_META: Record<DirectorId, DirectorMeta> = {
   denis_villeneuve: { id: 'denis_villeneuve', name: '드니 빌뇌브', nameEn: 'Denis Villeneuve', personIds: [137427] },
   guillermo_del_toro: { id: 'guillermo_del_toro', name: '기예르모 델 토로', nameEn: 'Guillermo del Toro', personIds: [10828] },
   lars_von_trier: { id: 'lars_von_trier', name: '라스 폰 트리에', nameEn: 'Lars von Trier', personIds: [42] },
+  ang_lee: { id: 'ang_lee', name: '이안', nameEn: 'Ang Lee', personIds: [1614] },
+  hirokazu_koreeda: { id: 'hirokazu_koreeda', name: '고레에다 히로카즈', nameEn: 'Hirokazu Kore-eda', personIds: [25645] },
+  shohei_imamura: { id: 'shohei_imamura', name: '이마무라 쇼헤이', nameEn: 'Shōhei Imamura', personIds: [20025] },
+  wes_anderson: { id: 'wes_anderson', name: '웨스 앤더슨', nameEn: 'Wes Anderson', personIds: [5655] },
+  robert_zemeckis: { id: 'robert_zemeckis', name: '로버트 저메키스', nameEn: 'Robert Zemeckis', personIds: [24] },
+  dardenne_brothers: { id: 'dardenne_brothers', name: '다르덴 형제', nameEn: 'Jean-Pierre & Luc Dardenne', personIds: [56209, 45138] },
+  ken_loach: { id: 'ken_loach', name: '켄 로치', nameEn: 'Ken Loach', personIds: [15488] },
 };

@@ -235,6 +235,37 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 1591675,
+    "id": "1591675",
+    "imdb_id": "tt39094466",
+    "imdb_rating": 7.6,
+    "imdb_votes": 1564,
+    "title": "룩백",
+    "original_title": "ルックバック",
+    "release_year": 2026,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/mAfcD0lspaNlZDRrzT0fdWS5C01.jpg",
+    "backdrop_path": "/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
+    "overview": "학교 신문에서 네컷 만화를 그리는 자신만만한 소녀 ‘후지노’와 그를 동경하지만 세상 밖이 두려워 방 안에 틀어박힌 외톨이 ‘쿄모토’. “너는 왜 만화를 그리는 거야?” 만화가 세상의 전부였던 그 시절, 두 소녀의 사계절이 눈부신 색깔로 채워지기 시작한다.",
+    "runtime": 101,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 1511780,
     "id": "1511780",
     "title": "마리가 뭐 어때서",
@@ -303,6 +334,38 @@
     "genres": [
       "음악",
       "다큐멘터리"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 1553969,
+    "id": "1553969",
+    "imdb_id": "tt38551209",
+    "imdb_rating": 5.9,
+    "imdb_votes": 1523,
+    "title": "상자 속의 양",
+    "original_title": "箱の中の羊",
+    "release_year": 2026,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/s6rXbKa97PTO2zVJyuAtccJKv1z.jpg",
+    "backdrop_path": "/amb1K8scReOvlUjRAyntKoZ7MLJ.jpg",
+    "overview": "나 7세. 휴머노이드 로봇. 어느 날, 엄마 아빠가 생겼다. 7세 설정으로 태어난 나는 나와 똑같이 생긴 아이를 사고로 잃은 집에 입양되어 행복한 나날을 보내는 중이다. 엄마라 부르는 여자, 아저씨라 부르는 남자가 있는 따뜻한 2층 집에서 계속 사랑받으며 살 수 있을까? 우리, 둘만 남은 가족. 어느 날, 죽은 그 아이와 똑같은 아이에게 다시 사랑할 수 있을까?",
+    "runtime": 127,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마",
+      "SF"
     ],
     "awards": [],
     "lists": []
@@ -911,6 +974,40 @@
     ]
   },
   {
+    "tmdb_id": 1242015,
+    "id": "1242015",
+    "imdb_id": "tt32909489",
+    "imdb_rating": 7,
+    "imdb_votes": 2356,
+    "title": "엄마의 시간",
+    "original_title": "Jeunes mères",
+    "release_year": 2025,
+    "directors": [
+      "뤽 다르덴",
+      "장피에르 다르덴"
+    ],
+    "directors_en": [
+      "Luc Dardenne",
+      "Jean-Pierre Dardenne"
+    ],
+    "director_collections": [
+      "dardenne_brothers"
+    ],
+    "poster_path": "/6rrn8cQrPDWBKdqjOi2lB27AWuq.jpg",
+    "backdrop_path": "/7UsW6pKkCdCmceBmdQ0MvV6zKhL.jpg",
+    "overview": "아리안은 만삭의 몸으로 자기를 버린 엄마를 찾아다니고, 펄라는 아기가 남자친구를 잡아둘 수 있는 연결고리가 될 거라 믿는다. 제시카는 긴 고민 끝에 아기를 입양시키려 하지만 자신을 방치했던 엄마가 나타나 이를 반대하며 혼란에 빠진다.",
+    "runtime": 105,
+    "countries": [
+      "Belgium",
+      "France"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 974950,
     "id": "974950",
     "title": "에밀리아 페레즈",
@@ -990,6 +1087,40 @@
     "imdb_rating": 6.5,
     "imdb_votes": 16749,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 1137350,
+    "id": "1137350",
+    "imdb_id": "tt30840798",
+    "imdb_rating": 6.6,
+    "imdb_votes": 75993,
+    "title": "페니키안 스킴",
+    "original_title": "The Phoenician Scheme",
+    "release_year": 2025,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/rGaDVDQgByNiwQtbFWe6c4tErjr.jpg",
+    "backdrop_path": "/bajke0ThKJ2V2iHE9DDYOJGdS7a.jpg",
+    "overview": "6번의 추락 사고와 숱한 암살 위협으로부터 살아 돌아온 거물 사업가 자자 코다. 계속되는 경쟁자들의 방해에 위협을 느낀 그는 일생일대 숙원 사업인 페니키안 스킴을 완수하기 위해 수련수녀인 외동딸 리즐을 상속자로 지정하고 집으로 불러들인다. 그러나, 갑작스러운 적들의 방해로 인해 자자 코다의 사업이 무너질 위기에 처하자, 자자는 딸 리즐과 가정교사 비욘을 데리고 주요 동업자들을 설득하기 위해 페니키아로 떠나는데…",
+    "runtime": 101,
+    "countries": [
+      "United States",
+      "Germany"
+    ],
+    "genres": [
+      "코미디",
+      "모험",
+      "스릴러"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 1062722,
@@ -1088,6 +1219,40 @@
       "액션",
       "모험",
       "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 1259365,
+    "id": "1259365",
+    "imdb_id": "tt31800329",
+    "imdb_rating": 7.1,
+    "imdb_votes": 14091,
+    "title": "기상천외한 헨리 슈거 이야기 외 3편",
+    "original_title": "The Wonderful Story of Henry Sugar and Three More",
+    "release_year": 2024,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/uJMYVo4d5irogbmXGnhmiCl5Cfp.jpg",
+    "backdrop_path": "/9MVdbQVNZA92fh4klywkNPbBeKC.jpg",
+    "overview": "로알드 달의 단편소설 4편을 웨스 앤더슨 감독이 충실하게 각색한 작품 모음. 놀라운 기술에 통달하게 되는 도박꾼 이야기를 담은 대표작이 오스카상을 수상했다.",
+    "runtime": 89,
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "genres": [
+      "코미디",
+      "드라마",
+      "판타지"
     ],
     "awards": [],
     "lists": []
@@ -1539,6 +1704,37 @@
     "lists": []
   },
   {
+    "tmdb_id": 940139,
+    "id": "940139",
+    "imdb_id": "tt18272208",
+    "imdb_rating": 6.3,
+    "imdb_votes": 29987,
+    "title": "히어",
+    "original_title": "Here",
+    "release_year": 2024,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+    "backdrop_path": "/zrms2WPltCxTPoiNFNPtTih6NMf.jpg",
+    "overview": "수많은 사람이 머물렀던 한 장소에 집이 들어서고, 전쟁에서 돌아온 앨은 아내 로즈와 함께 그곳에서 가정을 꾸린다. 이 집에서 자란 아들 리처드는 마거릿을 만나 사랑에 빠지고, 두 사람 역시 같은 지붕 아래에서 부부가 되어 아이를 키운다. 그림을 향한 꿈과 가족을 부양해야 하는 책임, 새로운 삶에 대한 기대는 현실 앞에서 조금씩 다른 모양이 된다. 거실에는 축하와 다툼, 평범한 식사와 쉽게 잊히지 않는 말들이 차곡차곡 쌓인다. 그들보다 먼저 이 땅을 지나간 사람들과 나중에 찾아올 이들의 순간도 같은 공간 위로 겹쳐지며, 익숙한 풍경에 낯선 시간을 불러온다. 변하지 않는 자리에서 사람들은 만나고 떠나지만, 함께 살아낸 날들은 사소한 몸짓 하나에도 깊이 남는다.",
+    "runtime": 104,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 792307,
     "id": "792307",
     "title": "가여운 것들",
@@ -1579,6 +1775,72 @@
     "director_collections": [
       "yorgos_lanthimos"
     ]
+  },
+  {
+    "tmdb_id": 1050035,
+    "id": "1050035",
+    "imdb_id": "tt23736044",
+    "imdb_rating": 7.8,
+    "imdb_votes": 44898,
+    "title": "괴물",
+    "original_title": "怪物",
+    "release_year": 2023,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/7KEoTrMxLQILdhdcoQ2JGh8dilX.jpg",
+    "backdrop_path": "/dZJcOyRonN0Kb7kJR3DE3esGn16.jpg",
+    "overview": "싱글맘 사오리는 아들 미나토의 행동에서 이상 기운을 감지한다. 용기를 내 찾아간 학교에서 상담을 진행한 날 이후 선생님과 학생들의 분위기가 심상치 않게 흐르기 시작하고.  한편 사오리는 친구들로부터 따돌림을 당하고 있는 미나토의 친구 요리의 존재를 알게 되고 자신이 아는 아들의 모습과 사람들이 아는 아들의 모습이 다르다는 사실을 어렴풋이 깨닫는데… 태풍이 몰아치던 어느 날, 아무도 몰랐던 진실이 드러난다.",
+    "runtime": 126,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "미스터리",
+      "스릴러",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 970348,
+    "id": "970348",
+    "imdb_id": "tt19883634",
+    "imdb_rating": 7.1,
+    "imdb_votes": 15414,
+    "title": "나의 올드 오크",
+    "original_title": "The Old Oak",
+    "release_year": 2023,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/nwBFhFNNMF4N7OVoGeCstjbRLpg.jpg",
+    "backdrop_path": "/H8YE8DDrnvr869RgCqLvhfcUFM.jpg",
+    "overview": "영국의 북동쪽에 위치한 한 마을, 예전엔 광산의 광부들로 활기찼던 마을이었지만 폐광 이후로 떠나지 못한 일부 주민들만이 마을을 지키며 살고 있다. 빈집이 늘어남에 따라 마을의 집값은 떨어지기만 하고 주민들의 불만은 고조되어 가는 어느 날, 영국 정부에서 허가한 시리아 난민들이 마을로 집단 이주를 하게 된다. 가뜩이나 먹고살기 힘든 주민들과 시리아 난민들 사이에 눈에 보이지 않은 묘한 긴장감이 흐르는 와중에, 한 시리아 여성과 마을에서 유일한 술집을 운영하는 한 남자의 우정이 싹트기 시작한다.",
+    "runtime": 113,
+    "countries": [
+      "Belgium",
+      "France",
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 753342,
@@ -1719,6 +1981,39 @@
     "imdb_rating": 7,
     "imdb_votes": 13951,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 747188,
+    "id": "747188",
+    "imdb_id": "tt14230388",
+    "imdb_rating": 6.4,
+    "imdb_votes": 148479,
+    "title": "애스터로이드 시티",
+    "original_title": "Asteroid City",
+    "release_year": 2023,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/fZKTfOI656terVnLdFJZtQ6javM.jpg",
+    "backdrop_path": "/dExUxMWt0UjS93waeCGYeDr1D7m.jpg",
+    "overview": "1955년 가상의 사막 도시이자 운석이 떨어진 도시 애스터로이드 시티. 매년 운석이 떨어진 것을 기념하는 소행성의 날 행사에 모인 사람들은 예상치 못한 사건으로 인해 그 곳에 옴짝달싹도 못한 채 갇히게 되고 계속해서 생각지도 못한 예측불허 상황들이 펼쳐지는데…",
+    "runtime": 105,
+    "countries": [
+      "United States",
+      "Germany"
+    ],
+    "genres": [
+      "코미디",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 545611,
@@ -2172,6 +2467,38 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 736732,
+    "id": "736732",
+    "imdb_id": "tt13056052",
+    "imdb_rating": 7.1,
+    "imdb_votes": 21342,
+    "title": "브로커",
+    "original_title": "브로커",
+    "release_year": 2022,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/8pAoMLsA1h3z2uXvt353P5aScPO.jpg",
+    "backdrop_path": "/1FKQSrTCp4L1n5vHBVKHd5gRR6k.jpg",
+    "overview": "세탁소를 운영하지만 늘 빚에 시달리는 상현과 베이비 박스 시설에서 일하는 보육원 출신의 동수. 거센 비가 내리는 어느 날 밤, 그들은 베이비 박스에 놓인 한 아기를 몰래 데려간다. 하지만 이튿날, 생각지 못하게 엄마 소영이 아기 우성을 찾으러 돌아온다. 아기가 사라진 것을 안 소영이 경찰에 신고하려 하자 솔직하게 털어놓는 두 사람. 우성이를 잘 키울 적임자를 찾아 주기 위해서 그랬다는 변명이 기가 막히지만 소영은 우성이의 새 부모를 찾는 여정에 상현, 동수와 함께하기로 한다. 한편 이 모든 과정을 지켜본 형사 수진과 후배 이형사. 반 년째 이어온 수사를 마무리할 수 있는 결정적 증거를 포착하기 위해 이들의 뒤를 조용히 쫓는다.",
+    "runtime": 129,
+    "countries": [
+      "South Korea",
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 928713,
     "id": "928713",
     "imdb_id": "tt17146978",
@@ -2496,6 +2823,40 @@
     "lists": []
   },
   {
+    "tmdb_id": 914203,
+    "id": "914203",
+    "imdb_id": "tt18317064",
+    "imdb_rating": 7.1,
+    "imdb_votes": 3839,
+    "title": "토리와 로키타",
+    "original_title": "Tori et Lokita",
+    "release_year": 2022,
+    "directors": [
+      "장피에르 다르덴",
+      "뤽 다르덴"
+    ],
+    "directors_en": [
+      "Luc Dardenne",
+      "Jean-Pierre Dardenne"
+    ],
+    "director_collections": [
+      "dardenne_brothers"
+    ],
+    "poster_path": "/cGeDZgfwLI1TobedvegosuzFzCI.jpg",
+    "backdrop_path": "/7NMVF3Af9wGvH3ceKaDUWuWUAt4.jpg",
+    "overview": "누나와 함께 살고 싶은 토리. 취직을 해서 토리를 학교에 보내고 싶은 로키타. 서로의 보호자가 되기로 결심한 이들의 아름다운 이야기 #지켜주고싶은남매 #토리와로키타",
+    "runtime": 88,
+    "countries": [
+      "Belgium",
+      "France"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 804095,
     "id": "804095",
     "imdb_id": "tt14208870",
@@ -2523,6 +2884,39 @@
     ],
     "genres": [
       "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 532639,
+    "id": "532639",
+    "imdb_id": "tt4593060",
+    "imdb_rating": 5.1,
+    "imdb_votes": 47610,
+    "title": "피노키오",
+    "original_title": "Pinocchio",
+    "release_year": 2022,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/aFVjf2zcFzoNgbDKDEHiIw2g1DR.jpg",
+    "backdrop_path": "/nnUQqlVZeEGuCRx8SaoCU4XVHJN.jpg",
+    "overview": "목수 ‘제페토’의 간절한 소원으로 태어난 나무 인형 ‘피노키오’는  진짜 사람이 되기 위해 자신의 양심이 되어줄 귀뚜라미 ‘지미니’와 함께  진실되고 용감한 마음을 가지기로 약속한다.  그러나 거리의 교활한 여우의 꾀임에 넘어간 피노키오는 서커스단에 들어가게 되고, 이기적인 어른들의 욕심으로 철장에 갇혀버리고 만다.  한편, 사라진 피노키오를 찾기 위해 길을 나선 ‘제페토’는 폭우 속에 목숨을 잃을 위기에 처하고 마는데…",
+    "runtime": 105,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "판타지",
+      "모험",
+      "가족"
     ],
     "awards": [],
     "lists": []
@@ -3439,6 +3833,39 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 542178,
+    "id": "542178",
+    "imdb_id": "tt8847712",
+    "imdb_rating": 7.1,
+    "imdb_votes": 171895,
+    "title": "프렌치 디스패치",
+    "original_title": "The French Dispatch of the Liberty, Kansas Evening Sun",
+    "release_year": 2021,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/6JSCkV0lIBUewhDRmirUN3Q41Ny.jpg",
+    "backdrop_path": "/xS0rl1YrVt51ztzjRf6qoIPZ7TA.jpg",
+    "overview": "프랑스의 작은 도시 앙뉘에서 미국 잡지를 만들던 편집장이 세상을 떠나자, 기자들은 그의 뜻에 따라 마지막 호를 준비한다. 자전거로 골목을 누비는 기자의 도시 탐방은 거리의 별난 사람들과 숨은 이야기를 소개한다. 예술 기사에서는 살인죄로 수감된 화가의 재능을 알아본 미술상이 작품을 세상에 내놓으려 하면서 감옥과 미술 시장이 맞부딪친다. 정치 기사를 맡은 기자는 학생들의 시위를 취재하다가 젊은 지도자의 선언문에 손을 보태며 관찰자와 참여자의 경계에 선다. 경찰서 요리사의 음식을 맛보러 간 또 다른 기자의 식사는 서장의 아들이 납치되면서 뜻밖의 추적 기사로 바뀐다. 서로 다르게 기록된 예술과 혁명, 음식과 범죄의 이야기가 한 권에 모이며, 편집실은 도시의 삶으로 채워진다.",
+    "runtime": 108,
+    "countries": [
+      "United States",
+      "Germany"
+    ],
+    "genres": [
+      "드라마",
+      "코미디"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 644495,
     "id": "644495",
     "imdb_id": "tt11214590",
@@ -3643,6 +4070,40 @@
     "imdb_rating": 7.6,
     "imdb_votes": 31158,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 531219,
+    "id": "531219",
+    "imdb_id": "tt0805647",
+    "imdb_rating": 5.4,
+    "imdb_votes": 53867,
+    "title": "마녀를 잡아라",
+    "original_title": "Roald Dahl's The Witches",
+    "release_year": 2020,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/zYVzWFobhJXLyrkjKRsmQaa1YyG.jpg",
+    "backdrop_path": "/4lWr2j3ZSEe8qlt3W3ma8TiiMQB.jpg",
+    "overview": "사고로 부모를 잃은 한 소년이 할머니와 함께 작은 시골 마을에 살게 된다. 어느 날 소년은 할머니와 장을 보러 갔다가 마트에서 어린이를 싫어하는 사악한 마녀를 만나게 되고, 할머니는 마녀들의 눈을 피해 소년을 호화로운 해변 리조트로 피신 시킨다. 소년과 할머니가 리조트에 도착한 바로 그 날, 전 세계의 마녀들도 바로 그 리조트로 모이는데... 마녀를 본다면 그 자리에서 당장 도망쳐!",
+    "runtime": 104,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "판타지",
+      "가족"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 667935,
@@ -3998,7 +4459,9 @@
     "imdb_id": "tt8359816",
     "imdb_rating": 7.6,
     "imdb_votes": 28713,
-    "director_collections": []
+    "director_collections": [
+      "ken_loach"
+    ]
   },
   {
     "tmdb_id": 547404,
@@ -4033,6 +4496,40 @@
     "imdb_rating": 7.4,
     "imdb_votes": 4548,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 522373,
+    "id": "522373",
+    "imdb_id": "tt8359822",
+    "imdb_rating": 6.6,
+    "imdb_votes": 5190,
+    "title": "소년 아메드",
+    "original_title": "Le jeune Ahmed",
+    "release_year": 2019,
+    "directors": [
+      "장피에르 다르덴",
+      "뤽 다르덴"
+    ],
+    "directors_en": [
+      "Jean-Pierre Dardenne",
+      "Luc Dardenne"
+    ],
+    "director_collections": [
+      "dardenne_brothers"
+    ],
+    "poster_path": "/tSXi6Bkg1AKBzcgu1run1rhGXgv.jpg",
+    "backdrop_path": "/y31BYaEd4IEtcUyMqmIoUhvm1OP.jpg",
+    "overview": "비디오 게임을 좋아하는 평범한 소년이었던 아메드. 종교 극단주의에 빠진 후, 교리대로 살지 않는 엄마와 누나를 비난하고 심지어 자신을 어릴 적부터 가르쳤던 이네스 선생님을 해치려 하는데… 신의 이름으로 칼을 든 열세 살 소년, 아메드의 위태로운 일상이 시작된다!",
+    "runtime": 85,
+    "countries": [
+      "Belgium",
+      "France"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 501590,
@@ -4232,6 +4729,40 @@
     ]
   },
   {
+    "tmdb_id": 453405,
+    "id": "453405",
+    "imdb_id": "tt1025100",
+    "imdb_rating": 5.7,
+    "imdb_votes": 133426,
+    "title": "제미니 맨",
+    "original_title": "Gemini Man",
+    "release_year": 2019,
+    "directors": [
+      "이안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "director_collections": [
+      "ang_lee"
+    ],
+    "poster_path": "/8QF4VoXyrRGDvo172nhcFKZvwKr.jpg",
+    "backdrop_path": "/hmv300bqfZmxvdXCtCsruDH0ycT.jpg",
+    "overview": "오랜 세월 위험한 임무를 수행해 온 최고의 암살 요원 헨리는 일을 그만두고 조용히 살기로 결심하지만, 은퇴 계획은 곧 깨진다. 정체불명의 젊은 요원이 그의 동선을 읽고 공격을 가하면서, 늘 상대보다 앞서 움직이던 헨리는 오히려 추격당하는 처지가 된다. 도주 중 마주한 적의 얼굴은 믿기 어려울 만큼 자신의 젊은 시절과 닮아 있고, 전투 방식까지 낯설지 않다. 헨리는 새 동료 대니와 오랜 친구 배런의 도움을 받아 자신을 노리는 자와 그 배후의 목적을 알아내려 한다. 싸움이 반복될수록 상대는 단순한 모방자가 아니라 자신의 능력과 약점을 함께 지닌 위협으로 다가온다. 누구보다 자신을 잘 아는 적을 상대해야 하는 헨리에게 살아남는다는 것은 과거의 자신을 넘어서는 일이 된다.",
+    "runtime": 117,
+    "countries": [
+      "United States",
+      "China"
+    ],
+    "genres": [
+      "액션",
+      "스릴러",
+      "SF"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 475557,
     "id": "475557",
     "title": "조커",
@@ -4309,6 +4840,39 @@
     "imdb_rating": 8,
     "imdb_votes": 132081,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 517468,
+    "id": "517468",
+    "imdb_id": "tt8323120",
+    "imdb_rating": 6.4,
+    "imdb_votes": 8815,
+    "title": "파비안느에 관한 진실",
+    "original_title": "La Vérité",
+    "release_year": 2019,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/kE7sWNcdGYkZnSPtW8VONNICc9E.jpg",
+    "backdrop_path": "/tWbqCxe7efBywNGCaoKEq6lBNnR.jpg",
+    "overview": "자신의 회고록 발간을 앞둔 전설적인 여배우 파비안느. 이를 축하하기 위해 딸 뤼미르가 남편 행크, 어린 딸 샤를로트와 함께 오랜만에 파비안느의 집을 찾는다. 반가운 재회도 잠시, 엄마의 회고록을 읽은 뤼미르는 책 속 내용이 거짓으로 가득 찼음을 알게 되는데…",
+    "runtime": 106,
+    "countries": [
+      "France",
+      "Japan",
+      "Switzerland"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 451945,
@@ -4411,6 +4975,40 @@
     ],
     "genres": [
       "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 399174,
+    "id": "399174",
+    "imdb_id": "tt5104604",
+    "imdb_rating": 7.8,
+    "imdb_votes": 216930,
+    "title": "개들의 섬",
+    "original_title": "Isle of Dogs",
+    "release_year": 2018,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/zxGNitTN22n5eVoCaR52zPV4zA5.jpg",
+    "backdrop_path": "/jB5zHG1eHh0OC1S61itXNApZlLD.jpg",
+    "overview": "20년 후, 개를 통해 전염되는 개 독감이 모든 종을 위협하고 인간에게도 전염된다. 우니현의 코바야시 시장은 개들의 신속한 격리를 주장한다. 유기견과 애완견을 막론하고 모든 개를 추방해야 한다는 것. 공식 법령 발표와 함께 개들은 쓰레기 섬으로 추방 되고 그곳은 개들의 식민지가 된다. 그 첫 번째 희생견은 고바야시 시장의 조카인 아타리의 수행견 스팟. 6개월 후 아타리는 스팟을 구하기 위해 시장 몰래 도시를 떠나 쓰레기 섬으로 잠입한다. 섬에 불시착한 아타리는 생존력 강한 개들, 치프, 렉스, 킹, 보스, 듀크의 도움을 받아 자신을 보살펴준 반려견 스팟의 소재를 찾아나선다.",
+    "runtime": 101,
+    "countries": [
+      "United States",
+      "Germany"
+    ],
+    "genres": [
+      "모험",
+      "코미디",
+      "애니메이션"
     ],
     "awards": [],
     "lists": []
@@ -4849,7 +5447,41 @@
     "imdb_id": "tt8075192",
     "imdb_rating": 7.9,
     "imdb_votes": 97715,
-    "director_collections": []
+    "director_collections": [
+      "hirokazu_koreeda"
+    ]
+  },
+  {
+    "tmdb_id": 351044,
+    "id": "351044",
+    "imdb_id": "tt3289724",
+    "imdb_rating": 6.2,
+    "imdb_votes": 28089,
+    "title": "웰컴 투 마웬",
+    "original_title": "Welcome to Marwen",
+    "release_year": 2018,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/dOULsxYQFsOR0cEBBB20xnjJkPD.jpg",
+    "backdrop_path": "/q9hnJ9SzwcF30seRtXEzLd5l1gw.jpg",
+    "overview": "2010년 제프 말버그의 다큐멘터리 마웬콜을 바탕으로 폭행을 당해 뇌손상을 당한 마크 호건캠프가 정신을 회복할 수 있는 방법으로 제2차 세계대전 배경의 미니어처를 만드는 이야기를 그린다.",
+    "runtime": 116,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "애니메이션"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 493922,
@@ -5459,6 +6091,39 @@
     "lists": []
   },
   {
+    "tmdb_id": 434775,
+    "id": "434775",
+    "imdb_id": "tt6410564",
+    "imdb_rating": 6.7,
+    "imdb_votes": 9247,
+    "title": "세 번째 살인",
+    "original_title": "三度目の殺人",
+    "release_year": 2017,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/iMw8wreVEhkAxXZN063osaRdc0m.jpg",
+    "backdrop_path": "/kHejbCUiGHVVqIj2RmweEnVb6LJ.jpg",
+    "overview": "승리밖에 모르는 냉정한 변호사 시게모리, 모든 범행을 자백한 살인범 미스미 그리고 피해자의 딸 사키에. 공장 사장 이츠오를 스패너로 죽인 뒤 흔적을 없앤 미스미의 변호를 위해 변호사 시게모리가 투입된다. 그리고 미스미는 돌연 자백의 내용을 뒤엎고 새로운 진술을 시작한다.",
+    "runtime": 125,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마",
+      "미스터리",
+      "범죄"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 126889,
     "id": "126889",
     "imdb_id": "tt2316204",
@@ -5984,7 +6649,9 @@
     "imdb_id": "tt5168192",
     "imdb_rating": 7.8,
     "imdb_votes": 69224,
-    "director_collections": []
+    "director_collections": [
+      "ken_loach"
+    ]
   },
   {
     "tmdb_id": 293413,
@@ -6271,6 +6938,40 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 293767,
+    "id": "293767",
+    "imdb_id": "tt2513074",
+    "imdb_rating": 6.2,
+    "imdb_votes": 25602,
+    "title": "빌리 린의 롱 하프타임 워크",
+    "original_title": "Billy Lynn's Long Halftime Walk",
+    "release_year": 2016,
+    "directors": [
+      "이안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "director_collections": [
+      "ang_lee"
+    ],
+    "poster_path": "/xCEnFXeiwJz0aKoeq2f3vzykRQw.jpg",
+    "backdrop_path": "/3EZV0VnaSao1b0RGCwVsg7rEkOE.jpg",
+    "overview": "미국 텍사스 출신 19살 보병 ‘빌리 린’과 그의 7명의 분대원들이 이라크전에서 참전 중 언론의 주목을 받아 영웅으로 떠오르자 미국정부가 그들을 고향으로 데려와 홍보투어를 시키게 되고 주인공들은 이라크 전쟁터로 복귀하기 전에 미국 텍사스주에서 열리는 추수감사절 미식축구 경기의 하프타임쇼에도 동원되게 되는데 바로 그 경기 중에 무언가가 벌어지는데..",
+    "runtime": 113,
+    "countries": [
+      "China",
+      "United Kingdom",
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "전쟁"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 68730,
     "id": "68730",
     "imdb_id": "tt0490215",
@@ -6423,6 +7124,78 @@
     ]
   },
   {
+    "tmdb_id": 340481,
+    "id": "340481",
+    "imdb_id": "tt4630550",
+    "imdb_rating": 6.5,
+    "imdb_votes": 11143,
+    "title": "언노운 걸",
+    "original_title": "La Fille inconnue",
+    "release_year": 2016,
+    "directors": [
+      "장피에르 다르덴",
+      "뤽 다르덴"
+    ],
+    "directors_en": [
+      "Jean-Pierre Dardenne",
+      "Luc Dardenne"
+    ],
+    "director_collections": [
+      "dardenne_brothers"
+    ],
+    "poster_path": "/6JyS6dJpOdlnrnTP3qzPeO5gRRB.jpg",
+    "backdrop_path": "/hZuFiZJJTKzmP4haYPA6aiRso99.jpg",
+    "overview": "의사 '제니'는 한밤 중 누군가 병원 문을 두드리지만 진료가 끝나 문을 열어주지 않는다. 다음 날 병원 문을 두드렸던 신원미상의 소녀가 변사체로 발견되었다는 소식을 듣게 되고 죄책감에 사로잡힌 '제니'는 소녀의 행적을 직접 찾아 나서는데...",
+    "runtime": 106,
+    "countries": [
+      "Belgium",
+      "France"
+    ],
+    "genres": [
+      "스릴러",
+      "드라마",
+      "범죄"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 369885,
+    "id": "369885",
+    "imdb_id": "tt3640424",
+    "imdb_rating": 7.1,
+    "imdb_votes": 182718,
+    "title": "얼라이드",
+    "original_title": "Allied",
+    "release_year": 2016,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/x66hFYozw7I39IN9fF9KgKo14hw.jpg",
+    "backdrop_path": "/cdR0qwyaMfuZRfTYEixUmRnmdop.jpg",
+    "overview": "1942년 카사블랑카, 연합군 정보 임무를 맡은 맥스는 독일 대사를 암살하기 위해 프랑스 저항조직 출신 마리안과 부부로 위장한다. 위험한 작전을 준비하던 두 사람은 동료 이상의 감정을 느끼고, 함께 살아남은 뒤 런던에서 진짜 부부가 된다. 딸을 키우며 행복을 지키던 맥스에게 어느 날 상부가 아내의 신분에 관한 의혹을 전한다. 마리안이 독일의 첩자일 수 있으며, 조사로 혐의가 확인되면 그가 직접 아내를 처단해야 한다는 것이다. 맥스는 명령을 따르는 척하면서도 함께 보낸 시간과 그녀의 과거를 되짚어 무고함을 증명할 단서를 찾아 나선다. 가장 가까운 사람에게조차 질문의 이유를 말할 수 없는 남자는 제한된 시간 안에 사랑의 기억과 첩보원의 의심을 함께 견뎌야 한다.",
+    "runtime": 123,
+    "countries": [
+      "China",
+      "United States"
+    ],
+    "genres": [
+      "액션",
+      "드라마",
+      "전쟁",
+      "로맨스",
+      "스릴러"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 384748,
     "id": "384748",
     "title": "우리들",
@@ -6532,6 +7305,37 @@
     "director_collections": [
       "denis_villeneuve"
     ]
+  },
+  {
+    "tmdb_id": 374671,
+    "id": "374671",
+    "imdb_id": "tt5294966",
+    "imdb_rating": 7.4,
+    "imdb_votes": 14572,
+    "title": "태풍이 지나가고",
+    "original_title": "海よりもまだ深く",
+    "release_year": 2016,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/rynq2kebG2FWEAzKv1lu79KRLMP.jpg",
+    "backdrop_path": "/6v9G4Sc5ciRUoJ2wkutX3JBQj9K.jpg",
+    "overview": "과거의 영광을 잊지 못한 채 유명 작가를 꿈꾸는 사설탐정 료타는 태풍이 휘몰아친 날, 헤어졌던 가족과 함께 예기치 못한 하룻밤을 보내게 된다. 아직 철들지 않은 대기만성형 아빠 료타, 조금 더 나은 인생을 바라는 엄마 쿄코, 빠르게 세상을 배워가는 아들 싱고 그리고 가족 모두와 행복하고 싶은 할머니 요시코. 어디서부터 꼬여버렸는지 알 수 없는 료타의 인생은  태풍이 지나가고 새로운 오늘을 맞이할 수 있을까?",
+    "runtime": 117,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 374475,
@@ -6912,6 +7716,37 @@
     "imdb_rating": 6.6,
     "imdb_votes": 4430,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 315846,
+    "id": "315846",
+    "imdb_id": "tt3756788",
+    "imdb_rating": 7.6,
+    "imdb_votes": 19568,
+    "title": "바닷마을 다이어리",
+    "original_title": "海街diary",
+    "release_year": 2015,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/6aV7pcVSrRd41GCKkt9eLVgEPAX.jpg",
+    "backdrop_path": "/b0Xdh15XGZbKON9CbFVB5sTqrSJ.jpg",
+    "overview": "바닷가 마을 가마쿠라의 오래된 집에서 사는 사치, 요시노, 치카는 15년 전 가족을 떠난 아버지의 부고를 듣는다. 장례식에서 처음 만난 이복 여동생 스즈가 의젓하게 슬픔을 견디는 모습을 본 세 자매는 어린 동생에게 마음이 쓰인다. 맏언니 사치의 제안으로 스즈가 함께 살게 되면서, 세 자매의 일상에도 조금씩 변화가 찾아온다. 함께 밥을 먹고 계절을 보내며 가까워지지만, 아버지를 향한 서로 다른 기억과 쉽게 꺼낼 수 없는 마음은 여전히 남아 있다. 언니들에게 부담이 되고 싶지 않은 스즈와 저마다 사랑과 삶의 고민을 안은 세 자매는 서툰 방식으로 서로에게 손을 내민다. 벚꽃이 피고 여름 바다가 반짝이는 마을에서, 네 사람은 함께 살아간다는 말의 의미를 배워간다.",
+    "runtime": 127,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 194662,
@@ -7403,6 +8238,39 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 285783,
+    "id": "285783",
+    "imdb_id": "tt3488710",
+    "imdb_rating": 7.3,
+    "imdb_votes": 143038,
+    "title": "하늘을 걷는 남자",
+    "original_title": "The Walk",
+    "release_year": 2015,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/cj6flWnFLk7va0Fhtf8CJanMCP0.jpg",
+    "backdrop_path": "/vAYMNOcGgFa7HtjvOdxQYPGntgz.jpg",
+    "overview": "파리 거리에서 공연하던 줄타기 예술가 필립은 잡지에서 뉴욕의 쌍둥이 빌딩 사진을 보고 두 건물 사이를 걷겠다는 꿈에 사로잡힌다. 옥상에 줄을 거는 것부터 허락받을 수 없는 도전이지만, 그는 노련한 스승에게 기술을 배우며 계획을 구체화한다. 연인 애니와 사진가 친구를 비롯한 동료들이 합류하고, 필립은 뉴욕으로 건너가 건물의 구조와 경비 상황을 살핀다. 공사 인부가 오기 전까지 장비를 옮기고 케이블을 연결해야 하는 작업에는 정교한 준비와 모두의 협력이 필요하다. 실행 날짜가 다가올수록 부상과 예기치 못한 장애물이 나타나고, 꿈을 지지하던 사람들의 불안도 커진다. 412미터 아래 도시를 내려다보며 첫발을 내디디려는 필립에게 남은 것은 한 가닥 줄과 동료들을 향한 믿음이다.",
+    "runtime": 123,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "역사",
+      "드라마",
+      "모험"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 354759,
     "id": "354759",
     "title": "해피 아워",
@@ -7549,7 +8417,9 @@
     "imdb_id": "tt2278388",
     "imdb_rating": 8.1,
     "imdb_votes": 994952,
-    "director_collections": []
+    "director_collections": [
+      "wes_anderson"
+    ]
   },
   {
     "tmdb_id": 210577,
@@ -7586,6 +8456,41 @@
     "imdb_rating": 8.1,
     "imdb_votes": 1199439,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 221902,
+    "id": "221902",
+    "imdb_id": "tt2737050",
+    "imdb_rating": 7.3,
+    "imdb_votes": 52722,
+    "title": "내일을 위한 시간",
+    "original_title": "Deux jours, une nuit",
+    "release_year": 2014,
+    "directors": [
+      "장피에르 다르덴",
+      "뤽 다르덴"
+    ],
+    "directors_en": [
+      "Jean-Pierre Dardenne",
+      "Luc Dardenne"
+    ],
+    "director_collections": [
+      "dardenne_brothers"
+    ],
+    "poster_path": "/9qRswDRA7xkMUqOZb7TnvInmjLx.jpg",
+    "backdrop_path": "/PS5u6V1ZWzkZYFHYUCCStz1Yhu.jpg",
+    "overview": "복직을 앞둔 산드라에게 한 통의 전화가 걸려온다. 회사 동료들이 그녀와 일하는 대신 보너스를 선택했다는 것. 하지만 투표가 공정하지 않았다는 제보 덕분에 월요일 아침 재투표가 결정되고 일자리를 되찾고 싶은 산드라는 주말 동안 16명의 동료를 찾아가 설득하기로 한다. 보너스를 포기하고 자신을 선택해 달라는 말이 어려운 산드라와 각자의 사정이 있는 동료들, 마음을 바꿔 그녀를 지지해주는 동료도 나타나지만 그렇지 않은 쪽의 반발도 거세지는데…  그녀의 인생에서 가장 긴 두 번의 낮과 한 번의 밤이 흐른다.",
+    "runtime": 95,
+    "countries": [
+      "Belgium",
+      "France",
+      "Italy"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 76203,
@@ -8235,6 +9140,41 @@
     "lists": []
   },
   {
+    "tmdb_id": 262958,
+    "id": "262958",
+    "imdb_id": "tt3110960",
+    "imdb_rating": 6.7,
+    "imdb_votes": 7409,
+    "title": "지미스 홀",
+    "original_title": "Jimmy's Hall",
+    "release_year": 2014,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/pcdKRdsRjPptS1jwm5CefJGGNrk.jpg",
+    "backdrop_path": "/jihYgEZt5NveHPX3wzp1JZZUEu4.jpg",
+    "overview": "언제였나요? 누군가의 희망을 지켜준 기억…  대공황으로 혼란에 빠진 뉴욕을 떠나 십 년 만에 고향 아일랜드로 돌아온 지미.  그의 귀향과 함께 조용했던 마을은 술렁이기 시작한다. 지미가 경험한 자유로운 세상을 동경하는 젊은이들은 자신들도 마음껏 춤추고 즐길 수 있도록 마을회관을 다시 열어달라고 부탁한다.  결국 지미는 왕년의 동료들과 힘을 모아 모두가 함께 웃고 떠들며 문학과 음악, 미술을 배우고 함께 춤출 수 있는 공간을 만든다. 하지만 변화를 위험하게 여긴 마을 신부와 지도층들이 지미와 동료들을 무신론자에 공산주의자로 몰아세우면서 마을회관은 없어질 위기에 처하는데…",
+    "runtime": 109,
+    "countries": [
+      "United Kingdom",
+      "Ireland",
+      "France",
+      "Belgium"
+    ],
+    "genres": [
+      "역사",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 87492,
     "id": "87492",
     "title": "폭스캐처",
@@ -8299,6 +9239,38 @@
     ],
     "genres": [
       "다큐멘터리"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 164580,
+    "id": "164580",
+    "imdb_id": "tt2332801",
+    "imdb_rating": 7.1,
+    "imdb_votes": 1468,
+    "title": "1945년의 시대정신",
+    "original_title": "The Spirit of '45",
+    "release_year": 2013,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/yTzLFWvzewHnIdMHS8uKaUtY8Eu.jpg",
+    "backdrop_path": "/lvRQ16KLczGvIYW6PzinzZWbaNP.jpg",
+    "overview": "1945년은 영국역사의 중심이 되는 해였다. 양차 대전 사이의 씁쓸한 기억을 동반했던 전쟁을 거치며 영국이 가지고 있던 유대감은 더 나은 사회에 대한 비전으로 이어졌다. 이 시대의 정신은 우리의 형제, 자매들을 지키는 것이었다. 켄 로치는 풍부한 정치, 사회적 서술을 만들기 위해 영국의 지역 및 국립 아카이브에서 찾은 영상과 음성 기록물 그리고 그 시대의 인터뷰를 사용했다.",
+    "runtime": 94,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "다큐멘터리",
+      "역사"
     ],
     "awards": [],
     "lists": []
@@ -8430,6 +9402,37 @@
     "director_collections": [
       "alfonso_cuaron"
     ]
+  },
+  {
+    "tmdb_id": 177945,
+    "id": "177945",
+    "imdb_id": "tt2331143",
+    "imdb_rating": 7.8,
+    "imdb_votes": 31621,
+    "title": "그렇게 아버지가 된다",
+    "original_title": "そして父になる",
+    "release_year": 2013,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/t8xXK4BfP73Ar07z3O5s9Og9o6O.jpg",
+    "backdrop_path": "/kpBl6nGmRaUKmvASc1S3hB9F71q.jpg",
+    "overview": "사립초등학교 입학을 위한 면접장에 노노미야 부부와 여섯살짜리 아들 케이타가 보인다. 이들은 면접관의 질문에 차분하게 대답한다. 아빠는 아이가 엄마를 닮아 성격이 유순하다고 말하면서 승부욕이 없는 걸 단점으로 지목한다. 아이는 아빠와 캠핑장에 가서 연을 날렸던 것이 가장 기억에 남는 추억이라고 말한다. 료타는 어느 날 병원으로부터 한 통의 전화를 받는다. 6년 간 키운 아들이 자신의 친자가 아니고 병원에서 바뀐 아이라는 것. 료타는 삶의 방식이 너무나도 다른 친자의 가족들을 만나고 자신과 아들의 관계를 돌아보면서 고민과 갈등에 빠지게 되는데...",
+    "runtime": 120,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 179144,
@@ -9486,6 +10489,40 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 87827,
+    "id": "87827",
+    "imdb_id": "tt0454876",
+    "imdb_rating": 7.9,
+    "imdb_votes": 709441,
+    "title": "라이프 오브 파이",
+    "original_title": "Life of Pi",
+    "release_year": 2012,
+    "directors": [
+      "이안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "director_collections": [
+      "ang_lee"
+    ],
+    "poster_path": "/mexaTje46m4uJ9YToFUydtZuqaL.jpg",
+    "backdrop_path": "/21YsCNMub5455NQCn3jh9SmRFyG.jpg",
+    "overview": "인도에서 동물원을 운영하던 ‘파이’의 가족들은 정부의 지원이 끊기자 캐나다로 이민을 준비한다.  동물들을 싣고 캐나다로 떠나는 배에 탑승한 가족들.  하지만 상상치 못한 폭풍우에 화물선은 침몰하고 가까스로 구명선에 탄 파이만 목숨을 건지게 된다.  구명 보트에는 다리를 다친 얼룩말과 굶주린 하이에나,  그리고 바나나 뭉치를 타고 구명보트로 뛰어든 오랑우탄이 함께 탑승해 긴장감이 감돈다.  하지만 이들 모두를 놀라게 만든 진짜 주인공은  보트 아래에 몸을 숨기고 있었던 벵갈 호랑이 ‘리처드 파커’!  시간이 갈수록 배고픔에 허덕이는 동물들은 서로를 공격하고  결국 리처드 파커와 파이만이 배에 남게 된다.  파이는 배에서 발견한 생존 지침서를 바탕으로  점차 ‘리처드 파커’와 함께 바다 위에서 살아가는 법을 습득하게 된다.  그리고 태평양 한가운데서..  집채 만한 고래와 빛을 내는 해파리, 하늘을 나는 물고기, 그리고 미어캣이 사는 신비의 섬 등  그 누구도 보지 않고서는 믿을 수 없는 놀라운 사건들을 겪게 되는데…!",
+    "runtime": 127,
+    "countries": [
+      "United States",
+      "United Kingdom",
+      "Taiwan"
+    ],
+    "genres": [
+      "모험",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 72976,
     "id": "72976",
     "imdb_id": "tt0443272",
@@ -9597,7 +10634,9 @@
     "imdb_id": "tt1748122",
     "imdb_rating": 7.7,
     "imdb_votes": 386581,
-    "director_collections": []
+    "director_collections": [
+      "wes_anderson"
+    ]
   },
   {
     "tmdb_id": 96821,
@@ -9727,6 +10766,41 @@
     "imdb_rating": 8.2,
     "imdb_votes": 45240,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 103747,
+    "id": "103747",
+    "imdb_id": "tt1924394",
+    "imdb_rating": 7,
+    "imdb_votes": 28575,
+    "title": "앤젤스 셰어: 천사를 위한 위스키",
+    "original_title": "The Angels' Share",
+    "release_year": 2012,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/xulBB4EyqwD8FccpNs5c82Y5UkB.jpg",
+    "backdrop_path": "/cBwvbNr6o3qaETtNG3pUoV0jGIg.jpg",
+    "overview": "직업도 없이 사고만 치고 다니는 청년 백수 로비는 폭행 사건에 연루돼 법원으로부터 사회봉사 명령을 받는다. 여자친구의 출산으로 아빠가 된 그는 갓 태어난 아들의 얼굴을 처음 본 순간 아들에게 자신과 같은 삶을 되풀이하게 하지 않겠다고 굳게 결심한다. 어느 날 사회봉사 교육관의 집에서 난생 처음 몰트 위스키를 맛보게 된 그는 자신이 예민한 후각과 미각을 타고났으며 위스키 감별에 선천적 재능이 있음을 알게 된다. 사회봉사를 함께 하는 친구들과 함께 위스키 시음 행사에 갔다가 수십억을 호가하는 세계 최고의 위스키 경매가 곧 열릴 예정이라는 사실을 알게 된 그는 자신의 타고난 위스키 감별 재능을 이용해 일생일대의 인생 반전을 계획하는데…",
+    "runtime": 101,
+    "countries": [
+      "United Kingdom",
+      "France",
+      "Italy",
+      "Belgium"
+    ],
+    "genres": [
+      "드라마",
+      "코미디"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 128216,
@@ -9902,6 +10976,37 @@
     "lists": []
   },
   {
+    "tmdb_id": 87502,
+    "id": "87502",
+    "imdb_id": "tt1907668",
+    "imdb_rating": 7.3,
+    "imdb_votes": 403605,
+    "title": "플라이트",
+    "original_title": "Flight",
+    "release_year": 2012,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/f2dNG8bjRn5FoHY2ekZzjhyjB3m.jpg",
+    "backdrop_path": "/lKaBnmdtFlyec6SGBLbdwXSrrRi.jpg",
+    "overview": "베테랑 항공 조종사 휩 휘태커는 전날 밤의 술기운을 코카인으로 누른 채 올랜도에서 애틀랜타로 향하는 비행기를 몬다. 이륙 후 기체에 치명적인 결함이 생겨 비행기가 급강하하자 휩은 믿기지 않는 조종 솜씨로 불시착에 성공하고, 탑승객 대부분이 목숨을 건진다. 하루아침에 영웅으로 떠오른 휩은 쏟아지는 찬사를 받지만, 병실에 누운 그의 마음은 조금도 편하지 않다. 같은 병원에서 약물 중독의 늪에서 벗어나려는 여자 니콜을 만나 두 사람은 서로에게 기대기 시작한다. 그러나 사고 원인을 조사하는 위원회의 시선이 점점 휩을 향하고, 그가 오랫동안 감춰 온 중독의 비밀이 하나둘 수면 위로 떠오르는데...",
+    "runtime": 139,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 123377,
     "id": "123377",
     "title": "피에타",
@@ -10018,6 +11123,41 @@
     "imdb_rating": 6.8,
     "imdb_votes": 330211,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 59065,
+    "id": "59065",
+    "imdb_id": "tt1528312",
+    "imdb_rating": 6.4,
+    "imdb_votes": 5013,
+    "title": "루트 아이리쉬",
+    "original_title": "Route Irish",
+    "release_year": 2011,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/u82X81dSc7d0hcDf34RBv568eFm.jpg",
+    "backdrop_path": "/nf9zjNFEUq41IZdvYkuvsIWLao3.jpg",
+    "overview": "퇴역한 영국 특수공군부대원 퍼거스(마크 워맥)가 민간군사기업과 전쟁의 이면에 가려진 진실을 찾아가는 이야기이다. 그는 가장 친한 친구 프랭키(존 비숍)와 민간군사기업에 들어가 많은 돈을 받고 이라크에 파견된다. 하지만 프랭키가 이라크에서 죽음을 맞이하게 되고, 장례식 이후 퍼거스는 프랭키의 죽음에 석연찮은 구석이 있음을 느낀다. 친구의 죽음에서 출발한 의문은 민간군사업체에 관해, 그리고 이라크 전쟁 자체로 이어진다.",
+    "runtime": 109,
+    "countries": [
+      "United Kingdom",
+      "France",
+      "Italy",
+      "Belgium",
+      "Spain"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 44754,
@@ -10538,7 +11678,40 @@
     "imdb_id": "tt1827512",
     "imdb_rating": 7.4,
     "imdb_votes": 29737,
-    "director_collections": []
+    "director_collections": [
+      "dardenne_brothers"
+    ]
+  },
+  {
+    "tmdb_id": 79382,
+    "id": "79382",
+    "imdb_id": "tt1650453",
+    "imdb_rating": 7.4,
+    "imdb_votes": 8675,
+    "title": "진짜로 일어날지도 몰라 기적",
+    "original_title": "奇跡",
+    "release_year": 2011,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/bNXIpOuHjrTjKHnqkWg6gA5PUkT.jpg",
+    "backdrop_path": "/oRqDdcxBvAWIBGq3z8wN6uOFNEZ.jpg",
+    "overview": "나는 엄마랑 할아버지랑 할머니랑 삽니다. 동생 류랑 아빠는 저기 멀리서 따로 삽니다. 엄마랑 아빠랑 맨날 싸우더니, 이런 꼴이 될 줄 알았습니다. 나의 소원은 우리 가족들이 다시 함께 사는 것입니다. 그러려면 저기 저 위에 있는 화산이 폭발해서 아빠랑 류가 있는 곳으로 이사를 가면 됩니다. 형은 화산이 꼭 폭발하게 해달라고 매일매일 기도하는데 철부지 내 동생은 가면 라이더가 되고 싶다고나 하고, 정말 어린이 같은 소원입니다. 그런데, 친구들이 하는 말이 새로 생기는 고속열차가 반대편에서 서로 달려오다가 스쳐 지나가는 순간에 ‘기적’이 일어난다는 것입니다! 앗싸~ 그럼 거길 가서 소원을 빌면 되겠네! 그래서 좋아하는 선생님이랑 결혼하고 싶은 친구랑, 야구선수가 되고 싶다는 친구랑 거길 가려고요. 동생도 오라고 해서 나랑 같은 소원을 빌라고 해야겠어요. 난, 우리 가족이 꼭 같이 살았으면 좋겠거든요…",
+    "runtime": 127,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 414419,
@@ -11666,6 +12839,38 @@
     "lists": []
   },
   {
+    "tmdb_id": 25053,
+    "id": "25053",
+    "imdb_id": "tt1371630",
+    "imdb_rating": 6.9,
+    "imdb_votes": 9318,
+    "title": "공기인형",
+    "original_title": "空気人形",
+    "release_year": 2009,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/yi7sMvX4367oKMc6NigTraZvPuq.jpg",
+    "backdrop_path": "/jKSW2xryZoR2yVYbHubkd1z5wgF.jpg",
+    "overview": "어느 날 갑자기 사람의 감정을 갖게 된 공기인형 노조미. 바깥 세상이 궁금한 그녀는 주인 몰래 외출을 시작하고, 사람들의 모습을 따라하며 말과 행동을 배우기 시작한다. 우연히 찾게 된 비디오 가게에서 점원 준이치를 보고 한눈에 반하는 노조미는 아르바이트생을 구한다는 문구를 보고 찾아온 사람으로 착각한 준이치로 인해 비디오 가게에서 아르바이트를 하게 된다. 그러던 어느 날 DVD를 정리하던 노조미는 모서리에 팔이 찢기는 사고를 당하고, 몸 속의 공기가 빠져나가는 모습을 준이치에게 들켜버리고 마는데…",
+    "runtime": 116,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마",
+      "판타지"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 32084,
     "id": "32084",
     "title": "레바논",
@@ -11704,6 +12909,42 @@
     "imdb_rating": 6.9,
     "imdb_votes": 12393,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 18898,
+    "id": "18898",
+    "imdb_id": "tt1242545",
+    "imdb_rating": 7.1,
+    "imdb_votes": 18843,
+    "title": "루킹 포 에릭",
+    "original_title": "Looking for Eric",
+    "release_year": 2009,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/fTHUY0E1FYMFKiQ8UDKx793LtW0.jpg",
+    "backdrop_path": "/zVr1ftXM5SsDex3S7LJSH7zVQBC.jpg",
+    "overview": "Middle-aged postman and football fan Eric Bishop struggles with his increasingly chaotic existence, but receives some life coaching from the famously philosophical Éric Cantona.",
+    "runtime": 116,
+    "countries": [
+      "United Kingdom",
+      "France",
+      "Italy",
+      "Belgium",
+      "Spain"
+    ],
+    "genres": [
+      "드라마",
+      "코미디"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 30018,
@@ -12260,6 +13501,108 @@
     "lists": []
   },
   {
+    "tmdb_id": 17979,
+    "id": "17979",
+    "imdb_id": "tt1067106",
+    "imdb_rating": 6.8,
+    "imdb_votes": 144163,
+    "title": "크리스마스 캐롤",
+    "original_title": "A Christmas Carol",
+    "release_year": 2009,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/cHfsKWd8UMIWQaTeFaKCGfmytkD.jpg",
+    "backdrop_path": "/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+    "overview": "돈을 모으는 데만 관심을 두는 스크루지는 크리스마스를 앞두고도 직원 밥에게 인색하게 굴고, 조카의 식사 초대와 가난한 이들을 위한 기부를 모두 거절한다. 그날 밤 텅 빈 집에 돌아온 그의 앞에 오래전 죽은 동업자 말리의 유령이 나타난다. 탐욕스럽게 살았던 대가로 사슬을 짊어진 말리는 같은 운명을 피하려면 세 혼령의 방문을 받아들여야 한다고 경고한다. 곧 과거의 혼령에게 이끌린 스크루지는 외로웠던 어린 시절과 돈보다 소중한 사람이 곁에 있던 날들을 다시 본다. 현재의 혼령은 그가 외면해 온 이웃과 직원 가족의 크리스마스로 안내하며, 자기 집에서는 알 수 없던 삶을 보여 준다. 아직 모습을 드러내지 않은 미래의 혼령 앞에서, 스크루지는 자신이 걸어온 길의 끝을 두려워한다.",
+    "runtime": 96,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "애니메이션",
+      "가족",
+      "판타지",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 26320,
+    "id": "26320",
+    "imdb_id": "tt1127896",
+    "imdb_rating": 6.7,
+    "imdb_votes": 31104,
+    "title": "테이킹 우드스탁",
+    "original_title": "Taking Woodstock",
+    "release_year": 2009,
+    "directors": [
+      "이안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "director_collections": [
+      "ang_lee"
+    ],
+    "poster_path": "/vQh71WmNZYDRCs3KNEgZjKCdoEy.jpg",
+    "backdrop_path": "/uhPAPblYLrp6UJXi0LdUHPTovkY.jpg",
+    "overview": "1969년, 디자이너를 꿈꾸는 엘리엇은 경영난에 빠진 부모의 모텔을 살리기 위해 고향으로 돌아와 빚을 갚을 방법을 찾는다. 작은 음악 행사를 준비하던 그는 인근에서 열릴 록 페스티벌이 주민들의 반대로 장소를 잃었다는 소식을 듣는다. 이미 받아둔 행사 허가를 활용할 수 있다고 생각한 엘리엇은 주최 측에 연락하고, 이웃 농부가 가진 땅을 공연장으로 연결한다. 부모의 모텔은 축제를 준비하는 사람들의 거점이 되고, 조용하던 마을에는 전국에서 찾아온 젊은이들이 밀려든다. 예상을 훌쩍 넘은 인파와 주민들의 반발 사이에서 분주해진 엘리엇은 가족을 책임지는 일뿐 아니라 자신의 삶을 선택하는 문제와도 마주한다. 돈을 벌기 위해 시작한 일이 낯선 자유와 만남으로 가득한 여름을 열어젖힌다.",
+    "runtime": 120,
+    "countries": [
+      "Taiwan",
+      "United States"
+    ],
+    "genres": [
+      "음악",
+      "코미디",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 10315,
+    "id": "10315",
+    "imdb_id": "tt0432283",
+    "imdb_rating": 7.9,
+    "imdb_votes": 314890,
+    "title": "판타스틱 Mr. 폭스",
+    "original_title": "Fantastic Mr. Fox",
+    "release_year": 2009,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/ekmuji8KJ7EmkqAX3HjmFpPEzNI.jpg",
+    "backdrop_path": "/xRxSLhhjPG2D8l0BXi0KdN4IvPt.jpg",
+    "overview": "12년 전 깨끗하게 손을 씻고, 가정적인 남편이자, 지역 신문 칼럼니스트로 활동하고 있는 Mr. 폭스. 큰맘 먹고 장만한 새집에서 즐기는 평온한 전원 생활은 오히려 그의 잠자고 있던 야생 본능을 깨우고. 급기야 예전 신기의 절도 기술을 활용, 인간 마을 악질 농장주 3인방의 창고를 습격하고 만다. 이에 분노한 농장주들은 Mr. 폭스의 집을 송두리째 파괴해가며 그를 잡기 위해 혈안이 되고, Mr. 폭스와 가족은 물론 이웃들까지도 식량 하나 없는 지하 세계에 갇혀버리는 위험에 처한다. 이제 생존권을 되찾고 동물 사회 전체를 구하기 위한 Mr. 폭스의 판타스틱한 작전이 시작되는데...",
+    "runtime": 87,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "애니메이션",
+      "코미디",
+      "가족"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 22302,
     "id": "22302",
     "imdb_id": "tt1194238",
@@ -12417,7 +13760,9 @@
     "imdb_id": "tt1087578",
     "imdb_rating": 7.9,
     "imdb_votes": 21696,
-    "director_collections": []
+    "director_collections": [
+      "hirokazu_koreeda"
+    ]
   },
   {
     "tmdb_id": 6977,
@@ -12677,6 +14022,43 @@
     "imdb_rating": 7.8,
     "imdb_votes": 243145,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 8899,
+    "id": "8899",
+    "imdb_id": "tt1186369",
+    "imdb_rating": 7.1,
+    "imdb_votes": 9490,
+    "title": "로나의 침묵",
+    "original_title": "Le Silence de Lorna",
+    "release_year": 2008,
+    "directors": [
+      "장피에르 다르덴",
+      "뤽 다르덴"
+    ],
+    "directors_en": [
+      "Jean-Pierre Dardenne",
+      "Luc Dardenne"
+    ],
+    "director_collections": [
+      "dardenne_brothers"
+    ],
+    "poster_path": "/nl1Z38PmmLhIZDP70FoVXRo5vDN.jpg",
+    "backdrop_path": "/rnxoI9ojYhReuBgb1gxkejpS55i.jpg",
+    "overview": "사랑하는 남자친구가 있지만 법적으로 클로디가 남편인 로나.  로나는 단지 벨기에 시민권을 얻기 위해 클로디와 위장결혼을 했다.  처음부터 사랑이란 감정은 존재하지 않았던 그들의 결혼...  클로디와 이혼을 준비하는 로나. 그러나..\r 로나는 이혼을 준비한다.  러시아인과 결혼해 그에게 시민권을 얻게 해주는 대가로 거액의 돈을 받기로 했기 때문이다.  그러나 남자친구와 식당을 운영할 꿈을 꾸며 행복해하는 로나에게\r 언제부턴가 클로디의 모습이 하나씩 눈에 들어오기 시작한다.  처음에는 클로디에게 냉정하고 삭막했던 로나지만,  어느 순간 그에게 알 수 없는 묘한 감정을 느끼게 되는데….",
+    "runtime": 105,
+    "countries": [
+      "Belgium",
+      "Germany",
+      "France",
+      "Italy"
+    ],
+    "genres": [
+      "범죄",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 101006,
@@ -13359,6 +14741,39 @@
     "lists": []
   },
   {
+    "tmdb_id": 4538,
+    "id": "4538",
+    "imdb_id": "tt0838221",
+    "imdb_rating": 7.2,
+    "imdb_votes": 240074,
+    "title": "다즐링 주식회사",
+    "original_title": "The Darjeeling Limited",
+    "release_year": 2007,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/ugsKH0j7D80YvyakfphqZnaOXtW.jpg",
+    "backdrop_path": "/hKJ513GbmTSmTXJU1uCXclh5Wkh.jpg",
+    "overview": "아버지의 갑작스런 사망소식을 전하기 위해 인도에 있는 엄마를 찾아 1년 만에 뭉친 3형제. 맏형 프랜시스는 이번 여행을 계기로 서먹한 형제 사이가 돈독해지길 바란다. 항상 이혼생각에 잠겨있던 찰라 아내가 임신하자 구체적으로 이혼을 계획하는 둘째 피터, 헤어진 애인에게 병적으로 집착하는 막내 잭. 선로가 있어도 길을 잃어버리는 대책 없는 인도기차 ‘다즐링 주식회사’를 탄 채 세 형제의 사고만발 인도여행이 시작되는데…",
+    "runtime": 92,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "드라마",
+      "코미디"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 1991,
     "id": "1991",
     "imdb_id": "tt1028528",
@@ -13639,6 +15054,39 @@
     ]
   },
   {
+    "tmdb_id": 2310,
+    "id": "2310",
+    "imdb_id": "tt0442933",
+    "imdb_rating": 6.3,
+    "imdb_votes": 181539,
+    "title": "베오울프",
+    "original_title": "Beowulf",
+    "release_year": 2007,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/aYqx1tHJftRDS4sRKmOcm0qut2U.jpg",
+    "backdrop_path": "/lIruQxRCxw5ZI3CmBL6VxwpKtUe.jpg",
+    "overview": "신과 인간, 괴물과 영웅이 공존하는 암흑의 시대. 호르트가르 성 사람들은 밤마다 용사들을 잔인하게 살인하고, 납치해가는 정체불명의 괴물로 인해 고통 받고 있다. 이때 젊은 용사 하나가 바다를 건너 그들을 구하기 위해 도착한다. 그는 인간들을 구원할 영웅의 운명을 타고난 전사 베오울프! 그가 맞서야 하는 괴물은 인간 세계를 장악하려는 마녀와 온 세상을 지배하기 위해 절대악과 손잡은 왕 사이에서 태어난 괴물 그렌델이었다. 이제 인간을 위해 그들에 맞서 전설의 황금보검을 손에 쥔 태초의 영웅 베오울프. 그에게는 인류의 운명이 걸려 있고 그가 가는 길 앞에는 거대한 시련이 예정되어 있는데…",
+    "runtime": 115,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "액션",
+      "애니메이션"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 4512,
     "id": "4512",
     "title": "비겁한 로버트 포드의 제시 제임스 암살",
@@ -13715,7 +15163,9 @@
     "imdb_id": "tt0808357",
     "imdb_rating": 7.5,
     "imdb_votes": 48788,
-    "director_collections": []
+    "director_collections": [
+      "ang_lee"
+    ]
   },
   {
     "tmdb_id": 8363,
@@ -13858,6 +15308,41 @@
     "imdb_rating": 7.8,
     "imdb_votes": 127107,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 7992,
+    "id": "7992",
+    "imdb_id": "tt0807054",
+    "imdb_rating": 7,
+    "imdb_votes": 6620,
+    "title": "자유로운 세계",
+    "original_title": "It's a Free World...",
+    "release_year": 2007,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/29N1b4YuUAXl0Ng04Q8hxDEie8G.jpg",
+    "backdrop_path": "/vCRAkSIr04Kju0a79PhshY8ZEh5.jpg",
+    "overview": "이주노동자 직업소개소의 계약직 사원인 싱글맘 앤지. 상사의 성희롱을 참지 못해 부당해고를 당한 앤지는 친구 로즈와 함께 `앤지&amp;로즈의 레인보우 인력소개소` 라는 회사를 차리고 인력알선업을 시작한다. 사업을 시작한지 얼마 지나지 않아 합법적인 이주노동자 인력알선 보다는 불법 이주노동자 인력을 쓰는 것이 훨씬 수익성이 높다는 사실을 알게 된 앤지는 하루빨리 부모님께 맡겨놓은 아들 제이미와 함께 살고 싶은 욕심에 불법 이주노동자들의 인력알선업에 점점 깊이 관여하게 된다. 그러나 불법 이주노동자들을 이용해 점점 쉽게 더 많은 돈을 벌어들이는 것에 익숙해진 앤지와 불법 이주노동자들 사이에 임금 갈등이 불거지면서 그녀는 감당할 수 없는 위험에 직면하게 되는데...",
+    "runtime": 96,
+    "countries": [
+      "United Kingdom",
+      "Germany",
+      "Italy",
+      "Spain",
+      "Poland"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 2013,
@@ -14285,7 +15770,9 @@
     "imdb_id": "tt0460989",
     "imdb_rating": 7.5,
     "imdb_votes": 60156,
-    "director_collections": []
+    "director_collections": [
+      "ken_loach"
+    ]
   },
   {
     "tmdb_id": 43766,
@@ -14811,6 +16298,40 @@
     "lists": []
   },
   {
+    "tmdb_id": 20525,
+    "id": "20525",
+    "imdb_id": "tt0464038",
+    "imdb_rating": 6.5,
+    "imdb_votes": 2089,
+    "title": "하나",
+    "original_title": "花よりもなほ",
+    "release_year": 2006,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/An9ncKWkXdXN03iup7rHpkJoUwn.jpg",
+    "backdrop_path": "/YPN2Rpm3aTddvF5gJaSgo5Pb9m.jpg",
+    "overview": "1702년 에도, 아버지를 죽인 원수를 찾아온 무사 소자에몬은 빈민가의 공동주택에 머문다. 집안에서는 복수를 재촉하지만 정작 그는 검술에 서툴고, 칼을 휘두르는 일보다 이웃들과 어울리며 아이들을 가르치는 일이 편하다. 넉넉하지 않아도 서로를 돌보는 주민들과 가까워지고, 어린 아들을 키우는 과부 오사에에게도 마음이 향한다. 오래 찾아다닌 원수의 행방을 알아낸 뒤에는 그 역시 아내와 아이들을 위해 살아가는 사람이라는 사실을 마주한다. 아버지의 명예를 되찾으려면 누군가의 평범한 삶을 무너뜨려야 한다는 생각에, 소자에몬은 쉽게 칼을 뽑지 못한다. 복수를 해야만 고향으로 돌아갈 수 있는 무사와 이 마을에서 계속 살아가고 싶은 한 사람 사이에서 그의 고민은 깊어진다.",
+    "runtime": 127,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "액션",
+      "드라마",
+      "역사",
+      "코미디"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 54659,
     "id": "54659",
     "title": "해변의 여인",
@@ -15023,7 +16544,9 @@
     "imdb_id": "tt0456396",
     "imdb_rating": 7.4,
     "imdb_votes": 20281,
-    "director_collections": []
+    "director_collections": [
+      "dardenne_brothers"
+    ]
   },
   {
     "tmdb_id": 1549,
@@ -15256,7 +16779,9 @@
     "imdb_id": "tt0388795",
     "imdb_rating": 7.7,
     "imdb_votes": 424926,
-    "director_collections": []
+    "director_collections": [
+      "ang_lee"
+    ]
   },
   {
     "tmdb_id": 22559,
@@ -15512,6 +17037,43 @@
     "lists": []
   },
   {
+    "tmdb_id": 57251,
+    "id": "57251",
+    "imdb_id": "tt0418239",
+    "imdb_rating": 6.9,
+    "imdb_votes": 2961,
+    "title": "티켓",
+    "original_title": "Tickets",
+    "release_year": 2005,
+    "directors": [
+      "Ermanno Olmi",
+      "켄 로치",
+      "아바스 키아로스타미"
+    ],
+    "directors_en": [
+      "Abbas Kiarostami",
+      "Ken Loach",
+      "Ermanno Olmi"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/kJENjmJmISO5AV2Ogu9wGy62Ldq.jpg",
+    "backdrop_path": "/ptPR6glb7BrwigoXuhIwqpjfhkJ.jpg",
+    "overview": "아름다운 여인과의 애틋한 로맨스를 꿈꾸는 1등석의 노신사와 무례하고 안하무인인 2등석의 노부인, 그리고 꿈에 그리던 챔피언스 리그 축구 경기를 보러 간다는 흥분에 들뜬 3등석의 열혈 축구팬 소년들의 왁자지껄한 여행담.",
+    "runtime": 109,
+    "countries": [
+      "Italy",
+      "United Kingdom"
+    ],
+    "genres": [
+      "코미디",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 59,
     "id": "59",
     "title": "폭력의 역사",
@@ -15588,6 +17150,75 @@
     "director_collections": [
       "michael_haneke"
     ]
+  },
+  {
+    "tmdb_id": 23523,
+    "id": "23523",
+    "imdb_id": "tt0458425",
+    "imdb_rating": 7,
+    "imdb_votes": 2229,
+    "title": "McLibel",
+    "original_title": "McLibel",
+    "release_year": 2005,
+    "directors": [
+      "켄 로치",
+      "Franny Armstrong"
+    ],
+    "directors_en": [
+      "Franny Armstrong",
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/khlChZ2OxzbN6ImIUtejFbFcaTw.jpg",
+    "backdrop_path": null,
+    "overview": "A deep dive into the historic 1997–2005 libel lawsuit, wherein fast-food conglomerate McDonald's sued environmental activists Helen Steel and David Morris over a critical factsheet. It became the longest trial in English legal history and a major free-speech PR disaster for the corporation.",
+    "runtime": 85,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "다큐멘터리"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 1404,
+    "id": "1404",
+    "imdb_id": "tt0380366",
+    "imdb_rating": 7.1,
+    "imdb_votes": 7708,
+    "title": "다정한 입맞춤",
+    "original_title": "Ae Fond Kiss...",
+    "release_year": 2004,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/tShULKbs8svdBcekljqGPO42PNj.jpg",
+    "backdrop_path": "/7gbyUPeXXKuPKhS33qdrttkk0ht.jpg",
+    "overview": "카심은 영국 글래스고우에 사는 파키스탄인 2세이다. 클럽 DJ인 카심은 언젠가 자신의 클럽을 운영하고 싶어하는 착실한 젊은이다. 독실한 이슬람교도인 카심의 부모는 그를 사촌 자스민과 결혼시키려 하지만 카심은 백인 여성인 르와진과 사랑에 빠지게 된다. 카심의 부모가 이를 절대 허락하지 않을 것임은 불을 보듯 뻔한 일. 결국 둘의 관계가 알려지게 되고 이 관계를 둘러싼 파장은 일파만파로 번져 결국엔 문화적 충돌과 사람들의 성격이 부딪히는 상황에까지 이른다.",
+    "runtime": 104,
+    "countries": [
+      "United Kingdom",
+      "Italy",
+      "Germany",
+      "Spain",
+      "Belgium"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 5516,
@@ -15888,6 +17519,39 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 421,
+    "id": "421",
+    "imdb_id": "tt0362270",
+    "imdb_rating": 7.2,
+    "imdb_votes": 223274,
+    "title": "스티브 지소와의 해저 생활",
+    "original_title": "The Life Aquatic with Steve Zissou",
+    "release_year": 2004,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/mfe3A0MMTFJPZANGLQaAvIXBbBa.jpg",
+    "backdrop_path": "/5zSm9LFd566T67yhcinso7eFQSx.jpg",
+    "overview": "해양 다큐멘터리를 만들며 명성을 얻었던 스티브 지소는 탐사 도중 정체를 알 수 없는 상어에게 오랜 동료를 잃는다. 그는 표범 무늬가 있는 그 상어를 찾아 복수하는 과정을 다음 작품에 담으려 하지만, 예전의 인기가 사라진 탓에 제작비를 구하기도 어렵다. 그때 자신이 지소의 아들일지도 모른다는 청년 네드가 찾아와 어머니에게 물려받은 유산을 탐사에 보탠다. 지소는 네드와 함께 개성 강한 선원들을 이끌고 낡은 탐사선 벨라폰테호에 오르고, 임신한 기자 제인도 취재를 위해 동행한다. 그러나 새로운 동료를 둘러싼 질투와 복잡한 감정에 해적의 위협까지 겹치면서, 상어 한 마리를 뒤쫓는 항해는 선장도 감당하기 어려운 모험으로 번져 간다.",
+    "runtime": 119,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "코미디",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 19644,
     "id": "19644",
     "title": "실미도",
@@ -15986,6 +17650,37 @@
     "runtime": 101,
     "countries": [
       "Iran"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 2517,
+    "id": "2517",
+    "imdb_id": "tt0408664",
+    "imdb_rating": 8,
+    "imdb_votes": 36519,
+    "title": "아무도 모른다",
+    "original_title": "誰も知らない",
+    "release_year": 2004,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/vAO1YIM3TzeKOJr4DVxvKHuND2w.jpg",
+    "backdrop_path": "/gCD0eMZW1pUitLzH93WYWJYQgGk.jpg",
+    "overview": "크리스마스 전에는 돌아오겠다는 메모와 약간의 돈을 남긴 채 어디론가 떠나버린 엄마. 열두 살의 장남 아키라, 둘째 교코, 셋째 시게루, 그리고 막내인 유키까지 네 명의 아이들은 엄마를 기다리며 하루하루를 보낸다. 아키라는 동생들을 돌보며 헤어지지 않으려고 최선을 다하지만, 겨울이 지나고 봄이 되어도 엄마는 나타나지 않는다. 시간이 흐를수록 엄마가 빨리 돌아오지 않을 것이라는 생각을 한 네 명의 아이들은 감당하기 벅찬 시간들을 서로에게 의지하며 함께 보내기 시작하는데…",
+    "runtime": 141,
+    "countries": [
+      "Japan"
     ],
     "genres": [
       "드라마"
@@ -16276,6 +17971,40 @@
     "genres": [
       "코미디",
       "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 5255,
+    "id": "5255",
+    "imdb_id": "tt0338348",
+    "imdb_rating": 6.6,
+    "imdb_votes": 278143,
+    "title": "폴라 익스프레스",
+    "original_title": "The Polar Express",
+    "release_year": 2004,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/kw8SOKnbQQSwMAgsZa1G5rSNBR2.jpg",
+    "backdrop_path": "/y8Mabq84N0d5fm83CWb9Zkltkwr.jpg",
+    "overview": "산타클로스가 정말 있는지 의심하기 시작한 소년은 크리스마스이브에 잠들지 못하고 바깥의 소리에 귀를 기울인다. 한밤중 굉음과 함께 거대한 증기기관차가 집 앞에 멈춰 서고, 차장은 북극으로 향하는 특별한 여행에 소년을 초대한다. 망설임 끝에 잠옷 차림으로 열차에 오른 소년은 저마다 기대와 걱정을 품고 모인 아이들과 낯선 동행을 시작한다. 따뜻한 초콜릿과 신나는 소동이 이어지는 객실 밖에는 눈 덮인 산과 얼어붙은 호수, 예측할 수 없는 위험이 기다리고 있다. 잃어버린 승차권을 돌려주려던 작은 행동은 소년을 열차의 지붕과 기관실까지 이끌며 용기와 믿음을 시험한다. 크리스마스의 첫 선물이 기다린다는 북극에 가까워질수록, 소년은 눈에 보이는 것만으로 알 수 없는 세상을 만난다.",
+    "runtime": 100,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "애니메이션",
+      "가족",
+      "판타지"
     ],
     "awards": [],
     "lists": []
@@ -17123,6 +18852,40 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 1927,
+    "id": "1927",
+    "imdb_id": "tt0286716",
+    "imdb_rating": 5.7,
+    "imdb_votes": 297815,
+    "title": "헐크",
+    "original_title": "Hulk",
+    "release_year": 2003,
+    "directors": [
+      "이안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "director_collections": [
+      "ang_lee"
+    ],
+    "poster_path": "/lLyzJiq7EZoeZwFMCBq83jxdULR.jpg",
+    "backdrop_path": "/8vQBXqDbb30qNpBcNYwTesSg75.jpg",
+    "overview": "연구원 브루스 배너는 실험 사고로 감마선에 노출된 뒤, 분노할 때마다 엄청난 힘을 지닌 초록빛 거인으로 변한다. 통제할 수 없는 변화에 혼란을 겪는 그를 군과 연구자들이 뒤쫓기 시작한다. 브루스는 자신을 지키려는 사람들마저 위험에 빠뜨리는 힘의 근원을 찾으며, 잊고 있던 과거와 마주한다.",
+    "runtime": 138,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "SF",
+      "액션",
+      "드라마",
+      "모험"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 12456,
     "id": "12456",
     "imdb_id": "tt0354575",
@@ -17261,6 +19024,40 @@
     "imdb_rating": 7.9,
     "imdb_votes": 121664,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 1376,
+    "id": "1376",
+    "imdb_id": "tt0313670",
+    "imdb_rating": 7.4,
+    "imdb_votes": 15351,
+    "title": "달콤한 열여섯",
+    "original_title": "Sweet Sixteen",
+    "release_year": 2002,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/p5h50WEZQ4pRFffnSULqL4cEuLp.jpg",
+    "backdrop_path": "/xpdXXd5i1IN7d4eOhqAreApobxT.jpg",
+    "overview": "켄 로치 감독이 만든 암울한 성장 영화. 스코틀랜드의 한 어촌 마을에 사는 직업이 없는 10대 소년 리엄의 어머니는 그의 16번째 생일날 교도소에서 석방될 예정이다. 이제 그는 결코 가져보지 못했던 평범한 가정생활을 꿈꾸며 돈을 모으기 위해 노력한다. 그리고 그 평범한 가정 생활이란, 낭비만 일삼는 엄마의 남자친구 스탠과 천박한 할아버지에게서 벗어나 안전한 피난처를 만들어 낸다는 것을 의미한다.",
+    "runtime": 106,
+    "countries": [
+      "United Kingdom",
+      "Germany",
+      "Spain"
+    ],
+    "genres": [
+      "범죄",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 590,
@@ -17722,7 +19519,9 @@
     "imdb_id": "tt0291172",
     "imdb_rating": 7.5,
     "imdb_votes": 10707,
-    "director_collections": []
+    "director_collections": [
+      "dardenne_brothers"
+    ]
   },
   {
     "tmdb_id": 194,
@@ -18204,6 +20003,70 @@
     "lists": []
   },
   {
+    "tmdb_id": 35824,
+    "id": "35824",
+    "imdb_id": "tt0279977",
+    "imdb_rating": 6.9,
+    "imdb_votes": 3342,
+    "title": "네비게이터",
+    "original_title": "The Navigators",
+    "release_year": 2001,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/x0p4LnzBEipEIfQHZaGU15UIrfg.jpg",
+    "backdrop_path": "/y95AoP4rFVhd2GwKZSy14JYXXCT.jpg",
+    "overview": "제리, 폴, 믹 등은 철도청 소속의 노동자이다. 그런데 민영화 정책으로 인해 ‘회사’로 소속이 바뀐 이들은 강제로 휴직을 하거나 일터를 다른 곳으로 옮기는 등 큰 변화를 겪는다. 그리고 겨우 일자리를 지킨 이들은 훨씬 나빠진 노동 환경을 견뎌야 한다.",
+    "runtime": 96,
+    "countries": [
+      "United Kingdom",
+      "Germany",
+      "Spain"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 25051,
+    "id": "25051",
+    "imdb_id": "tt0278413",
+    "imdb_rating": 6.8,
+    "imdb_votes": 2042,
+    "title": "디스턴스",
+    "original_title": "ディスタンス",
+    "release_year": 2001,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/a1mNyF7SNVUucHkdhYnumFvQNT8.jpg",
+    "backdrop_path": "/AmxoQmn7CkHEpdymf6WO8bo6gg2.jpg",
+    "overview": "종교집단이 도쿄의 상수도를 오염시켜 수많은 희생자를 낸 지 세 해가 흐른 여름, 네 사람이 산속 호수를 찾는다. 이들은 범행에 가담했다가 숨진 이들의 가족으로, 상실의 슬픔과 가해자에게 연결된 기억을 함께 안고 있다. 조문을 마치고 돌아가려던 일행은 타고 온 차가 사라진 것을 발견하고, 인적 드문 숲에서 밤을 맞을 처지가 된다. 옛 신도 사카타 역시 이동수단을 잃자, 사람들을 이끌고 범인들이 마지막 시간을 보낸 오두막으로 향한다. 낯선 사람과 함께 머물러야 하는 집 안에는 떠난 이들의 흔적이 남아 있고, 묻어두었던 대화와 이별의 순간이 되살아난다. 세상이 하나의 사건으로 기억하는 죽음 앞에서, 남겨진 사람들은 끝내 묻지 못한 질문을 서로의 침묵 속에서 더듬는다.",
+    "runtime": 132,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 9428,
     "id": "9428",
     "title": "로얄 테넌바움",
@@ -18240,7 +20103,9 @@
     "imdb_id": "tt0265666",
     "imdb_rating": 7.6,
     "imdb_votes": 340868,
-    "director_collections": []
+    "director_collections": [
+      "wes_anderson"
+    ]
   },
   {
     "tmdb_id": 1018,
@@ -18485,6 +20350,41 @@
     "imdb_rating": 7.1,
     "imdb_votes": 2136,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 44768,
+    "id": "44768",
+    "imdb_id": "tt0289054",
+    "imdb_rating": 6.7,
+    "imdb_votes": 3144,
+    "title": "붉은 다리 아래 따뜻한 물",
+    "original_title": "赤い橋の下のぬるい水",
+    "release_year": 2001,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/ZHf0iThHCEC8RyPd2coy11sRFr.jpg",
+    "backdrop_path": "/j1xGWkNCBP3ozPJdgzOIgaOpXQv.jpg",
+    "overview": "직장을 잃고 부부 관계마저 흔들리는 요스케는 노인에게서 붉은 다리 곁의 집에 오래전 보물을 숨겨 두었다는 이야기를 듣는다. 노인이 세상을 떠난 뒤 그 말을 떠올린 그는 막막한 생활에서 벗어날 기회를 기대하며 작은 어촌으로 찾아간다. 하지만 그 집에서 만난 것은 바라던 보물보다도 기묘한 비밀을 지닌 사에코라는 여인으로, 그녀의 몸에서는 따뜻한 물이 흘러나온다. 요스케는 사에코가 드러내는 낯선 충동과 외로움에 이끌려 가까워지고, 마을 어부들과 일을 하면서 새로운 생활에 발을 들인다. 돈을 얻으려던 여행은 어느새 한 사람의 몸과 마음을 이해하려는 시간으로 바뀌지만, 그녀의 과거는 그에게 질투와 불안을 일으킨다. 붉은 다리 아래 머문 남자의 삶에 뜻밖의 온기가 스며드는데...",
+    "runtime": 119,
+    "countries": [
+      "France",
+      "Japan"
+    ],
+    "genres": [
+      "판타지",
+      "드라마",
+      "코미디",
+      "로맨스"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 855,
@@ -19421,6 +21321,40 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 37691,
+    "id": "37691",
+    "imdb_id": "tt0212826",
+    "imdb_rating": 7,
+    "imdb_votes": 6464,
+    "title": "빵과 장미",
+    "original_title": "Bread and Roses",
+    "release_year": 2000,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/aNk0yx0xRcs66OdByiy2pJaFhI6.jpg",
+    "backdrop_path": "/qcgd7d97vnEOZr9dmNJDtjc7HMb.jpg",
+    "overview": "In Los Angeles, undocumented Mexican immigrant Maya finds work as a janitor through her sister, Rosa. However, as both work non-union, conditions are grim. After enduring abuse from her superiors, Maya is open to the pro-union rhetoric offered by organiser Sam Shapiro. Rosa, meanwhile, is far less interested in clashing with management, given the needs of her family, and a rift forms between the sisters.",
+    "runtime": 110,
+    "countries": [
+      "United Kingdom",
+      "Germany",
+      "Spain"
+    ],
+    "genres": [
+      "코미디",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 13898,
     "id": "13898",
     "title": "써클",
@@ -19693,7 +21627,43 @@
     "imdb_id": "tt0190332",
     "imdb_rating": 7.8,
     "imdb_votes": 299173,
-    "director_collections": []
+    "director_collections": [
+      "ang_lee"
+    ]
+  },
+  {
+    "tmdb_id": 2655,
+    "id": "2655",
+    "imdb_id": "tt0161081",
+    "imdb_rating": 6.6,
+    "imdb_votes": 148231,
+    "title": "왓 라이즈 비니스",
+    "original_title": "What Lies Beneath",
+    "release_year": 2000,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/hOSwMrLOVZ4VRjlYB0rwATkvwa9.jpg",
+    "backdrop_path": "/dN0Y9PpPjW8pX4ZcdxarzswI2K6.jpg",
+    "overview": "딸을 대학에 보낸 클레어는 남편 노먼과 호숫가 집에 남아, 갑자기 조용해진 일상과 허전함을 견딘다. 일 년 전 교통사고의 기억이 흐릿한 그녀는 이웃 부부의 다툼을 목격한 뒤 사라진 아내에게 무슨 일이 생겼는지 걱정한다. 그러던 중 저절로 열리는 문과 이상한 소리가 이어지고, 물이 찬 욕조에는 낯선 여자의 모습이 비친다. 남편은 불안이 만들어낸 현상이라 여기며 치료를 권하지만, 클레어에게는 누군가 자신에게 말을 걸고 있다는 느낌이 점점 분명해진다. 아무도 확신을 나누어주지 않자 그녀는 스스로 이웃의 행적과 집 안에 남은 단서들을 조사하기 시작한다. 물 위에 떠오르는 얼굴을 따라갈수록, 클레어는 낯선 존재의 비밀뿐 아니라 자신이 잊어버린 시간까지 마주해야 한다.",
+    "runtime": 130,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "공포",
+      "미스터리",
+      "스릴러"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 44379,
@@ -19802,6 +21772,38 @@
     "imdb_rating": 7,
     "imdb_votes": 1918,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 8358,
+    "id": "8358",
+    "imdb_id": "tt0162222",
+    "imdb_rating": 7.8,
+    "imdb_votes": 701655,
+    "title": "캐스트 어웨이",
+    "original_title": "Cast Away",
+    "release_year": 2000,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/cA1fQvEump2xc1fUd9Rl5VyzDB2.jpg",
+    "backdrop_path": "/oCFVYPXI4IfhtF3GapU2jkDicDI.jpg",
+    "overview": "배송회사 직원 척 놀랜드는 분 단위로 일정을 관리하며 세계를 누비느라 사랑하는 켈리와 함께할 시간마저 자주 미룬다. 크리스마스에도 출장에 오른 그는 폭풍 속에서 비행기 추락 사고를 겪고, 가까스로 목숨을 건진 채 무인도에 떠밀려 온다. 시계와 업무 계획이 소용없는 곳에서 척은 물을 구하고 불을 피우며 끼니를 해결하는 일부터 다시 배워야 한다. 바다 건너 구조대가 올 것이라는 기대도 시간이 흐를수록 희미해지고, 파도와 적막만 가득한 일상은 그의 마음까지 위협한다. 해변에 떠밀려 온 물건들을 생존 도구로 바꾸며 버티는 그에게는 켈리의 사진과 다시 만나겠다는 희망이 남아 있다. 돌아갈 날짜를 정할 수 없는 남자는 오늘을 견뎌 내며, 수평선 너머의 삶으로 향할 방법을 찾는다.",
+    "runtime": 143,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 21531,
@@ -19925,6 +21927,40 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 22267,
+    "id": "22267",
+    "imdb_id": "tt0134154",
+    "imdb_rating": 6.7,
+    "imdb_votes": 15440,
+    "title": "라이드 위드 데블",
+    "original_title": "Ride with the Devil",
+    "release_year": 1999,
+    "directors": [
+      "이안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "director_collections": [
+      "ang_lee"
+    ],
+    "poster_path": "/88CM45CE9jVpQApT1xqw47MGf6W.jpg",
+    "backdrop_path": "/yBkZyxzIl46PVgFEDsTCtoGd5F4.jpg",
+    "overview": "남북전쟁이 시작된 미주리에서 독일 이민자의 아들 제이크는 친구 잭의 농장이 습격당하고 그의 아버지가 살해되는 일을 겪는다. 두 청년은 남부를 지지하는 비정규 유격대에 들어가, 이웃끼리 서로를 적으로 겨누는 싸움에 뛰어든다. 매복과 기습이 일상이 된 부대에서 제이크는 자유를 얻은 흑인 홀트와 함께 지내지만, 같은 편 안에서도 출신에 대한 의심과 잔인함을 마주한다. 겨울을 피해 농가 근처에 숨어 지내던 이들 앞에 미망인 수가 나타나고, 잭과 수는 불안한 나날 속에서 가까워진다. 잠시 찾아온 온기와 달리 전쟁은 민간인의 삶까지 파고들며 복수의 이유를 끝없이 만들어 낸다. 동료에 대한 믿음과 소속 집단의 증오가 같지 않음을 느끼는 제이크는, 자신이 지키려는 삶을 묻기 시작한다.",
+    "runtime": 138,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "전쟁",
+      "로맨스",
+      "서부"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 11489,
     "id": "11489",
     "title": "로제타",
@@ -19965,7 +22001,9 @@
     "imdb_id": "tt0200071",
     "imdb_rating": 7.4,
     "imdb_votes": 17542,
-    "director_collections": []
+    "director_collections": [
+      "dardenne_brothers"
+    ]
   },
   {
     "tmdb_id": 603,
@@ -20289,7 +22327,9 @@
     "imdb_id": "tt0165078",
     "imdb_rating": 7.6,
     "imdb_votes": 16264,
-    "director_collections": []
+    "director_collections": [
+      "hirokazu_koreeda"
+    ]
   },
   {
     "tmdb_id": 25660,
@@ -20592,6 +22632,40 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 68528,
+    "id": "68528",
+    "imdb_id": "tt0155796",
+    "imdb_rating": 7.2,
+    "imdb_votes": 1708,
+    "title": "간장 선생",
+    "original_title": "カンゾー先生",
+    "release_year": 1998,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/uBB8JObZ9lr58iHnn7UE87AHiwX.jpg",
+    "backdrop_path": "/fjNM6qTGr9DMP6dkMjfls29NSXZ.jpg",
+    "overview": "전쟁의 상처가 진하게 묻어나는 1945년, 일본의 항복을 눈 앞에 둔 어느 날. 섬마을 의사인 아카기는 의사로서 평생 성실하게 지켜왔던 직업적 신념을 실천하리라 결심한다. 방탕한 중, 모르핀 중독자 외과 의사인 옛 친구들과 함께 다카기는 많은 사람들이 국민 영양 상태가 부실한 나라의 주요 사망 원인인 유행성 간염으로 고생하고 있는 현실을 걱정한다. 그들 모두는 군국주의 일본 사회에서 소외당한 사람들이다. 마을 출신으로 때로 몸을 팔기도하는 야성적인 소녀 소노꼬는 다카기의 간호사가 된다. 다카기의 헌신적인 자세에 감동한 소노꼬는 이 평범하지 않은 의사를 사랑하게 되고 남은 여생을 그와 함께 하고 싶어한다. 포로 수용소에서 탈출한 부상당한 네덜란드 병사가 합류하면서 그들의 작은 모임은 모양을 갖추게 되고, 성능 좋은 현미경을 발명해 간염균의 원인을 발견하려는 다카기의 개인적 열망에 힘이 되기 위해 그들 모두는 하나가 된다. 언제가 될지 모르는 실현의 날까지 그들은 다카기의 영원한 동반자로 남고자 하는데.",
+    "runtime": 128,
+    "countries": [
+      "France",
+      "Japan"
+    ],
+    "genres": [
+      "코미디",
+      "드라마",
+      "역사"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 86266,
     "id": "86266",
     "title": "강원도의 힘",
@@ -20705,6 +22779,41 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 8129,
+    "id": "8129",
+    "imdb_id": "tt0151691",
+    "imdb_rating": 7.4,
+    "imdb_votes": 9466,
+    "title": "내 이름은 조",
+    "original_title": "My Name Is Joe",
+    "release_year": 1998,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/3qUWbQjtNQFX26QOENPIkck9KOJ.jpg",
+    "backdrop_path": "/7HS8YSbD37UvS3XABBjOnKKsbc5.jpg",
+    "overview": "알코 올중독자였던 죠는 마침내 술을 끊는다. 실직했지만 기운이 넘치는 그는 글라스고우의 약체 풋볼팀 지도에 정성을 기울인다. 사라는 자신의 일에 열정을 가지고 있는 순회 보건원 이다. 죠와 사라는 우연히 리암과 사빈의 집에서 서로를 만나게 되고 다소 나쁜 출발을 하는 듯 하더니 둘은 곧 사랑에 빠진다.",
+    "runtime": 105,
+    "countries": [
+      "United Kingdom",
+      "Germany",
+      "Spain",
+      "France",
+      "Italy"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 857,
     "id": "857",
     "imdb_id": "tt0120815",
@@ -20770,7 +22879,9 @@
     "imdb_id": "tt0128445",
     "imdb_rating": 7.6,
     "imdb_votes": 210617,
-    "director_collections": []
+    "director_collections": [
+      "wes_anderson"
+    ]
   },
   {
     "tmdb_id": 452,
@@ -21409,7 +23520,9 @@
     "imdb_id": "tt0119349",
     "imdb_rating": 7.3,
     "imdb_votes": 64539,
-    "director_collections": []
+    "director_collections": [
+      "ang_lee"
+    ]
   },
   {
     "tmdb_id": 44361,
@@ -21481,7 +23594,9 @@
     "imdb_id": "tt0120408",
     "imdb_rating": 7.3,
     "imdb_votes": 7229,
-    "director_collections": []
+    "director_collections": [
+      "shohei_imamura"
+    ]
   },
   {
     "tmdb_id": 409,
@@ -21738,6 +23853,39 @@
     ]
   },
   {
+    "tmdb_id": 686,
+    "id": "686",
+    "imdb_id": "tt0118884",
+    "imdb_rating": 7.5,
+    "imdb_votes": 319770,
+    "title": "콘택트",
+    "original_title": "Contact",
+    "release_year": 1997,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/qrPziDNhXLCrOShs3cPY1Arb71J.jpg",
+    "backdrop_path": "/aOzTr5FxlS06ppd5a5KaqKwOPgx.jpg",
+    "overview": "어린 시절 아버지와 무선 교신을 즐기던 엘리 애로웨이는 우주 어딘가에 다른 생명이 있으리라는 믿음으로 천문학자가 된다. 외계 문명의 흔적을 찾는 연구는 성과가 없다는 비판과 예산 부족에 시달리지만, 엘리는 우주의 신호에 귀를 기울인다. 그러던 어느 날 베가에서 규칙적인 전파가 도착하고, 신호 속에 복잡한 장치를 만드는 설계도가 담겨 있다는 사실이 드러난다. 인류를 먼 곳으로 데려갈지도 모를 발견 앞에서 정부와 과학계가 움직이기 시작하고, 기대만큼이나 두려움도 커진다. 엘리는 신호를 더 알고 싶지만, 장치를 만들고 탑승자를 고르는 과정에는 정치와 종교의 판단까지 끼어든다. 끝없이 기다린 응답이 세상을 뒤흔들 때, 그녀는 미지의 존재를 만날 기회를 얻을 수 있을까?",
+    "runtime": 150,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "SF",
+      "미스터리"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 9746,
     "id": "9746",
     "imdb_id": "tt0119485",
@@ -21991,6 +24139,39 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 13685,
+    "id": "13685",
+    "imdb_id": "tt0115734",
+    "imdb_rating": 6.9,
+    "imdb_votes": 89590,
+    "title": "바틀 로켓",
+    "original_title": "Bottle Rocket",
+    "release_year": 1996,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "poster_path": "/6E7mJ5wpzTFbYFbJvTzzZ8Til9C.jpg",
+    "backdrop_path": "/yTDwyUEYHZTK35z7Iyp4QHxvVj9.jpg",
+    "overview": "앤소니는 만성 피로로 입원해 있던 병원에서 퇴원한다. 그것도 의사가 보고 있는 가운데 침대 시트로 줄을 만들어 창문으로 탈출한 것이다. 왜냐하면 그의 둘도 없는 친구 디그난에게 신나는 재미를 보여주기 위한 단 한가지 이유로. 3명의 텍사스 소년들이 가치있는 우정과 좌절과 의기 투합의 면모를 보여 주지만 때때로 어리숙함을 피할 수 없다. 이들은 특히 서로간에 필요한 존재로 친하고 항상 무엇인가 색다르고 화끈한 것을 찾아 헤맨다. 그것은 물론 앤소니는 참사랑을 원하고, 밥은 가정을 항상 그리워하고 디그난은 자신의 위치를 못잡고 갈팡질팡 도둑과 음악가 사이에서 방황한다. 이때 괴노인 웬디를 만나고 이 세명의 악동은 도둑이 되기로 결심한다. 그렇게 사건들이 시작된다. 세명의 혈기 왕성한 소년 도둑들이 사회 생활을 하면서 우정과 명예, 의무에 대한 중대함을 깨닫게 되는데.",
+    "runtime": 91,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "범죄",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 197,
     "id": "197",
     "title": "브레이브하트",
@@ -22145,7 +24326,9 @@
     "imdb_id": "tt0114388",
     "imdb_rating": 7.7,
     "imdb_votes": 140335,
-    "director_collections": []
+    "director_collections": [
+      "ang_lee"
+    ]
   },
   {
     "tmdb_id": 406,
@@ -22221,6 +24404,41 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 2143,
+    "id": "2143",
+    "imdb_id": "tt0115832",
+    "imdb_rating": 6.7,
+    "imdb_votes": 3776,
+    "title": "칼라 송",
+    "original_title": "Carla's Song",
+    "release_year": 1996,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/jQtbHH07alTI1knOmt8ZabU6p3c.jpg",
+    "backdrop_path": "/mBc5ehhLAEoOgbUSSsp6gQFDrnO.jpg",
+    "overview": "1987년 스코틀랜드 글래스고우시의 버스운전수 조지 레녹스는 자신의 버스에 무임승차한 칼라라는 여자를 알게 된다. 거리의 무용수로 난민수용소에 살고 있는 칼라는 무정부 상태로 친 소노사파와 민족해방군, 반정부군이 대립하고 있는 니카라과의 민족해방군 위문공연단의 무용수다. 그녀는 반정부군 게릴라의 습격으로 남자친구가 반군에게 무참히 짓밟히는 현장을 목격하고 그 충격을 이기지 못해 영국으로 도망쳐 나왔다. 두 사람이 가까워지던중 칼라의 자살기도가 있게 되고, 그 원인이 옛 애인 안토니오임을 알게된 조지는 안토니오를 찾으러 칼라와 니카라과로 간다.",
+    "runtime": 125,
+    "countries": [
+      "Germany",
+      "Spain",
+      "United Kingdom"
+    ],
+    "genres": [
+      "전쟁",
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 58777,
     "id": "58777",
     "title": "크리스마스엔 눈이 올까요?",
@@ -22292,6 +24510,41 @@
     "director_collections": [
       "coen_brothers"
     ]
+  },
+  {
+    "tmdb_id": 24183,
+    "id": "24183",
+    "imdb_id": "tt0117398",
+    "imdb_rating": 7.7,
+    "imdb_votes": 9126,
+    "title": "프로메제",
+    "original_title": "La Promesse",
+    "release_year": 1996,
+    "directors": [
+      "장피에르 다르덴",
+      "뤽 다르덴"
+    ],
+    "directors_en": [
+      "Jean-Pierre Dardenne",
+      "Luc Dardenne"
+    ],
+    "director_collections": [
+      "dardenne_brothers"
+    ],
+    "poster_path": "/eNwJWZp71v6nISXj1TyX3Gt1A5y.jpg",
+    "backdrop_path": "/1B5aXOwtCGicwd2gEiH45flqtrW.jpg",
+    "overview": "자동차 정비를 배우는 소년 이고르에게는 더 중요한 일이 있다. 바로 불법이민자에게 집과 일자리를 알선해주는 아버지를 돕는 것이다. 그러던 중 한 남자가 일하다가 사고로 사망하고, 죽기 직전 이고르에게 아내와 아이를 부탁한다. 이고르는 그의 죽음과 시체를 숨기지만 남자와 한 약속 때문에 마음 속 갈등이 점점 커져간다.",
+    "runtime": 94,
+    "countries": [
+      "Belgium",
+      "Luxembourg",
+      "Tunisia"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 10534,
@@ -22431,6 +24684,41 @@
     "imdb_rating": 6.8,
     "imdb_votes": 2600,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 38884,
+    "id": "38884",
+    "imdb_id": "tt0114671",
+    "imdb_rating": 7.5,
+    "imdb_votes": 13067,
+    "title": "랜드 앤 프리덤",
+    "original_title": "Land and Freedom",
+    "release_year": 1995,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/5UpEn8ftVbpIprIMBgezDTpDbRV.jpg",
+    "backdrop_path": "/nKGVLehRRJt2UK2Hn9JvNAzd4C6.jpg",
+    "overview": "1994년 영국 리버풀. 할아버지의 유품을 정리하던 손녀는 낡은 가방 하나를 발견한다. 오래된 편지, 빛바랜 신문, 한 줌의 흙. 그리고 미처 알지 못한 낯선 청춘의 얼굴이 담겨 있다. 1936년 스페인 바르셀로나. 더 나은 세상을 꿈꾸며 낯선 땅에 도착한 영국 청년 ‘데이빗’. 세계 각지에서 같은 이상을 품고 모인 동료들과 사랑과 우정, 뜨거운 신념으로 가득한 나날을 보낸다.",
+    "runtime": 110,
+    "countries": [
+      "United Kingdom",
+      "Spain",
+      "Germany"
+    ],
+    "genres": [
+      "전쟁",
+      "드라마",
+      "역사"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 19101,
@@ -22757,7 +25045,9 @@
     "imdb_id": "tt0109830",
     "imdb_rating": 8.8,
     "imdb_votes": 2559715,
-    "director_collections": []
+    "director_collections": [
+      "robert_zemeckis"
+    ]
   },
   {
     "tmdb_id": 46785,
@@ -22787,6 +25077,68 @@
     "genres": [
       "드라마",
       "가족"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 18872,
+    "id": "18872",
+    "imdb_id": "tt0113725",
+    "imdb_rating": 7.5,
+    "imdb_votes": 8880,
+    "title": "환상의 빛",
+    "original_title": "幻の光",
+    "release_year": 1995,
+    "directors": [
+      "고레에다 히로카즈"
+    ],
+    "directors_en": [
+      "Hirokazu Kore-eda"
+    ],
+    "director_collections": [
+      "hirokazu_koreeda"
+    ],
+    "poster_path": "/1UOp39IusdtQa1jVlJ6Ne7CqrpU.jpg",
+    "backdrop_path": "/bk8RQN88Hh5jusTKydxCJfDlDNg.jpg",
+    "overview": "학창 시절 행방불명 된 할머니의 기억으로부터 자유롭지 못한 유미코는 동네에서 함께 자란 이쿠오와의 결혼 후 갓 태어난 아기를 돌보며 소소한 행복 속에 살고 있다. 하지만 여느 때와 다름없었던 어느 날, 이쿠오의 자살은 평화롭던 유미코의 일상을 산산조각 낸다. 세월이 흘러 무뎌진 상처를 안고 재혼하게 된 그녀는 문득문득 일상을 파고드는 이쿠오의 기억으로 괴로워하는데…",
+    "runtime": 110,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 49980,
+    "id": "49980",
+    "imdb_id": "tt0110296",
+    "imdb_rating": 7.4,
+    "imdb_votes": 4195,
+    "title": "레이디버드 레이디버드",
+    "original_title": "Ladybird Ladybird",
+    "release_year": 1994,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/14sAtrim0RpkI1eZSZ3m5etp5Wz.jpg",
+    "backdrop_path": "/cNftai0xQHlb3wiqWlFioAWNWwF.jpg",
+    "overview": "네 명의 아이들을 키우며 힘겹게 살아가는 매기. 어느 날, 그녀가 외출한 사이 집에 불이 나고, 첫째 아이가 다치게 된다. 사건을 조사하던 사회복지부는 미혼모에다 노동계층인 그녀가 아이를 키우기에 부적격하므로 아이들을 떼어놓아야 한다고 판정하는데…",
+    "runtime": 101,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마"
     ],
     "awards": [],
     "lists": []
@@ -23017,6 +25369,40 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 10451,
+    "id": "10451",
+    "imdb_id": "tt0111797",
+    "imdb_rating": 7.8,
+    "imdb_votes": 25813,
+    "title": "음식남녀",
+    "original_title": "飲食男女",
+    "release_year": 1994,
+    "directors": [
+      "이안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "director_collections": [
+      "ang_lee"
+    ],
+    "poster_path": "/2qwk3DQZS5dMPulYwXZgO8BGW6o.jpg",
+    "backdrop_path": "/tllmUjmEQKF0OaH7FgqZYnLBsYB.jpg",
+    "overview": "유명 호텔 요리사이자 아버지 '주사부'  기독교 신자 첫째 딸 '가진'  커리어우먼 둘째 딸 '가천'  패스트푸드 아르바이트생 막내 '가령'  주사부는 나이가 들면서 미각을 잃어감과 동시에 가족들과 흩어져 살게 된다.  결혼과 사랑을 위해 독립을 계획한 사랑하는 세 딸을 위해,  아버지는 오늘도 저녁 식사를 준비하고 가족들을 초대하는데...",
+    "runtime": 124,
+    "countries": [
+      "Taiwan",
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 143195,
     "id": "143195",
     "title": "태백산맥",
@@ -23203,7 +25589,41 @@
     "imdb_id": "tt0107156",
     "imdb_rating": 7.6,
     "imdb_votes": 19303,
-    "director_collections": []
+    "director_collections": [
+      "ang_lee"
+    ]
+  },
+  {
+    "tmdb_id": 62463,
+    "id": "62463",
+    "imdb_id": "tt0107920",
+    "imdb_rating": 7.3,
+    "imdb_votes": 5372,
+    "title": "레이닝 스톤",
+    "original_title": "Raining Stones",
+    "release_year": 1993,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/sL7BB2rqjH7csr4Szr46RKaz15R.jpg",
+    "backdrop_path": "/icnXFrLWlwuWqXeMR863z6SxOyW.jpg",
+    "overview": "중년의 실직 가장 밥(브루스 존스)과 토미(릭키 톰린슨)는 집 근처 들판에서 양을 훔치지만 그들이 레스토랑에서 양고기를 파는 사이 밥줄인 밥의 고물밴이 사라진다. 밥은 일곱 살된 딸 콜린의 성찬식 옷을 사주기 위해 갖은 일을 다 해보지만 제대로 되는 일은 하나도 없다. 급기야 아내에게 거짓말을 하고 융자를 받지만 융자회사는 밥의 채무 변제 능력이 부족함을 알고 그 일을 사채 회사로 넘긴다. 사채 업자는 밥의 집에 와 아내 앤(줄리 브라운)을 협박하고 화가 난 밥은 그를 찾아나선다. 그러나 술에 취한 사채업자는 밥과의 싸움 중 차를 타고 도망가다 기둥에 부딪혀 죽는다.  밥은 신부를 찾아가 고해하지만 신부는 그에게 아무 말도 하지 말 것을 당부하고 그들은 콜린의 성찬식을 치른다. 경찰들이 밥의 집을 찾아왔다 그들이 교회에 있음을 알고 교회로 밥을 찾아온다. 교회를 나서다 밥은 경찰을 만나지만 경찰에게서 없어진 밴을 찾았다는 말을 듣는데...",
+    "runtime": 90,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "범죄"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 41878,
@@ -24044,6 +26464,39 @@
     "lists": []
   },
   {
+    "tmdb_id": 9374,
+    "id": "9374",
+    "imdb_id": "tt0104070",
+    "imdb_rating": 6.7,
+    "imdb_votes": 154158,
+    "title": "죽어야 사는 여자",
+    "original_title": "Death Becomes Her",
+    "release_year": 1992,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/kkWxyyyWFK5KNk9WVwQuGEC9H9H.jpg",
+    "backdrop_path": "/8vdJJjtbaPnfAgqyvLtFwlCSNdi.jpg",
+    "overview": "화려한 무대의 여배우 매들린은 오랜 라이벌이자 친구인 헬렌에게서 성형외과 의사 어니스트를 빼앗아 결혼한다. 그로부터 십여 년이 지나 매들린의 인기는 시들고 얼굴에는 세월의 흔적이 짙어지며, 한때 촉망받던 어니스트도 시신을 단장하는 장의사로 전락해 술에 의지한다. 그러던 어느 날, 실연의 상처로 무너졌던 헬렌이 몰라볼 만큼 아름다운 모습의 베스트셀러 작가가 되어 두 사람 앞에 나타난다. 헬렌의 눈부신 변신에 질투와 초조함으로 몸부림치던 매들린은 결국 신비로운 여인 리즐을 찾아가고, 그녀에게서 영원한 젊음을 약속하는 한 병의 묘약을 건네받는다. 젊음과 아름다움에 사로잡힌 두 여자의 끝없는 질투와 복수극, 그 한가운데에 놓인 어니스트의 운명은 어떻게 될까?",
+    "runtime": 104,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "판타지",
+      "공포"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 41764,
     "id": "41764",
     "title": "최선의 의도",
@@ -24599,6 +27052,39 @@
     "lists": []
   },
   {
+    "tmdb_id": 25296,
+    "id": "25296",
+    "imdb_id": "tt0105652",
+    "imdb_rating": 7.2,
+    "imdb_votes": 5447,
+    "title": "쿵후 선생",
+    "original_title": "推手",
+    "release_year": 1991,
+    "directors": [
+      "이안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "director_collections": [
+      "ang_lee"
+    ],
+    "poster_path": "/e0iPSzG0Q5Vvo0M2CfINMEuxrfL.jpg",
+    "backdrop_path": "/2rRyAY9IbykdzkYZULoWCInw5j3.jpg",
+    "overview": "태극권을 가르치던 주 선생은 은퇴한 뒤 아들 가족과 살기 위해 미국으로 건너오지만, 낯선 집의 생활은 편안하지 않다. 영어를 못하는 그와 중국어를 모르는 며느리 마사는 같은 공간에서 하루를 보내면서도 서로의 뜻을 전할 방법이 마땅치 않다. 소설을 쓰는 마사에게 시아버지의 습관은 집중을 깨는 방해가 되고, 주 선생에게 그녀의 반응은 자신을 밀어내는 태도로 느껴진다. 아들은 아버지를 모셔야 한다는 책임과 아내를 이해하려는 마음 사이에서 두 사람의 말과 감정을 번역하느라 지쳐간다. 주 선생은 중국 문화센터에서 요리를 가르치는 진 여사를 만나 모처럼 자신의 언어로 외로움을 나누게 된다. 가족에게 짐이 되고 싶지 않은 노인은 함께 산다는 일의 의미와 자신의 자리를 다시 생각한다.",
+    "runtime": 105,
+    "countries": [
+      "Taiwan",
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "코미디"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 280,
     "id": "280",
     "imdb_id": "tt0103064",
@@ -24628,6 +27114,38 @@
       "액션",
       "스릴러",
       "SF"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 59058,
+    "id": "59058",
+    "imdb_id": "tt0100491",
+    "imdb_rating": 7,
+    "imdb_votes": 5334,
+    "title": "하층민들",
+    "original_title": "Riff-Raff",
+    "release_year": 1991,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/4IMy908JxRDw9xYPuJ0OLFy0cjK.jpg",
+    "backdrop_path": "/5jvyHDS0mxxec1CdoJRQOMVSoqI.jpg",
+    "overview": "동료들과 함께 버려진 집에서 지내는 스티비는 공사장에서 일하는 일용직 노동자이다. 하루는 일터에서 도둑맞은 핸드백을 발견하고 이를 가방의 주인에게 돌려주는데, 그렇게 만난 스티비와 수잔은 서로 사랑에 빠지고 곧 동거를 시작한다. 가난한 스티비와 노래에 소질이 없는 가수 지망생 수잔은 과연 어떤 삶을 꾸려나갈 수 있을까.",
+    "runtime": 95,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "코미디",
+      "드라마"
     ],
     "awards": [],
     "lists": []
@@ -24974,6 +27492,71 @@
     ]
   },
   {
+    "tmdb_id": 196,
+    "id": "196",
+    "imdb_id": "tt0099088",
+    "imdb_rating": 7.5,
+    "imdb_votes": 530516,
+    "title": "빽 투 더 퓨쳐 3",
+    "original_title": "Back to the Future Part III",
+    "release_year": 1990,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/41LbKMISSojm34dqdpjyoCzxx9G.jpg",
+    "backdrop_path": "/AtF7TESJEMmImBRUj9Z7HmW2ZH0.jpg",
+    "overview": "1955년에 남겨진 마티는 박사의 흔적을 찾는다. 브라운 박사가 1855년으로 갔음을 알게 되고, 폐광 속에 숨겨져 있던 드로리안을 찾아낸다. 1855년의 서부에 도착한 마티는 드로리안의 고장으로 곤경에 빠지지만, 맥플라이 가문의 선조인 세이머스와 매기 부부의 도움을 받고 박사도 만난다. 고장 난 드로리안으로 시간 여행을 하기위해서는 그에 달하는 속도가 유지되어야 하고, 박사와 마티는 그 속도를 얻기 위해 기관차를 이용할 위험한 계획을 세운다. 하지만 박사는 여교사인 클라라와 사랑에 빠져서 그 시대에 남고 싶어한다.",
+    "runtime": 117,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "코미디",
+      "SF"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 47869,
+    "id": "47869",
+    "imdb_id": "tt0099768",
+    "imdb_rating": 6.9,
+    "imdb_votes": 5564,
+    "title": "숨겨진 계략",
+    "original_title": "Hidden Agenda",
+    "release_year": 1990,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/ceaYwvuTMfgRu7XCrLHmeK1LDzN.jpg",
+    "backdrop_path": "/7K6al25y1WBolpXO1RYjvhwYNBz.jpg",
+    "overview": "폭력과 불신이 만연한 북아일랜드에서 인권 침해를 조사하던 미국인 변호사 폴 설리번이 정보원을 만나러 갔다가 살해된다. 그가 죽기 전 건네받았던 녹음테이프는 사라지고, 남겨진 동료 잉그리드는 사건이 단순한 충돌로 처리되는 것을 받아들일 수 없다. 영국에서 파견된 수사관 케리건은 잉그리드의 도움을 받아 폴의 마지막 행적과 테이프를 만든 인물을 추적한다. 수사는 숨어 지내는 전직 정보 장교에게 이어지고, 북아일랜드의 현장 너머 정치권과 보안 조직을 잇는 의혹이 모습을 드러낸다. 증언을 확보하려는 두 사람 앞에는 진실을 감춰야 하는 자들의 압력과 위협이 가해진다. 법에 따라 살인을 밝히려던 케리건은 자신이 속한 체제에 불리한 사실까지 끝내 드러낼 수 있을까?",
+    "runtime": 108,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "스릴러"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 18311,
     "id": "18311",
     "title": "아비정전",
@@ -25258,6 +27841,38 @@
     "imdb_rating": 6,
     "imdb_votes": 120,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 185987,
+    "id": "185987",
+    "imdb_id": "tt0097694",
+    "imdb_rating": 7.8,
+    "imdb_votes": 4491,
+    "title": "검은 비",
+    "original_title": "黒い雨",
+    "release_year": 1989,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/azws1wRBy37PTbkf8wxbBkFFjYL.jpg",
+    "backdrop_path": "/zX4dTyfvFoyo7dTgQa9i6s3TY3r.jpg",
+    "overview": "후쿠야마 인근 마을에서 가족과 함께 살고 있는 시게마츠 시즈마는 수천 명의 목숨을 잔인하게 앗아가고 생존자들의 가혹한 삶을 영원히 남긴 비극적인 원자폭탄 투하 직후 아내와 조카와 함께 히로시마에 있었습니다.",
+    "runtime": 123,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마",
+      "역사"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 11709,
@@ -25561,6 +28176,39 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 165,
+    "id": "165",
+    "imdb_id": "tt0096874",
+    "imdb_rating": 7.8,
+    "imdb_votes": 635012,
+    "title": "빽 투 더 퓨쳐 2",
+    "original_title": "Back to the Future Part II",
+    "release_year": 1989,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/f6k9Dd6wDG6Ingkfu6TATo9GNqB.jpg",
+    "backdrop_path": "/w6tPctxWAsHoQXeKxxNOT6lYKpx.jpg",
+    "overview": "우여곡절 끝에 과거에서 현재로 무사히 돌아온 마티 맥플라이는 숨 고를 겨를도 없이 에메트 브라운 박사 손에 이끌려 미래로 향하는 드로리안에 또다시 몸을 싣는다. 이유인 즉슨, 미래의 마티 주니어가 대형 사고를 쳐 감옥에 간다는 것. 30년 뒤 미래인 2015년에 당도한 마티와 브라운 박사가 사건을 수습하는 동안, 마티와 원수지간인 비프 태넌이 인생을 바꿀 중요한 물건인 스포츠 연감과 함께 드로리안을 타고 과거로 사라진다. 다시 현대로 돌아온 마티와 브라운 박사는 뒤죽박죽이 되어 버린 세상에 소스라치게 놀라는데...",
+    "runtime": 108,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "코미디",
+      "SF"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 1412,
     "id": "1412",
     "title": "섹스, 거짓말, 그리고 비디오테이프",
@@ -25804,6 +28452,41 @@
     ],
     "genres": [
       "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 856,
+    "id": "856",
+    "imdb_id": "tt0096438",
+    "imdb_rating": 7.7,
+    "imdb_votes": 237317,
+    "title": "누가 로저 래빗을 모함했나",
+    "original_title": "Who Framed Roger Rabbit",
+    "release_year": 1988,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/wnWq8GoOKbi44TmEJjize3UyVbX.jpg",
+    "backdrop_path": "/udIE8Cdon9wnYmVIOFYrBPfA2Mq.jpg",
+    "overview": "만화마을과 영화마을이 공존하는 헐리우드에 살인 사건이 일어난다. 만화마을의 유지이자 대부인 마빈이 살해된 것. 둠 판사와 족제비 일당은 로저 래빗을 살인 용의자로 지목하고, 마룬 영화사 사장은 사립탐정 에디에게 마빈의 유언장을 찾아 달라고 한다. 형이 만화 인물에게 살해된 후 만화 인물과 관련된 사건을 맡지 않겠다고 결심한 에디였지만, 애인 플로렌스와 함께 살인사건에 휩쓸리고 만다. 한편 둠 판사와 족제비 일당에게 쫓기는 로저 래빗은 에디에게 도움을 청하지만, 만화계 최고의 스타인 아내 제시카의 스캔들에 실망하고 에디는 제시카와 둠 판사를 의심한다.",
+    "runtime": 104,
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "genres": [
+      "판타지",
+      "애니메이션",
+      "코미디",
+      "범죄"
     ],
     "awards": [],
     "lists": []
@@ -26264,6 +28947,38 @@
     "genres": [
       "드라마",
       "공포"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 198458,
+    "id": "198458",
+    "imdb_id": "tt0094370",
+    "imdb_rating": 6.9,
+    "imdb_votes": 546,
+    "title": "여현",
+    "original_title": "女衒",
+    "release_year": 1987,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/tqj1BeDrluprAR4A5nO5tSFXf3Q.jpg",
+    "backdrop_path": "/iZbtK7vDaADFFXavZZb1QIhjDYY.jpg",
+    "overview": "무역으로 큰돈을 벌겠다며 1901년 홍콩으로 건너온 무라오카는 낯선 땅에서 빈털터리가 되어 살아갈 방도를 찾는다. 일본 영사의 제안으로 러시아군 철도 정보를 캐는 첩보 활동을 맡은 그는, 대의를 위해 살아야 한다는 군인의 말을 굳게 믿는다. 임무를 거치며 고국으로 돌아갈 길이 없는 일본 여성들을 만난 무라오카는 이들과 함께 매춘업을 시작한다. 돈을 벌려던 욕심에 국가에 이바지한다는 확신이 더해지자, 그는 일본의 세력이 넓어지는 곳마다 자기 사업을 펼치려 한다. 여성들의 처지와 전쟁의 현실보다 나라를 위한다는 명분이 앞서고, 장사는 어느새 거대한 국가 사업을 꿈꾸는 집착으로 바뀐다. 스스로 애국자라 믿는 무라오카는 자신이 만든 논리 속에서 더 큰 유곽을 세우려 한다.",
+    "runtime": 124,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "코미디",
+      "역사"
     ],
     "awards": [],
     "lists": []
@@ -26772,6 +29487,40 @@
     "lists": []
   },
   {
+    "tmdb_id": 129455,
+    "id": "129455",
+    "imdb_id": "tt0091035",
+    "imdb_rating": 6.2,
+    "imdb_votes": 641,
+    "title": "파더랜드",
+    "original_title": "Fatherland",
+    "release_year": 1986,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/pOgk52rk5OpCyHvi8nUiCQqeagX.jpg",
+    "backdrop_path": "/pGzimH1Q0qwH59LCNvVxIdhZjch.jpg",
+    "overview": "Persona Non Grata in his homeland, protest singer Klaus Drittemann must leave East Berlin, his wife and child and emigrate to the West, where representatives of an American record company are eagerly awaiting him. They plan to exploit his defection from communism both ideologically and financially. But Klaus, as ill-at-ease in the West as in the East, is reluctant to be an expendable commodity. Leaving his contract unsigned (or signed in his manner), he departs for Cambridge to meet his father, a concert player, who left East Berlin when Klaus was young. He is accompanied by a young French journalist, Emma, who claims to have knowledge of where his father has been living since he disappeared for more than a decade.",
+    "runtime": 111,
+    "countries": [
+      "Germany",
+      "United Kingdom",
+      "France"
+    ],
+    "genres": [
+      "드라마",
+      "음악"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 24657,
     "id": "24657",
     "title": "희생",
@@ -26973,6 +29722,39 @@
       "범죄",
       "드라마",
       "스릴러"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 105,
+    "id": "105",
+    "imdb_id": "tt0088763",
+    "imdb_rating": 8.5,
+    "imdb_votes": 1491936,
+    "title": "빽 투 더 퓨쳐",
+    "original_title": "Back to the Future",
+    "release_year": 1985,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/zzxvtXJ9pahjWVX3Q2ko29J0Zf6.jpg",
+    "backdrop_path": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+    "overview": "고등학생 마티 맥플라이는 괴짜 발명가 브라운 박사가 스포츠카를 개조해 만든 타임머신의 실험을 돕게 된다. 뜻밖의 습격을 피해 차를 몰던 마티는 살던 1985년을 떠나 30년 전의 고향 마을에 도착한다. 그곳에서 아직 고등학생인 부모를 만난 그는 두 사람의 첫 만남을 어긋나게 만들고, 어머니 로레인의 관심까지 받는다. 부모가 사랑에 빠지지 않으면 자신의 존재도 사라질 수 있다는 사실을 깨달은 마티는 소심한 아버지 조지를 도우려 애쓴다. 젊은 브라운 박사를 찾아 미래로 돌아갈 방법을 의논하지만, 타임머신을 다시 움직이는 데 필요한 에너지를 구하기가 막막하다. 부모의 연애와 자신의 귀환을 모두 성사시켜야 하는 소년에게, 익숙했던 마을은 한순간도 방심할 수 없는 과거가 된다.",
+    "runtime": 120,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "코미디",
+      "SF"
     ],
     "awards": [],
     "lists": []
@@ -27258,6 +30040,39 @@
     "imdb_rating": 6.3,
     "imdb_votes": 123,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 9326,
+    "id": "9326",
+    "imdb_id": "tt0088011",
+    "imdb_rating": 6.9,
+    "imdb_votes": 114282,
+    "title": "로맨싱 스톤",
+    "original_title": "Romancing the Stone",
+    "release_year": 1984,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/rmerJbS2CRe2gl69OvBvPg2gSAL.jpg",
+    "backdrop_path": "/t2JVeiLvv3k7KlHFUou8tkrMZTN.jpg",
+    "overview": "뉴욕의 로맨스 소설가 조앤 와일더는 작품 속에서는 대담한 모험을 펼치지만, 실제 생활은 조용하고 외롭다. 어느 날 살해된 형부가 보낸 지도를 받은 뒤, 콜롬비아에 있는 언니가 납치되었으며 그 지도가 몸값이라는 연락을 듣는다. 언니를 구하려고 낯선 나라로 날아간 조앤은 잘못 탄 버스 때문에 정글에 고립되고, 지도를 노리는 무장한 남자에게 쫓긴다. 위기에서 그녀를 도운 미국인 잭은 돈을 받는 조건으로 전화가 있는 곳까지 안내하기로 하지만, 소설 속 영웅과는 거리가 멀다. 투덜대는 동행과 험한 밀림을 헤치는 동안 지도에 담긴 보물의 단서가 드러나고, 두 사람을 뒤쫓는 세력도 늘어난다. 조앤은 안전한 책상 앞에서 이야기를 고를 수 없으며, 다음 장면을 직접 살아내야 한다.",
+    "runtime": 106,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "로맨스",
+      "코미디",
+      "모험"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 60612,
@@ -27733,7 +30548,9 @@
     "imdb_id": "tt0084390",
     "imdb_rating": 7.8,
     "imdb_votes": 10202,
-    "director_collections": []
+    "director_collections": [
+      "shohei_imamura"
+    ]
   },
   {
     "tmdb_id": 48139,
@@ -28696,6 +31513,69 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 42143,
+    "id": "42143",
+    "imdb_id": "tt0082313",
+    "imdb_rating": 6.8,
+    "imdb_votes": 746,
+    "title": "에에쟈나이카",
+    "original_title": "ええじゃないか",
+    "release_year": 1981,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/g82MEaenPvPkSiRGqKcFeYQHmub.jpg",
+    "backdrop_path": "/xnPlkNQ6NnrBYy5Plv7fBfr3ZHC.jpg",
+    "overview": "영화 속 노래의 후렴구이기도 한 ‘에에쟈나이카’는 새로운 사회적 분위기가 만들어지던 에도 말기에 발생한 대중적 운동, 또는 현상을 폭넓게 지칭하는 말이다. 격변의 에도 말기, 한 가난한 농부가 미국에서 일본으로 돌아온다. 겨우 고향으로 돌아왔지만 그는 다시 한 번 힘든 시기를 보내야 한다. 당시 일본 사회의 급격한 변화를 여러 인물과 사건을 통해 스케치하듯 그린 작품.\r (2017년 한국시네마테크협의회 - 이마무라 쇼헤이 회고전)",
+    "runtime": 151,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 92711,
+    "id": "92711",
+    "imdb_id": "tt0082678",
+    "imdb_rating": 6.9,
+    "imdb_votes": 555,
+    "title": "외모와 미소",
+    "original_title": "Looks and Smiles",
+    "release_year": 1981,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/1nPFkUkZD77boMxurjPZUE5QPyJ.jpg",
+    "backdrop_path": "/oglAkdMC9IA7OSCwMaZxpP55e1i.jpg",
+    "overview": "켄 로치가 만든 영국판 <마이 제너레이션>. 실업문제로 허덕거리는 <케스>의 빌리 세대의 후일담이라고 할 수 있다. 수리업체 면접에서 떨어진 믹은 술과 싸움으로 소일하고 앨런은 군대에 자원해 아일랜드로 간다. 영국과 아일랜드간의 정치적 문제, 노동계급 문제 속에서 청춘의 방황을 우울하게 길어낸 작품.",
+    "runtime": 104,
+    "countries": [
+      "France",
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 85,
     "id": "85",
     "imdb_id": "tt0082971",
@@ -29059,6 +31939,37 @@
     "imdb_rating": 7.8,
     "imdb_votes": 41922,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 14475,
+    "id": "14475",
+    "imdb_id": "tt0081698",
+    "imdb_rating": 6.7,
+    "imdb_votes": 19271,
+    "title": "중고차 소동",
+    "original_title": "Used Cars",
+    "release_year": 1980,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/h9hqesyEBaag8ZkgrBSaUGgGNFF.jpg",
+    "backdrop_path": "/6zMevCRj7ybKCAqxAsZkiFreCQ9.jpg",
+    "overview": "저메키스 감독이 만든 선정적이고 요절복통 코미디. 중고차 세일즈맨 루디는 욕심 많은 맞은편 가게주인에 맞서 영업실적을 올리려고 기상 천외한 상술을 짜낸다. 예를 들어 전국에 방영되는 대통령 연설 중에 외설적인 광고전파를 삽입하기도 하는데..",
+    "runtime": 113,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "코미디"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 223610,
@@ -29434,7 +32345,41 @@
     "imdb_id": "tt0079182",
     "imdb_rating": 7.6,
     "imdb_votes": 8315,
-    "director_collections": []
+    "director_collections": [
+      "shohei_imamura"
+    ]
+  },
+  {
+    "tmdb_id": 69567,
+    "id": "69567",
+    "imdb_id": "tt0078870",
+    "imdb_rating": 6.7,
+    "imdb_votes": 866,
+    "title": "블랙 잭",
+    "original_title": "Black Jack",
+    "release_year": 1979,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/dG88MKNIvRdjB214DwRHNwiLZd1.jpg",
+    "backdrop_path": "/gEVHYCxjc9uFAl2f2xdQ3gO4ka.jpg",
+    "overview": "When honest young Tolly is forced on the run with ‘Black Jack’, a villainous ruffian, adventure and mishap are never far away. As the two enter a world of body-snatchers, private lunatic asylums, and travelling fairs, they find friendship in the most unlikely places.",
+    "runtime": 105,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "모험",
+      "역사"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 659,
@@ -29623,6 +32568,38 @@
     "imdb_rating": 7.8,
     "imdb_votes": 9633,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 55457,
+    "id": "55457",
+    "imdb_id": "tt0077714",
+    "imdb_rating": 6.9,
+    "imdb_votes": 6433,
+    "title": "당신 손을 잡고 싶어",
+    "original_title": "I Wanna Hold Your Hand",
+    "release_year": 1978,
+    "directors": [
+      "로버트 저메키스"
+    ],
+    "directors_en": [
+      "Robert Zemeckis"
+    ],
+    "director_collections": [
+      "robert_zemeckis"
+    ],
+    "poster_path": "/bsswhzIRIKfIYgplvnblKDkEdp7.jpg",
+    "backdrop_path": "/jfrvSROMkP7omBa1bCzTqI2GQYi.jpg",
+    "overview": "If they miss The Beatles' first appearance in the U.S.A., they will hate themselves for the rest of their lives - so four young girls from New Jersey set off even though they don't have tickets for the show! The journey is full of surprises and misfortunes but the young ladies are determined to reach their idols.",
+    "runtime": 98,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "음악"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 13963,
@@ -31423,6 +34400,37 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 56942,
+    "id": "56942",
+    "imdb_id": "tt0068569",
+    "imdb_rating": 7.5,
+    "imdb_votes": 2437,
+    "title": "가족 생활",
+    "original_title": "Family Life",
+    "release_year": 1971,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/v98xRe6kJu6NEHwktzTZIqDZe8t.jpg",
+    "backdrop_path": "/lmsUnrLdFqCWs3flUEQl73UWSev.jpg",
+    "overview": "런던에 거주하는 19세 소녀 재니스(샌디 랫클리프 분)는 정신분열 증세에 시달리고 있다. 설상가상으로 10대 소녀가 감당하기엔 어려운 상황 - 즉, 임신을 한 상태. 결국 부모의 손에 이끌려 정신과 상담을 받게 된다. 담당의사는 재니스를 비롯해서 그녀의 가족들과도 면담을 하게 되고, 그녀를 막다른 골목으로 몰아넣은 이들이 다름 아닌 그녀의 부모라는 사실을 밝혀낸다. 사실 재니스의 어머니는 청교도이자 완고하고 냉담한 여자이며 아버지는 명예와 의무에 목숨을 거는 가부장적인 남자이다. 이들 부모는 시계처럼 정해진 삶을 가장 가치 있는 것이라 믿고 자식에게 그것을 강요하며 자신들은 훌륭한 부모임을 자부한다는 데 더 큰 문제가 있다. 이들은 재니스에게 낙태를 종용하고 정신과 치료시설로 강제로 보내지만 증상은 점점 악화되는데...  (EBS)",
+    "runtime": 108,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 839,
     "id": "839",
     "imdb_id": "tt0067023",
@@ -31785,6 +34793,37 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 13384,
+    "id": "13384",
+    "imdb_id": "tt0064541",
+    "imdb_rating": 7.9,
+    "imdb_votes": 27140,
+    "title": "케스",
+    "original_title": "Kes",
+    "release_year": 1970,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/r1FMq75irhsQBVGjXhPU4xA9SDo.jpg",
+    "backdrop_path": "/eWvxOS5g67B1b46Cff9TlYuJleY.jpg",
+    "overview": "1960년대 말 영국 요크셔의 탄광 마을, 열다섯 살 빌리 캐스퍼에게는 기대할 만한 미래가 없다. 아버지는 오래전에 집을 떠났고, 어머니는 그를 구제불능이라 여기며, 탄광에서 일하는 이부형 주드는 툭하면 빌리를 괴롭힌다. 학교에서도 친구들에게 놀림받고 선생님들에게 혼나는 것이 일상인 빌리는 곧 시험도 치르지 못한 채 졸업해 형처럼 갱도로 내려갈 처지지만, 탄광에서만큼은 절대 일하지 않겠다고 다짐한다. 그러던 어느 날 농장의 둥지에서 새끼 황조롱이 한 마리를 데려온 빌리는 헌책방에서 훔친 매 사냥 책을 탐독하며 새에게 '케스'라는 이름을 붙이고 정성껏 훈련시키기 시작한다. 케스와 함께하는 시간 속에서 빌리의 표정은 조금씩 밝아지고, 수업 시간에 케스의 훈련 과정을 이야기하던 그는 난생처음 선생님에게 칭찬을 듣는다. 그러나 빌리를 둘러싼 현실은 여전히 차갑기만 하다.",
+    "runtime": 111,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 14794,
     "id": "14794",
     "title": "만약에....",
@@ -32106,6 +35145,37 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 50696,
+    "id": "50696",
+    "imdb_id": "tt0063173",
+    "imdb_rating": 7.5,
+    "imdb_votes": 2231,
+    "title": "신들의 깊은 욕망",
+    "original_title": "神々の深き欲望",
+    "release_year": 1968,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/u9elsQIbYL0uuQ16xRh0ui91uu6.jpg",
+    "backdrop_path": "/k5xRpN0Cgrq2UnWTD3aW2JbzaZP.jpg",
+    "overview": "도쿄의 한 엔지니어가 가족을 두고 오키나와의 외딴 섬에 파견된다. 그의 업무는 설탕 공장을 세우기 위한 사전조사. 그러나 섬 사람들은 그가 들고 온 장비와 코카콜라를 보고, 그를 신의 전령으로 떠받들며 2대에 걸친 근친상간으로 태어난 여인을 떠안긴다. 마을의 전승 무녀와 근친상간 관계를 맺은 그의 오빠가 마을 사람들에 의해 강제로 이유없이 구덩이를 파고 있는 등 엔지니어가 이해할 수 없는 일들이 계속 벌어진다. 결국 엔지니어도 도쿄에 돌아가는 걸 잊어버리고 여인과 함께 마을에 눌러앉게되는데...",
+    "runtime": 173,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 271777,
     "id": "271777",
     "title": "장군의 수염",
@@ -32246,6 +35316,37 @@
     "imdb_rating": 6.6,
     "imdb_votes": 60,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 76072,
+    "id": "76072",
+    "imdb_id": "tt0062141",
+    "imdb_rating": 6.8,
+    "imdb_votes": 2340,
+    "title": "불쌍한 암소",
+    "original_title": "Poor Cow",
+    "release_year": 1967,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/w7ANsKsrbphsx21hGVRGZl1tydj.jpg",
+    "backdrop_path": "/fnYbEpiAPDgW0up43ZMwMAdM0rO.jpg",
+    "overview": "조이는 폭력적인 남편 톰과 어린 아들 사이에서 더 나은 생활을 꿈꾸지만, 현실은 좀처럼 달라지지 않는다. 절도죄로 톰이 다시 감옥에 들어가자 혼자 남은 그녀는 남편의 동료 데이브에게서 처음으로 다정함과 이해를 발견한다. 아이까지 살뜰히 대하는 그와의 생활은 잠시 숨을 돌릴 여유를 주지만, 데이브마저 수감되면서 조이는 다시 생계를 책임져야 한다. 이모에게 의지해 아이를 돌보고 술집에서 일하던 그녀는 사진 모델 일에도 발을 들이며 새로운 사람들과 만난다. 누군가의 관심과 선물이 외로움을 달래주어도 생활의 불안은 사라지지 않고, 사랑에 기대려는 선택은 또 다른 고민을 남긴다. 원하는 삶을 붙잡기 어려운 하루하루 속에서도 조이는 아이의 손을 놓지 않고 내일을 찾아간다.",
+    "runtime": 101,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 271773,
@@ -32396,6 +35497,38 @@
     "imdb_rating": 7.4,
     "imdb_votes": 73940,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 85692,
+    "id": "85692",
+    "imdb_id": "tt0062043",
+    "imdb_rating": 7.1,
+    "imdb_votes": 930,
+    "title": "인간증발",
+    "original_title": "人間蒸発",
+    "release_year": 1967,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/apJbz4tAaN92jmpgH2A81GFyUPS.jpg",
+    "backdrop_path": "/mGnouDaefwSmdP7N901hz6GSgr7.jpg",
+    "overview": "어느 날, 평범한 세일즈맨인 오시마가 어떤 단서도 없이 2년이 넘게 모습을 드러내지 않는다. 과연 그에게 어떤 일이 일어난 것일까.",
+    "runtime": 130,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마",
+      "다큐멘터리"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 137726,
@@ -32732,6 +35865,71 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 42718,
+    "id": "42718",
+    "imdb_id": "tt0060560",
+    "imdb_rating": 7.2,
+    "imdb_votes": 2835,
+    "title": "인류학 입문",
+    "original_title": "「エロ事師たち」より 人類学入門",
+    "release_year": 1966,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/lMc40WSqDpWkqltoPwDMp28F7G0.jpg",
+    "backdrop_path": "/crorv6BTbcYBForF1uXkVeHVBUO.jpg",
+    "overview": "무능한 포르노감독은 과부 미용사를 등쳐먹고 살면서, 과부의 딸과도 관계를 맺는다. 과부는 아들과도 엉겁결에 성적 관계를 가진다. 병든 과부는 죽어가며 딸과 결혼해달라고 부탁한다. 과부의 딸과 유산은 물려받았지만, 포르노감독은 경찰서에 수시로 끌려가는 등 시련을 겪고 성불능까지 닥치자 문득 뭔가를 깨닫고 한 가지 일에 몰두한다. 어떤 불평도 없고 완벽하게 아름다운 여자, 바로 마네킹을 만드는 일. 북극수출 제안도 거부하고 바다 가운데로 밀려가는 돗단배 안에서 늙은 감독은 마네킹에 음모를 심어준다.",
+    "runtime": 128,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "코미디",
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
+    "tmdb_id": 263640,
+    "id": "263640",
+    "imdb_id": "tt0059020",
+    "imdb_rating": 7.9,
+    "imdb_votes": 1292,
+    "title": "캐시 집에 오다",
+    "original_title": "Cathy Come Home",
+    "release_year": 1966,
+    "directors": [
+      "켄 로치"
+    ],
+    "directors_en": [
+      "Ken Loach"
+    ],
+    "director_collections": [
+      "ken_loach"
+    ],
+    "poster_path": "/n5tNZXl4eygOZ9DKD0lWU9TfclX.jpg",
+    "backdrop_path": "/yjnkjCRmxX61QxdRXKilcLZutgI.jpg",
+    "overview": "1960년대 TV드라마 중 가장 뜨거운 반응을 이끌어낸 작품. 홈리스가 된 가족 이야기로, 다큐멘터리 기법을 활용해 관료적 복지제도가 어떻게 가족을 해체시키는지를 다룬 작품",
+    "runtime": 77,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "TV 영화"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 42744,
     "id": "42744",
     "title": "더 낵... 앤드 하우 투 겟 잇",
@@ -33057,7 +36255,9 @@
     "imdb_id": "tt0057829",
     "imdb_rating": 7.6,
     "imdb_votes": 2062,
-    "director_collections": []
+    "director_collections": [
+      "shohei_imamura"
+    ]
   },
   {
     "tmdb_id": 5967,
@@ -33428,6 +36628,37 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 42984,
+    "id": "42984",
+    "imdb_id": "tt0057363",
+    "imdb_rating": 7.3,
+    "imdb_votes": 2804,
+    "title": "일본곤충기",
+    "original_title": "にっぽん昆虫記",
+    "release_year": 1963,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/Ol4YF1PiTlkZWZnWEJF0P6xVVQ.jpg",
+    "backdrop_path": "/4UnSMjU6OtcRxc8tniVV9oklC2N.jpg",
+    "overview": "수기모토 도메는 1919년 야마카타의 산촌에서 태어났다. 아버지는 정신지체자, 어머니는 어떤 남자하고도 잠자리를 같이하는 여자. 그래서 도메도 누구의 아이인지 알 수 없다. 그래도 도메는 아버지를 좋아해서 어려서부터 함께 잤다. 도메는 아버지와 자신이 부부라고 생각했다. 도메는 초등학교 졸업 후 방직공장의 공원으로 일하다가 계장인 마츠나미의 여자가 되어, 공장을 그만두고 아이를 낳는다. 농사일을 다시하게 된 도메는 젖이 나오자 정신지체자인 아버지에게 빨아 달라고 한다.",
+    "runtime": 123,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 271767,
     "id": "271767",
     "title": "혈맥",
@@ -33682,6 +36913,38 @@
     "imdb_rating": 8,
     "imdb_votes": 44477,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 31104,
+    "id": "31104",
+    "imdb_id": "tt0054709",
+    "imdb_rating": 7.4,
+    "imdb_votes": 2994,
+    "title": "돼지와 군함",
+    "original_title": "豚と軍艦",
+    "release_year": 1961,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/zUJgHKs84sNvRZfhceRaMW89nuV.jpg",
+    "backdrop_path": "/lyig5sHaoCGQOllOMub4vT6sqqO.jpg",
+    "overview": "야쿠자들이 미군 기지에서 나오는 잔반으로 돼지를 길러 일확천금을 노린다는 설정의 희극이다. 주인공은 그런 야쿠자 조직의 말단으로, 이 새로운 사업이 성공했을 때 지급될 예정인 15만엔의 보너스를 받기 위해 돼지 기르기에 열심이다. 그러나 야쿠자와 미군 사이에 끼어든 수상한 브로커로 인해 예상 밖의 자금들이 추가로 들어가기 시작하면서 그 사업은 순조롭게 진행되지 못한다. 급기야 브로커가 거금을 횡령해 달아나자 그들은 좌절에 빠진다.",
+    "runtime": 108,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "범죄",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 264695,
@@ -34567,6 +37830,38 @@
     "director_collections": []
   },
   {
+    "tmdb_id": 46149,
+    "id": "46149",
+    "imdb_id": "tt0052016",
+    "imdb_rating": 6.8,
+    "imdb_votes": 759,
+    "title": "도둑맞은 욕정",
+    "original_title": "盗まれた欲情",
+    "release_year": 1958,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/2jjtaMgtuwiYEBObStDtli1sayc.jpg",
+    "backdrop_path": "/hN2QzWpCeOAdflB2jBx0O0C0EZz.jpg",
+    "overview": "오사카 가와치 지역에는 많은 천막극장들이 있다. 이들은 연극을 상연하기는 하지만 실제로는 대개 오프닝으로 하는 스트립 쇼로 관객을 끌어들이는 극장들이다. 이 극장들 중 하나에서 대학 출신의 젊은 연출가 구니타가 일하고 있다. 그는 오직 연극에 대한 열정만으로 어려운 생활을 헤쳐나가고 있지만 극장의 주연배우의 아내인 치도리를 은근히 좋아하고 있다. 하지만 치도리의 시누이인 치구사는 적극적으로 구니타에게 구애의 감정을 드러낸다. 이들의 뒤얽힌 관계는 지방 도시에 가서 공연을 하게 되면서 표면화 되게 된다.",
+    "runtime": 92,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "코미디",
+      "드라마"
+    ],
+    "awards": [],
+    "lists": []
+  },
+  {
     "tmdb_id": 43121,
     "id": "43121",
     "title": "무호마츠의 일생",
@@ -34749,6 +38044,38 @@
     "imdb_rating": 8.3,
     "imdb_votes": 23418,
     "director_collections": []
+  },
+  {
+    "tmdb_id": 37330,
+    "id": "37330",
+    "imdb_id": "tt0051704",
+    "imdb_rating": 7.2,
+    "imdb_votes": 594,
+    "title": "Endless Desire",
+    "original_title": "果しなき欲望",
+    "release_year": 1958,
+    "directors": [
+      "이마무라 쇼헤이"
+    ],
+    "directors_en": [
+      "Shōhei Imamura"
+    ],
+    "director_collections": [
+      "shohei_imamura"
+    ],
+    "poster_path": "/5mHEQiP6xie4osEVk1jIW5tj1nW.jpg",
+    "backdrop_path": "/tIjYFygHGlA4dcZ3x6Rpgnebi1p.jpg",
+    "overview": "Set in post-war Japan, a group of five, four men and one woman, gathers in the basement of a butcher shop to dig up a cache of morphine buried during the war. A grimly humorous tale of twisted relationships as one by one each of the group is eliminated.",
+    "runtime": 101,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마",
+      "코미디"
+    ],
+    "awards": [],
+    "lists": []
   },
   {
     "tmdb_id": 389,
