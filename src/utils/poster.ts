@@ -21,10 +21,14 @@ export function getTmdbMovieUrl(tmdbId: number | null, title: string): string {
   return `https://www.themoviedb.org/search?query=${encodeURIComponent(title)}`;
 }
 
+export function getImdbMovieUrl(imdbId: string): string {
+  return `https://www.imdb.com/title/${imdbId}/`;
+}
+
 export function getJustWatchSearchUrl(title: string): string {
   return `https://www.justwatch.com/kr/%EA%B2%80%EC%83%89?q=${encodeURIComponent(title)}`;
 }
 
-export function getNaverSearchUrl(title: string, year: number): string {
-  return `https://search.naver.com/search.naver?query=${encodeURIComponent(`${title} ${year} 영화`)}`;
+export function getGoogleSearchUrl(title: string, year: number): string {
+  return `https://www.google.com/search?q=${encodeURIComponent(`${title} ${year} 영화`)}`;
 }

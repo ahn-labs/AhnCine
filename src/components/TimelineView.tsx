@@ -1,4 +1,4 @@
-import { Check, Sparkles } from 'lucide-react';
+import { Check, Sparkles, Star } from 'lucide-react';
 import { FESTIVALS } from '../data/festivals';
 import { CURATED_LISTS } from '../data/lists';
 import type { CollectionFilter, MovieEntry } from '../types/movie';
@@ -82,6 +82,12 @@ export function TimelineView({
                     </span>
                   );
                 })}
+                {typeof movie.imdb_rating === 'number' && (
+                  <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/35 bg-neutral-950 px-2 py-0.5 text-[11px] font-bold text-amber-300 tabular-nums">
+                    <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
+                    <span>IMDb {movie.imdb_rating.toFixed(1)}</span>
+                  </span>
+                )}
               </div>
 
               <h3 className="mt-1.5 truncate text-base font-semibold text-neutral-100 group-hover:text-amber-300 sm:text-lg">

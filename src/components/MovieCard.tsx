@@ -1,4 +1,4 @@
-import { Check, Sparkles } from 'lucide-react';
+import { Check, Sparkles, Star } from 'lucide-react';
 import { FESTIVALS } from '../data/festivals';
 import { CURATED_LISTS } from '../data/lists';
 import type { CollectionFilter, MovieEntry } from '../types/movie';
@@ -105,9 +105,9 @@ export function MovieCard({
           <Check className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={2.8} />
         </button>
 
-        {/* Bottom: ALL curated list badges + watched tag */}
-        {(orderedLists.length > 0 || watched) && (
-          <div className="pointer-events-none absolute right-2 bottom-2 left-2 flex flex-wrap items-end justify-between gap-1">
+        {/* Bottom: ALL curated list badges + IMDb rating + watched tag */}
+        {(orderedLists.length > 0 || movie.imdb_rating || watched) && (
+          <div className="pointer-events-none absolute right-2 bottom-2 left-2 flex items-end justify-between gap-1.5">
             <div className="flex flex-wrap gap-1">
               {orderedLists.map((rec, idx) => {
                 const meta = CURATED_LISTS[rec.list];
@@ -133,11 +133,26 @@ export function MovieCard({
               })}
             </div>
 
-            {watched && (
-              <span className="ml-auto shrink-0 rounded-md bg-emerald-500/25 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-300 backdrop-blur-sm">
-                관람완료
-              </span>
-            )}
+            <div className="ml-auto flex shrink-0 items-center gap-1">
+              {watched && (
+                <span className="rounded-md bg-emerald-500/25 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-300 backdrop-blur-sm">
+                  관람완료
+                </span>
+              )}
+              {typeof movie.imdb_rating === 'number' && (
+                <span
+                  title={
+                    movie.imdb_votes
+                      ? `IMDb ${movie.imdb_rating.toFixed(1)} (${movie.imdb_votes.toLocaleString()}명 평가)`
+                      : `IMDb ${movie.imdb_rating.toFixed(1)}`
+                  }
+                  className="inline-flex items-center gap-0.5 rounded-md border border-amber-400/40 bg-neutral-950/90 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 shadow backdrop-blur-sm tabular-nums"
+                >
+                  <Star className="h-2.5 w-2.5 fill-amber-400 text-amber-400" />
+                  <span>{movie.imdb_rating.toFixed(1)}</span>
+                </span>
+              )}
+            </div>
           </div>
         )}
       </div>

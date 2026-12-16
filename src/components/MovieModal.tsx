@@ -1,13 +1,14 @@
 import { useEffect } from 'react';
-import { Check, Clock, ExternalLink, Film, Globe, Sparkles, Trophy, X } from 'lucide-react';
+import { Check, Clock, ExternalLink, Film, Globe, Sparkles, Star, Trophy, X } from 'lucide-react';
 import { FESTIVALS } from '../data/festivals';
 import { CURATED_LISTS } from '../data/lists';
 import { FestivalIcon } from './FestivalIcon';
 import type { MovieEntry } from '../types/movie';
 import {
   getBackdropUrl,
+  getGoogleSearchUrl,
+  getImdbMovieUrl,
   getJustWatchSearchUrl,
-  getNaverSearchUrl,
   getTmdbMovieUrl,
 } from '../utils/poster';
 import { PosterImage } from './PosterImage';
@@ -97,6 +98,17 @@ export function MovieModal({
                 ) : (
                   <span className="rounded-md border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-[11px] text-amber-300">
                     TMDB 동기화 대기
+                  </span>
+                )}
+                {typeof movie.imdb_rating === 'number' && (
+                  <span className="inline-flex items-center gap-1 rounded-md border border-amber-400/35 bg-amber-500/10 px-2 py-0.5 text-[11px] font-bold text-amber-300 tabular-nums">
+                    <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
+                    <span>IMDb {movie.imdb_rating.toFixed(1)}</span>
+                    {movie.imdb_votes && (
+                      <span className="font-normal text-amber-200/70">
+                        ({movie.imdb_votes.toLocaleString()})
+                      </span>
+                    )}
                   </span>
                 )}
                 <span className="text-xs text-neutral-400">{movie.release_year}년 개봉</span>
@@ -260,6 +272,17 @@ export function MovieModal({
 
           {/* External Discovery Links */}
           <div className="mt-6 flex flex-wrap gap-2 border-t border-neutral-800 pt-5">
+            {movie.imdb_id && (
+              <a
+                href={getImdbMovieUrl(movie.imdb_id)}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-xs font-medium text-amber-200 transition hover:border-amber-400/50 hover:text-amber-100"
+              >
+                <span>IMDb에서 보기</span>
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            )}
             <a
               href={getTmdbMovieUrl(movie.tmdb_id, movie.original_title)}
               target="_blank"
@@ -279,12 +302,12 @@ export function MovieModal({
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
             <a
-              href={getNaverSearchUrl(movie.title, movie.release_year)}
+              href={getGoogleSearchUrl(movie.title, movie.release_year)}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-800 bg-neutral-900 px-3 py-2 text-xs font-medium text-neutral-300 transition hover:border-neutral-700 hover:text-white"
             >
-              <span>네이버 영화 검색</span>
+              <span>구글 영화 검색</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
           </div>

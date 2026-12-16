@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Film, Info, X } from 'lucide-react';
+import { DIRECTOR_ORDER } from './data/directors';
 import { FESTIVAL_ORDER, FESTIVALS } from './data/festivals';
 import { CURATED_LISTS, LIST_ORDER } from './data/lists';
 import rawMoviesData from './data/movies.json';
@@ -14,6 +15,7 @@ import {
 } from './hooks/useWatchedMovies';
 import type {
   CollectionFilter,
+  DirectorId,
   FestivalId,
   ListId,
   MovieEntry,
@@ -58,6 +60,7 @@ function matchesDecade(movie: MovieEntry, decade: DecadeFilter): boolean {
 export function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCollection, setSelectedCollection] = useState<CollectionFilter>('all');
+  const [selectedDirector, setSelectedDirector] = useState<DirectorId | 'all'>('all');
   const [selectedDecade, setSelectedDecade] = useState<DecadeFilter>('all');
   const [watchedFilter, setWatchedFilter] = useState<WatchedFilter>('all');
   const [sortBy, setSortBy] = useState<SortOption>('ceremony_desc');
@@ -113,7 +116,6 @@ export function App() {
 
   const handleCollectionChange = useCallback((next: CollectionFilter) => {
     setSelectedCollection(next);
-    // Default to rank order when switching to a ranked curated list
     if (next === 'bbc_21c' || next === 'nyt_21c') {
       setSortBy('rank_asc');
     } else if (next === 'all' || next in FESTIVALS) {
@@ -121,9 +123,17 @@ export function App() {
     }
   }, []);
 
-  const { availableFestivals, availableLists, collectionCounts } = useMemo(() => {
+  const {
+    availableFestivals,
+    availableLists,
+    availableDirectors,
+    collectionCounts,
+    directorCounts,
+  } = useMemo(() => {
     const counts: Record<string, number> = {};
+    const dirCounts: Record<string, number> = {};
     const seenPerKey = new Map<string, Set<string>>();
+    const seenPerDir = new Map<string, Set<string>>();
 
     for (const m of moviesData) {
       for (const aw of m.awards) {
@@ -134,16 +144,21 @@ export function App() {
         if (!seenPerKey.has(lr.list)) seenPerKey.set(lr.list, new Set());
         seenPerKey.get(lr.list)!.add(m.id);
       }
+      for (const did of m.director_collections ?? []) {
+        if (!seenPerDir.has(did)) seenPerDir.set(did, new Set());
+        seenPerDir.get(did)!.add(m.id);
+      }
     }
 
-    for (const [k, set] of seenPerKey.entries()) {
-      counts[k] = set.size;
-    }
+    for (const [k, set] of seenPerKey.entries()) counts[k] = set.size;
+    for (const [k, set] of seenPerDir.entries()) dirCounts[k] = set.size;
 
     return {
       availableFestivals: FESTIVAL_ORDER.filter((fid): fid is FestivalId => (counts[fid] ?? 0) > 0),
       availableLists: LIST_ORDER.filter((lid): lid is ListId => (counts[lid] ?? 0) > 0),
+      availableDirectors: DIRECTOR_ORDER.filter((did): did is DirectorId => (dirCounts[did] ?? 0) > 0),
       collectionCounts: counts,
+      directorCounts: dirCounts,
     };
   }, []);
 
@@ -166,6 +181,13 @@ export function App() {
             return false;
           }
         }
+      }
+
+      if (
+        selectedDirector !== 'all' &&
+        !(movie.director_collections ?? []).includes(selectedDirector)
+      ) {
+        return false;
       }
 
       if (!matchesDecade(movie, selectedDecade)) {
@@ -201,6 +223,13 @@ export function App() {
           return yearB - yearA || a.title.localeCompare(b.title, 'ko');
         case 'ceremony_asc':
           return yearA - yearB || a.title.localeCompare(b.title, 'ko');
+        case 'imdb_desc': {
+          const rA = a.imdb_rating ?? -1;
+          const rB = b.imdb_rating ?? -1;
+          const vA = a.imdb_votes ?? 0;
+          const vB = b.imdb_votes ?? 0;
+          return rB - rA || vB - vA || yearB - yearA;
+        }
         case 'awards_desc':
           return getTotalBadgeCount(b) - getTotalBadgeCount(a) || yearB - yearA;
         case 'rank_asc': {
@@ -224,6 +253,7 @@ export function App() {
   }, [
     searchQuery,
     selectedCollection,
+    selectedDirector,
     selectedDecade,
     watchedFilter,
     sortBy,
@@ -279,9 +309,13 @@ export function App() {
         onSearchChange={setSearchQuery}
         availableFestivals={availableFestivals}
         availableLists={availableLists}
+        availableDirectors={availableDirectors}
         collectionCounts={collectionCounts}
+        directorCounts={directorCounts}
         selectedCollection={selectedCollection}
         onCollectionChange={handleCollectionChange}
+        selectedDirector={selectedDirector}
+        onDirectorChange={setSelectedDirector}
         selectedDecade={selectedDecade}
         onDecadeChange={setSelectedDecade}
         watchedFilter={watchedFilter}
@@ -330,6 +364,7 @@ export function App() {
               onClick={() => {
                 setSearchQuery('');
                 setSelectedCollection('all');
+                setSelectedDirector('all');
                 setSelectedDecade('all');
                 setWatchedFilter('all');
               }}
@@ -374,7 +409,7 @@ export function App() {
           >
             TMDB
           </a>
-          .
+          {' · '}IMDb ratings via official IMDb datasets.
         </p>
       </footer>
 

@@ -1,15 +1,18 @@
-import { LayoutGrid, List, Search, Sparkles, Trophy, X } from 'lucide-react';
+import { useState } from 'react';
+import { ChevronDown, ChevronUp, Clapperboard, LayoutGrid, List, Search, Sparkles, Trophy, X } from 'lucide-react';
+import { DIRECTORS_META } from '../data/directors';
 import { FESTIVALS } from '../data/festivals';
 import { CURATED_LISTS } from '../data/lists';
-import { FestivalIcon } from './FestivalIcon';
 import type {
   CollectionFilter,
+  DirectorId,
   FestivalId,
   ListId,
   SortOption,
   ViewMode,
   WatchedFilter,
 } from '../types/movie';
+import { FestivalIcon } from './FestivalIcon';
 
 export const DECADE_OPTIONS = [
   { value: 'all', label: '전체 연도' },
@@ -29,9 +32,13 @@ interface FilterBarProps {
   onSearchChange: (value: string) => void;
   availableFestivals: FestivalId[];
   availableLists: ListId[];
+  availableDirectors: DirectorId[];
   collectionCounts: Record<string, number>;
+  directorCounts: Record<string, number>;
   selectedCollection: CollectionFilter;
   onCollectionChange: (value: CollectionFilter) => void;
+  selectedDirector: DirectorId | 'all';
+  onDirectorChange: (value: DirectorId | 'all') => void;
   selectedDecade: DecadeFilter;
   onDecadeChange: (value: DecadeFilter) => void;
   watchedFilter: WatchedFilter;
@@ -49,9 +56,13 @@ export function FilterBar({
   onSearchChange,
   availableFestivals,
   availableLists,
+  availableDirectors,
   collectionCounts,
+  directorCounts,
   selectedCollection,
   onCollectionChange,
+  selectedDirector,
+  onDirectorChange,
   selectedDecade,
   onDecadeChange,
   watchedFilter,
@@ -63,9 +74,11 @@ export function FilterBar({
   resultCount,
   totalUniqueCount,
 }: FilterBarProps) {
+  const [directorsExpanded, setDirectorsExpanded] = useState(false);
+
   return (
     <section className="sticky top-0 z-20 border-b border-neutral-800/80 bg-neutral-950/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-3.5 sm:px-6">
+      <div className="mx-auto flex max-w-7xl flex-col gap-2.5 px-4 py-3.5 sm:px-6">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
           {/* Search Input */}
           <div className="relative flex-1">
@@ -136,6 +149,7 @@ export function FilterBar({
             >
               <option value="ceremony_desc">최신순</option>
               <option value="ceremony_asc">과거순</option>
+              <option value="imdb_desc">IMDb 평점순</option>
               <option value="awards_desc">수상·선정 많은 순</option>
               <option value="rank_asc">리스트 순위순</option>
               <option value="title_asc">제목순</option>
@@ -172,7 +186,7 @@ export function FilterBar({
           </div>
         </div>
 
-        {/* Collection Chips: Festivals & Curated Lists */}
+        {/* Collection Chips: Festivals, Curated Lists, Directors */}
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex flex-wrap items-center gap-1.5">
@@ -249,6 +263,67 @@ export function FilterBar({
                   </button>
                 );
               })}
+            </div>
+          )}
+
+          {availableDirectors.length > 0 && (
+            <div className="flex items-start gap-2">
+              <span className="mt-1 inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-neutral-500">
+                <Clapperboard className="h-3 w-3 text-emerald-400/70" />
+                <span>감독</span>
+              </span>
+
+              <div
+                className={`flex min-w-0 flex-1 items-center gap-1.5 ${
+                  directorsExpanded ? 'flex-wrap' : 'overflow-x-auto pb-1'
+                }`}
+              >
+                <button
+                  type="button"
+                  onClick={() => onDirectorChange('all')}
+                  className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium transition ${
+                    selectedDirector === 'all'
+                      ? 'border-emerald-400/50 bg-emerald-400/15 text-emerald-200'
+                      : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
+                  }`}
+                >
+                  <span>전체 감독</span>
+                </button>
+                {availableDirectors.map((did) => {
+                  const meta = DIRECTORS_META[did];
+                  const active = selectedDirector === did;
+                  const count = directorCounts[did] ?? 0;
+                  return (
+                    <button
+                      key={did}
+                      type="button"
+                      onClick={() => onDirectorChange(active ? 'all' : did)}
+                      className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium transition ${
+                        active
+                          ? 'border-emerald-400/60 bg-emerald-500/20 text-emerald-200'
+                          : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
+                      }`}
+                    >
+                      <span>{meta.name}</span>
+                      <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setDirectorsExpanded((prev) => !prev)}
+                className="mt-0.5 inline-flex shrink-0 items-center gap-0.5 rounded-lg border border-neutral-800 bg-neutral-900 px-2 py-1 text-[11px] text-neutral-400 transition hover:border-neutral-700 hover:text-neutral-200"
+                title={directorsExpanded ? '한 줄로 접기' : '감독 목록 모두 펼치기'}
+              >
+                <span>{directorsExpanded ? '접기' : '펼치기'}</span>
+                {directorsExpanded ? (
+                  <ChevronUp className="h-3 w-3" />
+                ) : (
+                  <ChevronDown className="h-3 w-3" />
+                )}
+              </button>
             </div>
           )}
         </div>
