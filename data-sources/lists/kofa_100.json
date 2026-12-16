@@ -1,0 +1,818 @@
+[
+  {
+    "rank": 1,
+    "title": "하녀",
+    "release_year": 1960,
+    "directors": [
+      "김기영"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "살인의 추억",
+    "release_year": 2003,
+    "directors": [
+      "봉준호"
+    ]
+  },
+  {
+    "rank": 3,
+    "title": "기생충",
+    "release_year": 2019,
+    "directors": [
+      "봉준호"
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "오발탄",
+    "release_year": 1961,
+    "directors": [
+      "유현목"
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "올드보이",
+    "release_year": 2003,
+    "directors": [
+      "박찬욱"
+    ]
+  },
+  {
+    "rank": 6,
+    "title": "바보들의 행진",
+    "release_year": 1975,
+    "directors": [
+      "하길종"
+    ]
+  },
+  {
+    "rank": 7,
+    "title": "시",
+    "release_year": 2010,
+    "directors": [
+      "이창동"
+    ]
+  },
+  {
+    "rank": 8,
+    "title": "8월의 크리스마스",
+    "release_year": 1998,
+    "directors": [
+      "허진호"
+    ]
+  },
+  {
+    "rank": 8,
+    "title": "헤어질 결심",
+    "release_year": 2022,
+    "directors": [
+      "박찬욱"
+    ]
+  },
+  {
+    "rank": 10,
+    "title": "돼지가 우물에 빠진 날",
+    "release_year": 1996,
+    "directors": [
+      "홍상수"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "청춘의 십자로",
+    "release_year": 1934,
+    "directors": [
+      "안종화"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "반도의 봄",
+    "release_year": 1941,
+    "directors": [
+      "이병일"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "마음의 고향",
+    "release_year": 1949,
+    "directors": [
+      "윤용규"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "미망인",
+    "release_year": 1955,
+    "directors": [
+      "박남옥"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "피아골",
+    "release_year": 1955,
+    "directors": [
+      "이강천"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "자유부인",
+    "release_year": 1956,
+    "directors": [
+      "한형모"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "지옥화",
+    "release_year": 1958,
+    "directors": [
+      "신상옥"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "사랑방 손님과 어머니",
+    "release_year": 1961,
+    "directors": [
+      "신상옥"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "마부",
+    "release_year": 1961,
+    "directors": [
+      "강대진"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "돌아오지 않는 해병",
+    "release_year": 1963,
+    "directors": [
+      "이만희"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "물레방아",
+    "release_year": 1966,
+    "directors": [
+      "이만희"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "안개",
+    "release_year": 1967,
+    "directors": [
+      "김수용"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "귀로",
+    "release_year": 1967,
+    "directors": [
+      "이만희"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "휴일",
+    "release_year": 1968,
+    "directors": [
+      "이만희"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "장군의 수염",
+    "release_year": 1968,
+    "directors": [
+      "이성구"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "화녀",
+    "release_year": 1970,
+    "directors": [
+      "김기영"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "화분",
+    "release_year": 1972,
+    "directors": [
+      "하길종"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "별들의 고향",
+    "release_year": 1974,
+    "directors": [
+      "이장호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "삼포가는 길",
+    "release_year": 1975,
+    "directors": [
+      "이만희"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "영자의 전성시대",
+    "release_year": 1975,
+    "directors": [
+      "김호선"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "이어도",
+    "release_year": 1977,
+    "directors": [
+      "김기영"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "살인나비를 쫓는 여자",
+    "release_year": 1978,
+    "directors": [
+      "김기영"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "바람 불어 좋은 날",
+    "release_year": 1980,
+    "directors": [
+      "이장호"
+    ],
+    "directors_en": [
+      "Lee Jang-ho"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "최후의 증인",
+    "release_year": 1980,
+    "directors": [
+      "이두용"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "짝코",
+    "release_year": 1980,
+    "directors": [
+      "임권택"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "피막",
+    "release_year": 1980,
+    "directors": [
+      "이두용"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "만다라",
+    "release_year": 1981,
+    "directors": [
+      "임권택"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "꼬방동네 사람들",
+    "release_year": 1982,
+    "directors": [
+      "배창호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "바보선언",
+    "release_year": 1983,
+    "directors": [
+      "이장호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "고래사냥",
+    "release_year": 1984,
+    "directors": [
+      "배창호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "길소뜸",
+    "release_year": 1985,
+    "directors": [
+      "임권택"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "깊고 푸른 밤",
+    "release_year": 1985,
+    "directors": [
+      "배창호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "씨받이",
+    "release_year": 1986,
+    "directors": [
+      "임권택"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "기쁜 우리 젊은 날",
+    "release_year": 1987,
+    "directors": [
+      "배창호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "상계동 올림픽",
+    "release_year": 1988,
+    "directors": [
+      "김동원"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "칠수와 만수",
+    "release_year": 1988,
+    "directors": [
+      "박광수"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "개그맨",
+    "release_year": 1988,
+    "directors": [
+      "이명세"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "달마가 동쪽으로 간 까닭은?",
+    "original_title": "Why Has Bodhi-Dharma Left for the East?",
+    "release_year": 1989,
+    "directors": [
+      "배용균"
+    ],
+    "directors_en": [
+      "Bae Yong-kyun"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "우묵배미의 사랑",
+    "release_year": 1990,
+    "directors": [
+      "장선우"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "파업전야",
+    "release_year": 1990,
+    "directors": [
+      "이은기",
+      "이재구",
+      "장동홍",
+      "장윤현"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "그들도 우리처럼",
+    "release_year": 1990,
+    "directors": [
+      "박광수"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "남부군",
+    "release_year": 1990,
+    "directors": [
+      "정지영"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "경마장 가는 길",
+    "release_year": 1991,
+    "directors": [
+      "장선우"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "서편제",
+    "release_year": 1993,
+    "directors": [
+      "임권택"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "첫사랑",
+    "release_year": 1993,
+    "directors": [
+      "이명세"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "낮은 목소리 - 아시아에서 여성으로 산다는 것",
+    "release_year": 1995,
+    "directors": [
+      "변영주"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "검으나 땅에 희나 백성",
+    "original_title": "The People in White",
+    "release_year": 1995,
+    "directors": [
+      "배용균"
+    ],
+    "directors_en": [
+      "Bae Yong-kyun"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "꽃잎",
+    "release_year": 1996,
+    "directors": [
+      "장선우"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "초록 물고기",
+    "release_year": 1997,
+    "directors": [
+      "이창동"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "접속",
+    "release_year": 1997,
+    "directors": [
+      "장윤현"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "넘버 3",
+    "release_year": 1997,
+    "directors": [
+      "송능한"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "강원도의 힘",
+    "release_year": 1998,
+    "directors": [
+      "홍상수"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "여고괴담 두번째 이야기",
+    "release_year": 1999,
+    "directors": [
+      "김태용",
+      "민규동"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "박하사탕",
+    "release_year": 1999,
+    "directors": [
+      "이창동"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "인정사정 볼것 없다",
+    "release_year": 1999,
+    "directors": [
+      "이명세"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "쉬리",
+    "release_year": 1999,
+    "directors": [
+      "강제규"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "죽거나 혹은 나쁘거나",
+    "release_year": 2000,
+    "directors": [
+      "류승완"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "춘향뎐",
+    "release_year": 2000,
+    "directors": [
+      "임권택"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "반칙왕",
+    "release_year": 2000,
+    "directors": [
+      "김지운"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "공동경비구역 J.S.A",
+    "release_year": 2000,
+    "directors": [
+      "박찬욱"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "와이키키 브라더스",
+    "release_year": 2001,
+    "directors": [
+      "임순례"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "봄날은 간다",
+    "release_year": 2001,
+    "directors": [
+      "허진호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "고양이를 부탁해",
+    "release_year": 2001,
+    "directors": [
+      "정재은"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "소름",
+    "release_year": 2001,
+    "directors": [
+      "윤종찬"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "복수는 나의 것",
+    "release_year": 2002,
+    "directors": [
+      "박찬욱"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "송환",
+    "release_year": 2003,
+    "directors": [
+      "김동원"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "지구를 지켜라!",
+    "release_year": 2003,
+    "directors": [
+      "장준환"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "친절한 금자씨",
+    "release_year": 2005,
+    "directors": [
+      "박찬욱"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "그때 그사람들",
+    "release_year": 2005,
+    "directors": [
+      "임상수"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "왕의 남자",
+    "release_year": 2005,
+    "directors": [
+      "이준익"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "괴물",
+    "release_year": 2006,
+    "directors": [
+      "봉준호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "타짜",
+    "release_year": 2006,
+    "directors": [
+      "최동훈"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "파산의 기술記述",
+    "release_year": 2006,
+    "directors": [
+      "이강현"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "가족의 탄생",
+    "release_year": 2006,
+    "directors": [
+      "김태용"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "밀양",
+    "release_year": 2007,
+    "directors": [
+      "이창동"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "추격자",
+    "release_year": 2007,
+    "directors": [
+      "나홍진"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "박쥐",
+    "release_year": 2009,
+    "directors": [
+      "박찬욱"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "마더",
+    "release_year": 2009,
+    "directors": [
+      "봉준호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "두 개의 문",
+    "release_year": 2011,
+    "directors": [
+      "김일란",
+      "홍지유"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "지슬 - 끝나지않은 세월2",
+    "release_year": 2012,
+    "directors": [
+      "오멸"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "도희야",
+    "release_year": 2014,
+    "directors": [
+      "정주리"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "곡성",
+    "release_year": 2015,
+    "directors": [
+      "나홍진"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "비밀은 없다",
+    "release_year": 2015,
+    "directors": [
+      "이경미"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "동주",
+    "release_year": 2015,
+    "directors": [
+      "이준익"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "아가씨",
+    "release_year": 2016,
+    "directors": [
+      "박찬욱"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "우리들",
+    "release_year": 2016,
+    "directors": [
+      "윤가은"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "부산행",
+    "release_year": 2016,
+    "directors": [
+      "연상호"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "버닝",
+    "release_year": 2018,
+    "directors": [
+      "이창동"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "벌새",
+    "release_year": 2018,
+    "directors": [
+      "김보라"
+    ]
+  },
+  {
+    "rank": null,
+    "title": "자산어보",
+    "release_year": 2019,
+    "directors": [
+      "이준익"
+    ]
+  }
+]

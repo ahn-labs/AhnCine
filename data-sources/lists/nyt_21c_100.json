@@ -1,0 +1,803 @@
+[
+  {
+    "rank": 1,
+    "original_title": "Parasite",
+    "release_year": 2019,
+    "directors_en": [
+      "Bong Joon Ho"
+    ]
+  },
+  {
+    "rank": 2,
+    "original_title": "Mulholland Drive",
+    "release_year": 2001,
+    "directors_en": [
+      "David Lynch"
+    ]
+  },
+  {
+    "rank": 3,
+    "original_title": "There Will Be Blood",
+    "release_year": 2007,
+    "directors_en": [
+      "Paul Thomas Anderson"
+    ]
+  },
+  {
+    "rank": 4,
+    "original_title": "In the Mood for Love",
+    "release_year": 2000,
+    "directors_en": [
+      "Wong Kar-Wai"
+    ]
+  },
+  {
+    "rank": 5,
+    "original_title": "Moonlight",
+    "release_year": 2016,
+    "directors_en": [
+      "Barry Jenkins"
+    ]
+  },
+  {
+    "rank": 6,
+    "original_title": "No Country for Old Men",
+    "release_year": 2007,
+    "directors_en": [
+      "Ethan & Joel Coen"
+    ]
+  },
+  {
+    "rank": 7,
+    "original_title": "Eternal Sunshine of the Spotless Mind",
+    "release_year": 2004,
+    "directors_en": [
+      "Michel Gondry"
+    ]
+  },
+  {
+    "rank": 8,
+    "original_title": "Get Out",
+    "release_year": 2017,
+    "directors_en": [
+      "Jordan Peele"
+    ]
+  },
+  {
+    "rank": 9,
+    "original_title": "Spirited Away",
+    "release_year": 2002,
+    "directors_en": [
+      "Hayao Miyazaki"
+    ]
+  },
+  {
+    "rank": 10,
+    "original_title": "The Social Network",
+    "release_year": 2010,
+    "directors_en": [
+      "David Fincher"
+    ]
+  },
+  {
+    "rank": 11,
+    "original_title": "Mad Max: Fury Road",
+    "release_year": 2015,
+    "directors_en": [
+      "George Miller"
+    ]
+  },
+  {
+    "rank": 12,
+    "original_title": "The Zone of Interest",
+    "release_year": 2023,
+    "directors_en": [
+      "Jonathan Glazer"
+    ]
+  },
+  {
+    "rank": 13,
+    "original_title": "Children of Men",
+    "release_year": 2006,
+    "directors_en": [
+      "Alfonso Cuarón"
+    ]
+  },
+  {
+    "rank": 14,
+    "original_title": "Inglourious Basterds",
+    "release_year": 2009,
+    "directors_en": [
+      "Quentin Tarantino"
+    ]
+  },
+  {
+    "rank": 15,
+    "original_title": "City Of God",
+    "release_year": 2003,
+    "directors_en": [
+      "Fernando Meirelles"
+    ]
+  },
+  {
+    "rank": 16,
+    "original_title": "Crouching Tiger, Hidden Dragon",
+    "release_year": 2000,
+    "directors_en": [
+      "Ang Lee"
+    ]
+  },
+  {
+    "rank": 17,
+    "original_title": "Brokeback Mountain",
+    "release_year": 2005,
+    "directors_en": [
+      "Ang Lee"
+    ]
+  },
+  {
+    "rank": 18,
+    "original_title": "Y tu mamá también",
+    "release_year": 2002,
+    "directors_en": [
+      "Alfonso Cuarón"
+    ]
+  },
+  {
+    "rank": 19,
+    "original_title": "Zodiac",
+    "release_year": 2007,
+    "directors_en": [
+      "David Fincher"
+    ]
+  },
+  {
+    "rank": 20,
+    "original_title": "The Wolf of Wall Street",
+    "release_year": 2013,
+    "directors_en": [
+      "Martin Scorsese"
+    ]
+  },
+  {
+    "rank": 21,
+    "original_title": "The Royal Tenenbaums",
+    "release_year": 2001,
+    "directors_en": [
+      "Wes Anderson"
+    ]
+  },
+  {
+    "rank": 22,
+    "original_title": "The Grand Budapest Hotel",
+    "release_year": 2014,
+    "directors_en": [
+      "Wes Anderson"
+    ]
+  },
+  {
+    "rank": 23,
+    "original_title": "Boyhood",
+    "release_year": 2014,
+    "directors_en": [
+      "Richard Linklater"
+    ]
+  },
+  {
+    "rank": 24,
+    "original_title": "Her",
+    "release_year": 2013,
+    "directors_en": [
+      "Spike Jonze"
+    ]
+  },
+  {
+    "rank": 25,
+    "original_title": "Phantom Thread",
+    "release_year": 2017,
+    "directors_en": [
+      "Paul Thomas Anderson"
+    ]
+  },
+  {
+    "rank": 26,
+    "original_title": "Anatomy Of A Fall",
+    "release_year": 2023,
+    "directors_en": [
+      "Justine Triet"
+    ]
+  },
+  {
+    "rank": 27,
+    "original_title": "Adaptation",
+    "release_year": 2002,
+    "directors_en": [
+      "Spike Jonze"
+    ]
+  },
+  {
+    "rank": 28,
+    "original_title": "The Dark Knight",
+    "release_year": 2008,
+    "directors_en": [
+      "Christopher Nolan"
+    ]
+  },
+  {
+    "rank": 29,
+    "original_title": "Arrival",
+    "release_year": 2016,
+    "directors_en": [
+      "Denis Villeneuve"
+    ]
+  },
+  {
+    "rank": 30,
+    "original_title": "Lost In Translation",
+    "release_year": 2003,
+    "directors_en": [
+      "Sofia Coppola"
+    ]
+  },
+  {
+    "rank": 31,
+    "original_title": "The Departed",
+    "release_year": 2006,
+    "directors_en": [
+      "Martin Scorsese"
+    ]
+  },
+  {
+    "rank": 32,
+    "original_title": "Bridesmaids",
+    "release_year": 2011,
+    "directors_en": [
+      "Paul Feig"
+    ]
+  },
+  {
+    "rank": 33,
+    "original_title": "A Separation",
+    "release_year": 2011,
+    "directors_en": [
+      "Asghar Farhadi"
+    ]
+  },
+  {
+    "rank": 34,
+    "original_title": "Wall-E",
+    "release_year": 2008,
+    "directors_en": [
+      "Andrew Stanton"
+    ]
+  },
+  {
+    "rank": 35,
+    "original_title": "A Prophet",
+    "release_year": 2010,
+    "directors_en": [
+      "Jacques Audiard"
+    ]
+  },
+  {
+    "rank": 36,
+    "original_title": "A Serious Man",
+    "release_year": 2009,
+    "directors_en": [
+      "Ethan & Joel Coen"
+    ]
+  },
+  {
+    "rank": 37,
+    "original_title": "Call Me by Your Name",
+    "release_year": 2017,
+    "directors_en": [
+      "Luca Guadagnino"
+    ]
+  },
+  {
+    "rank": 38,
+    "original_title": "Portrait of a Lady on Fire",
+    "release_year": 2019,
+    "directors_en": [
+      "Céline Sciamma"
+    ]
+  },
+  {
+    "rank": 39,
+    "original_title": "Lady Bird",
+    "release_year": 2017,
+    "directors_en": [
+      "Greta Gerwig"
+    ]
+  },
+  {
+    "rank": 40,
+    "original_title": "Yi Yi",
+    "release_year": 2000,
+    "directors_en": [
+      "Edward Yang"
+    ]
+  },
+  {
+    "rank": 41,
+    "original_title": "Amélie",
+    "release_year": 2001,
+    "directors_en": [
+      "Jean-Pierre Jeunet"
+    ]
+  },
+  {
+    "rank": 42,
+    "original_title": "The Master",
+    "release_year": 2012,
+    "directors_en": [
+      "Paul Thomas Anderson"
+    ]
+  },
+  {
+    "rank": 43,
+    "original_title": "Oldboy",
+    "release_year": 2005,
+    "directors_en": [
+      "Park Chan-wook"
+    ]
+  },
+  {
+    "rank": 44,
+    "original_title": "Once Upon a Time... in Hollywood",
+    "release_year": 2019,
+    "directors_en": [
+      "Quentin Tarantino"
+    ]
+  },
+  {
+    "rank": 45,
+    "original_title": "Moneyball",
+    "release_year": 2011,
+    "directors_en": [
+      "Bennett Miller"
+    ]
+  },
+  {
+    "rank": 46,
+    "original_title": "Roma",
+    "release_year": 2018,
+    "directors_en": [
+      "Alfonso Cuarón"
+    ]
+  },
+  {
+    "rank": 47,
+    "original_title": "Almost Famous",
+    "release_year": 2000,
+    "directors_en": [
+      "Cameron Crowe"
+    ]
+  },
+  {
+    "rank": 48,
+    "original_title": "The Lives Of Others",
+    "release_year": 2007,
+    "directors_en": [
+      "Florian Henckel von Donnersmarck"
+    ]
+  },
+  {
+    "rank": 49,
+    "original_title": "Before Sunset",
+    "release_year": 2004,
+    "directors_en": [
+      "Richard Linklater"
+    ]
+  },
+  {
+    "rank": 50,
+    "original_title": "Up",
+    "release_year": 2009,
+    "directors_en": [
+      "Pete Docter"
+    ]
+  },
+  {
+    "rank": 51,
+    "original_title": "12 Years A Slave",
+    "release_year": 2013,
+    "directors_en": [
+      "Steve McQueen"
+    ]
+  },
+  {
+    "rank": 52,
+    "original_title": "The Favourite",
+    "release_year": 2018,
+    "directors_en": [
+      "Yorgos Lanthimos"
+    ]
+  },
+  {
+    "rank": 53,
+    "original_title": "Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan",
+    "release_year": 2006,
+    "directors_en": [
+      "Larry Charles"
+    ]
+  },
+  {
+    "rank": 54,
+    "original_title": "Pan’s Labyrinth",
+    "release_year": 2006,
+    "directors_en": [
+      "Guillermo del Toro"
+    ]
+  },
+  {
+    "rank": 55,
+    "original_title": "Inception",
+    "release_year": 2010,
+    "directors_en": [
+      "Christopher Nolan"
+    ]
+  },
+  {
+    "rank": 56,
+    "original_title": "Punch-Drunk Love",
+    "release_year": 2002,
+    "directors_en": [
+      "Paul Thomas Anderson"
+    ]
+  },
+  {
+    "rank": 57,
+    "original_title": "Best In Show",
+    "release_year": 2000,
+    "directors_en": [
+      "Christopher Guest"
+    ]
+  },
+  {
+    "rank": 58,
+    "original_title": "Uncut Gems",
+    "release_year": 2019,
+    "directors_en": [
+      "Benny & Josh Safdie"
+    ]
+  },
+  {
+    "rank": 59,
+    "original_title": "Toni Erdmann",
+    "release_year": 2016,
+    "directors_en": [
+      "Maren Ade"
+    ]
+  },
+  {
+    "rank": 60,
+    "original_title": "Whiplash",
+    "release_year": 2014,
+    "directors_en": [
+      "Damien Chazelle"
+    ]
+  },
+  {
+    "rank": 61,
+    "original_title": "Kill Bill: Vol. 1",
+    "release_year": 2003,
+    "directors_en": [
+      "Quentin Tarantino"
+    ]
+  },
+  {
+    "rank": 62,
+    "original_title": "Memento",
+    "release_year": 2001,
+    "directors_en": [
+      "Christopher Nolan"
+    ]
+  },
+  {
+    "rank": 63,
+    "original_title": "Little Miss Sunshine",
+    "release_year": 2006,
+    "directors_en": [
+      "Jonathan Dayton & Valerie Faris"
+    ]
+  },
+  {
+    "rank": 64,
+    "original_title": "Gone Girl",
+    "release_year": 2014,
+    "directors_en": [
+      "David Fincher"
+    ]
+  },
+  {
+    "rank": 65,
+    "original_title": "Oppenheimer",
+    "release_year": 2023,
+    "directors_en": [
+      "Christopher Nolan"
+    ]
+  },
+  {
+    "rank": 66,
+    "original_title": "Spotlight",
+    "release_year": 2015,
+    "directors_en": [
+      "Tom McCarthy"
+    ]
+  },
+  {
+    "rank": 67,
+    "original_title": "TÁR",
+    "release_year": 2022,
+    "directors_en": [
+      "Todd Field"
+    ]
+  },
+  {
+    "rank": 68,
+    "original_title": "The Hurt Locker",
+    "release_year": 2009,
+    "directors_en": [
+      "Kathryn Bigelow"
+    ]
+  },
+  {
+    "rank": 69,
+    "original_title": "Under the Skin",
+    "release_year": 2014,
+    "directors_en": [
+      "Jonathan Glazer"
+    ]
+  },
+  {
+    "rank": 70,
+    "original_title": "Let the Right One In",
+    "release_year": 2008,
+    "directors_en": [
+      "Tomas Alfredson"
+    ]
+  },
+  {
+    "rank": 71,
+    "original_title": "Ocean’s Eleven",
+    "release_year": 2001,
+    "directors_en": [
+      "Steven Soderbergh"
+    ]
+  },
+  {
+    "rank": 72,
+    "original_title": "Carol",
+    "release_year": 2015,
+    "directors_en": [
+      "Todd Haynes"
+    ]
+  },
+  {
+    "rank": 73,
+    "original_title": "Ratatouille",
+    "release_year": 2007,
+    "directors_en": [
+      "Brad Bird"
+    ]
+  },
+  {
+    "rank": 74,
+    "original_title": "The Florida Project",
+    "release_year": 2017,
+    "directors_en": [
+      "Sean Baker"
+    ]
+  },
+  {
+    "rank": 75,
+    "original_title": "Amour",
+    "release_year": 2012,
+    "directors_en": [
+      "Michael Haneke"
+    ]
+  },
+  {
+    "rank": 76,
+    "original_title": "O Brother, Where Art Thou?",
+    "release_year": 2000,
+    "directors_en": [
+      "Ethan & Joel Coen"
+    ]
+  },
+  {
+    "rank": 77,
+    "original_title": "Everything Everywhere All at Once",
+    "release_year": 2022,
+    "directors_en": [
+      "Daniel Kwan & Daniel Scheinert"
+    ]
+  },
+  {
+    "rank": 78,
+    "original_title": "Aftersun",
+    "release_year": 2022,
+    "directors_en": [
+      "Charlotte Wells"
+    ]
+  },
+  {
+    "rank": 79,
+    "original_title": "The Tree of Life",
+    "release_year": 2011,
+    "directors_en": [
+      "Terrence Malick"
+    ]
+  },
+  {
+    "rank": 80,
+    "original_title": "Volver",
+    "release_year": 2006,
+    "directors_en": [
+      "Pedro Almodóvar"
+    ]
+  },
+  {
+    "rank": 81,
+    "original_title": "Black Swan",
+    "release_year": 2010,
+    "directors_en": [
+      "Darren Aronofsky"
+    ]
+  },
+  {
+    "rank": 82,
+    "original_title": "The Act of Killing",
+    "release_year": 2013,
+    "directors_en": [
+      "Joshua Oppenheimer",
+      "Anonymous"
+    ]
+  },
+  {
+    "rank": 83,
+    "original_title": "Inside Llewyn Davis",
+    "release_year": 2013,
+    "directors_en": [
+      "Ethan Coen & Joel Coen"
+    ]
+  },
+  {
+    "rank": 84,
+    "original_title": "Melancholia",
+    "release_year": 2011,
+    "directors_en": [
+      "Lars von Trier"
+    ]
+  },
+  {
+    "rank": 85,
+    "original_title": "Anchorman: The Legend of Ron Burgundy",
+    "release_year": 2004,
+    "directors_en": [
+      "Adam McKay"
+    ]
+  },
+  {
+    "rank": 86,
+    "original_title": "Past Lives",
+    "release_year": 2023,
+    "directors_en": [
+      "Celine Song"
+    ]
+  },
+  {
+    "rank": 87,
+    "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+    "release_year": 2001,
+    "directors_en": [
+      "Peter Jackson"
+    ]
+  },
+  {
+    "rank": 88,
+    "original_title": "The Gleaners & I",
+    "release_year": 2001,
+    "directors_en": [
+      "Agnès Varda"
+    ]
+  },
+  {
+    "rank": 89,
+    "original_title": "Interstellar",
+    "release_year": 2014,
+    "directors_en": [
+      "Christopher Nolan"
+    ]
+  },
+  {
+    "rank": 90,
+    "original_title": "Frances Ha",
+    "release_year": 2013,
+    "directors_en": [
+      "Noah Baumbach"
+    ]
+  },
+  {
+    "rank": 91,
+    "original_title": "Fish Tank",
+    "release_year": 2010,
+    "directors_en": [
+      "Andrea Arnold"
+    ]
+  },
+  {
+    "rank": 92,
+    "original_title": "Gladiator",
+    "release_year": 2000,
+    "directors_en": [
+      "Ridley Scott"
+    ]
+  },
+  {
+    "rank": 93,
+    "original_title": "Michael Clayton",
+    "release_year": 2007,
+    "directors_en": [
+      "Tony Gilroy"
+    ]
+  },
+  {
+    "rank": 94,
+    "original_title": "Minority Report",
+    "release_year": 2002,
+    "directors_en": [
+      "Steven Spielberg"
+    ]
+  },
+  {
+    "rank": 95,
+    "original_title": "The Worst Person in the World",
+    "release_year": 2021,
+    "directors_en": [
+      "Joachim Trier"
+    ]
+  },
+  {
+    "rank": 96,
+    "original_title": "Black Panther",
+    "release_year": 2018,
+    "directors_en": [
+      "Ryan Coogler"
+    ]
+  },
+  {
+    "rank": 97,
+    "original_title": "Gravity",
+    "release_year": 2013,
+    "directors_en": [
+      "Alfonso Cuarón"
+    ]
+  },
+  {
+    "rank": 98,
+    "original_title": "Grizzly Man",
+    "release_year": 2005,
+    "directors_en": [
+      "Werner Herzog"
+    ]
+  },
+  {
+    "rank": 99,
+    "original_title": "Memories of Murder",
+    "release_year": 2005,
+    "directors_en": [
+      "Bong Joon Ho"
+    ]
+  },
+  {
+    "rank": 100,
+    "original_title": "Superbad",
+    "release_year": 2007,
+    "directors_en": [
+      "Greg Mottola"
+    ]
+  }
+]
