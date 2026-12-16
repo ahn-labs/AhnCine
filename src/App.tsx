@@ -5,6 +5,7 @@ import { FESTIVAL_ORDER, FESTIVALS } from './data/festivals';
 import { CURATED_LISTS, LIST_ORDER } from './data/lists';
 import rawMoviesData from './data/movies.json';
 import { FilterBar, type DecadeFilter } from './components/FilterBar';
+import { GistSyncModal } from './components/GistSyncModal';
 import { Header } from './components/Header';
 import { MovieCard } from './components/MovieCard';
 import { MovieModal } from './components/MovieModal';
@@ -69,6 +70,7 @@ export function App() {
     return params.get('movie');
   });
   const [dismissSyncBanner, setDismissSyncBanner] = useState(false);
+  const [syncModalOpen, setSyncModalOpen] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
   const {
@@ -77,6 +79,12 @@ export function App() {
     toggleWatched,
     exportJson,
     importJson,
+    syncConfig,
+    syncStatus,
+    syncError,
+    connectGistSync,
+    disconnectGistSync,
+    syncNow,
   } = useWatchedMovies(moviesData);
 
   const showToast = useCallback((message: string) => {
@@ -292,6 +300,9 @@ export function App() {
         filteredWatched={filteredWatchedCount}
         onExport={handleExport}
         onImport={handleImport}
+        isSyncConnected={Boolean(syncConfig)}
+        syncStatus={syncStatus}
+        onOpenSync={() => setSyncModalOpen(true)}
       />
 
       <FilterBar
@@ -405,6 +416,19 @@ export function App() {
         watchedAt={selectedMovie ? getWatchedDate(selectedMovie) : null}
         onToggleWatched={toggleWatched}
         onClose={closeMovieModal}
+      />
+
+      <GistSyncModal
+        isOpen={syncModalOpen}
+        onClose={() => setSyncModalOpen(false)}
+        syncConfig={syncConfig}
+        syncStatus={syncStatus}
+        syncError={syncError}
+        watchedCount={totalWatchedCount}
+        onConnect={connectGistSync}
+        onDisconnect={disconnectGistSync}
+        onSyncNow={syncNow}
+        onToast={showToast}
       />
 
       {toast && (

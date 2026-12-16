@@ -1,5 +1,6 @@
 import { useRef } from 'react';
-import { Clapperboard, Download, Upload } from 'lucide-react';
+import { Clapperboard, Cloud, CloudOff, Download, RefreshCw, Upload } from 'lucide-react';
+import type { SyncStatus } from '../utils/gistSync';
 
 interface HeaderProps {
   totalCount: number;
@@ -8,6 +9,9 @@ interface HeaderProps {
   filteredWatched: number;
   onExport: () => void;
   onImport: (file: File) => void;
+  isSyncConnected: boolean;
+  syncStatus: SyncStatus;
+  onOpenSync: () => void;
 }
 
 export function Header({
@@ -17,6 +21,9 @@ export function Header({
   filteredWatched,
   onExport,
   onImport,
+  isSyncConnected,
+  syncStatus,
+  onOpenSync,
 }: HeaderProps) {
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -48,8 +55,8 @@ export function Header({
           </div>
         </div>
 
-        <div className="flex items-center justify-between gap-2.5 sm:flex-wrap sm:justify-end sm:gap-4">
-          <div className="min-w-0 flex-1 sm:min-w-[220px] sm:flex-initial">
+        <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-4 sm:justify-end">
+          <div className="min-w-[165px] flex-1 sm:min-w-[220px] sm:flex-initial">
             <div className="mb-1 flex items-baseline justify-between gap-2 text-[11px] sm:mb-1.5 sm:gap-3 sm:text-xs">
               <span className="font-medium text-neutral-300">
                 {isFiltered ? '현재 조건 관람률' : '전체 관람률'}
@@ -73,8 +80,37 @@ export function Header({
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <button
               type="button"
+              onClick={onOpenSync}
+              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] font-medium transition sm:gap-1.5 sm:px-3 sm:py-2 sm:text-xs ${
+                syncStatus === 'error'
+                  ? 'border-red-500/40 bg-red-500/10 text-red-200 hover:bg-red-500/20'
+                  : isSyncConnected
+                    ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-200 hover:bg-emerald-500/20'
+                    : 'border-neutral-800 bg-neutral-900 text-neutral-300 hover:border-neutral-700 hover:bg-neutral-800 hover:text-white'
+              }`}
+              title="GitHub Gist 관람 기록 동기화 설정"
+            >
+              {syncStatus === 'syncing' ? (
+                <RefreshCw className="h-3 w-3 animate-spin sm:h-3.5 sm:w-3.5" />
+              ) : isSyncConnected ? (
+                <Cloud className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
+              ) : (
+                <CloudOff className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
+              )}
+              <span>
+                {syncStatus === 'syncing'
+                  ? '동기화'
+                  : syncStatus === 'error'
+                    ? '동기화 오류'
+                    : isSyncConnected
+                      ? '동기화됨'
+                      : '동기화'}
+              </span>
+            </button>
+            <button
+              type="button"
               onClick={onExport}
-              className="inline-flex items-center gap-1 rounded-lg border border-neutral-800 bg-neutral-900 px-2.5 py-1.5 text-[11px] font-medium text-neutral-300 transition hover:border-neutral-700 hover:bg-neutral-800 hover:text-white sm:gap-1.5 sm:px-3 sm:py-2 sm:text-xs"
+              className="inline-flex items-center gap-1 rounded-lg border border-neutral-800 bg-neutral-900 px-2 py-1.5 text-[11px] font-medium text-neutral-300 transition hover:border-neutral-700 hover:bg-neutral-800 hover:text-white sm:gap-1.5 sm:px-3 sm:py-2 sm:text-xs"
               title="관람 기록 JSON 백업 다운로드"
             >
               <Download className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
@@ -83,7 +119,7 @@ export function Header({
             <button
               type="button"
               onClick={() => fileInputRef.current?.click()}
-              className="inline-flex items-center gap-1 rounded-lg border border-neutral-800 bg-neutral-900 px-2.5 py-1.5 text-[11px] font-medium text-neutral-300 transition hover:border-neutral-700 hover:bg-neutral-800 hover:text-white sm:gap-1.5 sm:px-3 sm:py-2 sm:text-xs"
+              className="inline-flex items-center gap-1 rounded-lg border border-neutral-800 bg-neutral-900 px-2 py-1.5 text-[11px] font-medium text-neutral-300 transition hover:border-neutral-700 hover:bg-neutral-800 hover:text-white sm:gap-1.5 sm:px-3 sm:py-2 sm:text-xs"
               title="관람 기록 JSON 파일 불러오기"
             >
               <Upload className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
