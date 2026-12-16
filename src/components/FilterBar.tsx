@@ -1,5 +1,15 @@
 import { useState } from 'react';
-import { ChevronDown, ChevronUp, Clapperboard, LayoutGrid, List, Search, Sparkles, Trophy, X } from 'lucide-react';
+import {
+  ChevronDown,
+  ChevronUp,
+  Clapperboard,
+  LayoutGrid,
+  List,
+  Search,
+  Sparkles,
+  Trophy,
+  X,
+} from 'lucide-react';
 import { DIRECTORS_META } from '../data/directors';
 import { FESTIVALS } from '../data/festivals';
 import { CURATED_LISTS } from '../data/lists';
@@ -34,11 +44,8 @@ interface FilterBarProps {
   availableLists: ListId[];
   availableDirectors: DirectorId[];
   collectionCounts: Record<string, number>;
-  directorCounts: Record<string, number>;
   selectedCollection: CollectionFilter;
   onCollectionChange: (value: CollectionFilter) => void;
-  selectedDirector: DirectorId | 'all';
-  onDirectorChange: (value: DirectorId | 'all') => void;
   selectedDecade: DecadeFilter;
   onDecadeChange: (value: DecadeFilter) => void;
   watchedFilter: WatchedFilter;
@@ -58,11 +65,8 @@ export function FilterBar({
   availableLists,
   availableDirectors,
   collectionCounts,
-  directorCounts,
   selectedCollection,
   onCollectionChange,
-  selectedDirector,
-  onDirectorChange,
   selectedDecade,
   onDecadeChange,
   watchedFilter,
@@ -74,13 +78,18 @@ export function FilterBar({
   resultCount,
   totalUniqueCount,
 }: FilterBarProps) {
-  const [directorsExpanded, setDirectorsExpanded] = useState(false);
+  const [directorsVisible, setDirectorsVisible] = useState(false);
+
+  const selectedDirectorMeta =
+    selectedCollection in DIRECTORS_META
+      ? DIRECTORS_META[selectedCollection as DirectorId]
+      : null;
 
   return (
     <section className="sticky top-0 z-20 border-b border-neutral-800/80 bg-neutral-950/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl flex-col gap-2.5 px-4 py-3.5 sm:px-6">
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
-          {/* Search Input */}
+      <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-3.5 sm:px-6">
+        {/* Top Row: Search, Watched Status, Decade, Sort, View, Count */}
+        <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center">
           <div className="relative flex-1">
             <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-neutral-500" />
             <input
@@ -102,32 +111,30 @@ export function FilterBar({
             )}
           </div>
 
-          {/* Watched Status Pills */}
-          <div className="flex items-center rounded-xl border border-neutral-800 bg-neutral-900/80 p-1">
-            {(
-              [
-                { value: 'all', label: '전체' },
-                { value: 'unwatched', label: '안 본 영화' },
-                { value: 'watched', label: '본 영화' },
-              ] as const
-            ).map((opt) => (
-              <button
-                key={opt.value}
-                type="button"
-                onClick={() => onWatchedFilterChange(opt.value)}
-                className={`rounded-lg px-3 py-1.5 text-xs font-medium transition ${
-                  watchedFilter === opt.value
-                    ? 'bg-amber-400 text-neutral-950 shadow-sm'
-                    : 'text-neutral-400 hover:text-neutral-200'
-                }`}
-              >
-                {opt.label}
-              </button>
-            ))}
-          </div>
-
-          {/* Decade, Sort, View Controls */}
           <div className="flex flex-wrap items-center gap-2">
+            <div className="flex items-center rounded-xl border border-neutral-800 bg-neutral-900/80 p-1">
+              {(
+                [
+                  { value: 'all', label: '전체' },
+                  { value: 'unwatched', label: '안 본 영화' },
+                  { value: 'watched', label: '본 영화' },
+                ] as const
+              ).map((opt) => (
+                <button
+                  key={opt.value}
+                  type="button"
+                  onClick={() => onWatchedFilterChange(opt.value)}
+                  className={`rounded-lg px-3 py-1.5 text-xs font-medium transition ${
+                    watchedFilter === opt.value
+                      ? 'bg-amber-400 text-neutral-950 shadow-sm'
+                      : 'text-neutral-400 hover:text-neutral-200'
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
+
             <select
               value={selectedDecade}
               onChange={(e) => onDecadeChange(e.target.value as DecadeFilter)}
@@ -183,149 +190,165 @@ export function FilterBar({
                 <List className="h-4 w-4" />
               </button>
             </div>
-          </div>
-        </div>
 
-        {/* Collection Chips: Festivals, Curated Lists, Directors */}
-        <div className="flex flex-col gap-2">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex flex-wrap items-center gap-1.5">
-              <button
-                type="button"
-                onClick={() => onCollectionChange('all')}
-                className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
-                  selectedCollection === 'all'
-                    ? 'border-amber-400/50 bg-amber-400/15 text-amber-200'
-                    : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
-                }`}
-              >
-                <span>전체</span>
-                <span className="text-[10px] opacity-70 tabular-nums">{totalUniqueCount}</span>
-              </button>
-
-              <span className="ml-1 inline-flex items-center gap-1 text-[11px] font-medium text-neutral-500">
-                <Trophy className="h-3 w-3 text-amber-500/70" />
-                <span>영화제</span>
-              </span>
-
-              {availableFestivals.map((fid) => {
-                const meta = FESTIVALS[fid];
-                const active = selectedCollection === fid;
-                const count = collectionCounts[fid] ?? 0;
-                return (
-                  <button
-                    key={fid}
-                    type="button"
-                    onClick={() => onCollectionChange(fid)}
-                    className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
-                      active
-                        ? meta.badgeClass
-                        : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
-                    }`}
-                  >
-                    <FestivalIcon festival={fid} className="h-3.5 w-3.5 shrink-0" />
-                    <span>{meta.shortName}</span>
-                    <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
-                  </button>
-                );
-              })}
-            </div>
-
-            <span className="text-xs text-neutral-400 tabular-nums">
+            <span className="ml-auto text-xs text-neutral-400 tabular-nums lg:ml-1">
               검색 결과 <strong className="text-neutral-200">{resultCount}</strong>편
             </span>
           </div>
+        </div>
 
-          {availableLists.length > 0 && (
-            <div className="flex flex-wrap items-center gap-1.5">
-              <span className="inline-flex items-center gap-1 text-[11px] font-medium text-neutral-500">
-                <Sparkles className="h-3 w-3 text-cyan-400/70" />
-                <span>추천목록</span>
+        {/* Bottom Collection Matrix: Fixed-height '전체' button on left + aligned category rows on right */}
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-start">
+          <button
+            type="button"
+            onClick={() => onCollectionChange('all')}
+            className={`flex shrink-0 items-center justify-center gap-2 rounded-xl border px-4 py-2 text-xs font-semibold transition sm:h-[94px] sm:min-w-[88px] sm:flex-col sm:gap-1 ${
+              selectedCollection === 'all'
+                ? 'border-amber-400/60 bg-amber-400/15 text-amber-200 shadow-sm shadow-amber-500/10'
+                : 'border-neutral-800 bg-neutral-900/90 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
+            }`}
+          >
+            <span className="text-sm font-bold">전체</span>
+            <span className="text-[11px] opacity-75 tabular-nums">
+              {totalUniqueCount.toLocaleString()}편
+            </span>
+          </button>
+
+          <div className="flex min-w-0 flex-1 flex-col justify-center gap-2">
+            {/* Row 1: 영화제 */}
+            <div className="flex items-start gap-2.5">
+              <span className="inline-flex w-[76px] shrink-0 items-center gap-1.5 pt-1 text-xs font-medium text-neutral-400">
+                <Trophy className="h-3.5 w-3.5 shrink-0 text-amber-400/80" />
+                <span>영화제</span>
               </span>
-              {availableLists.map((lid) => {
-                const meta = CURATED_LISTS[lid];
-                const active = selectedCollection === lid;
-                const count = collectionCounts[lid] ?? 0;
-                return (
-                  <button
-                    key={lid}
-                    type="button"
-                    onClick={() => onCollectionChange(lid)}
-                    className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
-                      active
-                        ? meta.badgeClass
-                        : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
-                    }`}
-                    title={meta.description}
-                  >
-                    <span>{meta.shortName}</span>
-                    <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
-                  </button>
-                );
-              })}
-            </div>
-          )}
-
-          {availableDirectors.length > 0 && (
-            <div className="flex items-start gap-2">
-              <span className="mt-1 inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-neutral-500">
-                <Clapperboard className="h-3 w-3 text-emerald-400/70" />
-                <span>감독</span>
-              </span>
-
-              <div
-                className={`flex min-w-0 flex-1 items-center gap-1.5 ${
-                  directorsExpanded ? 'flex-wrap' : 'overflow-x-auto pb-1'
-                }`}
-              >
-                <button
-                  type="button"
-                  onClick={() => onDirectorChange('all')}
-                  className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium transition ${
-                    selectedDirector === 'all'
-                      ? 'border-emerald-400/50 bg-emerald-400/15 text-emerald-200'
-                      : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
-                  }`}
-                >
-                  <span>전체 감독</span>
-                </button>
-                {availableDirectors.map((did) => {
-                  const meta = DIRECTORS_META[did];
-                  const active = selectedDirector === did;
-                  const count = directorCounts[did] ?? 0;
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
+                {availableFestivals.map((fid) => {
+                  const meta = FESTIVALS[fid];
+                  const active = selectedCollection === fid;
+                  const count = collectionCounts[fid] ?? 0;
                   return (
                     <button
-                      key={did}
+                      key={fid}
                       type="button"
-                      onClick={() => onDirectorChange(active ? 'all' : did)}
-                      className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium transition ${
+                      onClick={() => onCollectionChange(active ? 'all' : fid)}
+                      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
                         active
-                          ? 'border-emerald-400/60 bg-emerald-500/20 text-emerald-200'
+                          ? meta.badgeClass
                           : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
                       }`}
                     >
-                      <span>{meta.name}</span>
+                      <FestivalIcon festival={fid} className="h-3.5 w-3.5 shrink-0" />
+                      <span>{meta.shortName}</span>
                       <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
                     </button>
                   );
                 })}
               </div>
-
-              <button
-                type="button"
-                onClick={() => setDirectorsExpanded((prev) => !prev)}
-                className="mt-0.5 inline-flex shrink-0 items-center gap-0.5 rounded-lg border border-neutral-800 bg-neutral-900 px-2 py-1 text-[11px] text-neutral-400 transition hover:border-neutral-700 hover:text-neutral-200"
-                title={directorsExpanded ? '한 줄로 접기' : '감독 목록 모두 펼치기'}
-              >
-                <span>{directorsExpanded ? '접기' : '펼치기'}</span>
-                {directorsExpanded ? (
-                  <ChevronUp className="h-3 w-3" />
-                ) : (
-                  <ChevronDown className="h-3 w-3" />
-                )}
-              </button>
             </div>
-          )}
+
+            {/* Row 2: 추천목록 */}
+            {availableLists.length > 0 && (
+              <div className="flex items-start gap-2.5">
+                <span className="inline-flex w-[76px] shrink-0 items-center gap-1.5 pt-1 text-xs font-medium text-neutral-400">
+                  <Sparkles className="h-3.5 w-3.5 shrink-0 text-cyan-400/80" />
+                  <span>추천목록</span>
+                </span>
+                <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
+                  {availableLists.map((lid) => {
+                    const meta = CURATED_LISTS[lid];
+                    const active = selectedCollection === lid;
+                    const count = collectionCounts[lid] ?? 0;
+                    return (
+                      <button
+                        key={lid}
+                        type="button"
+                        onClick={() => onCollectionChange(active ? 'all' : lid)}
+                        className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
+                          active
+                            ? meta.badgeClass
+                            : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
+                        }`}
+                        title={meta.description}
+                      >
+                        <span>{meta.shortName}</span>
+                        <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+
+            {/* Row 3: 감독 (목록 접기/펼치기 + 단일 선택 인라인 배치) */}
+            {availableDirectors.length > 0 && (
+              <div className="flex items-start gap-2.5">
+                <span className="inline-flex w-[76px] shrink-0 items-center gap-1.5 pt-1 text-xs font-medium text-neutral-400">
+                  <Clapperboard className="h-3.5 w-3.5 shrink-0 text-emerald-400/80" />
+                  <span>감독</span>
+                </span>
+
+                <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setDirectorsVisible((prev) => !prev)}
+                    className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition ${
+                      directorsVisible
+                        ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-200 hover:bg-emerald-500/20'
+                        : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
+                    }`}
+                  >
+                    <span>
+                      {directorsVisible
+                        ? '숨기기'
+                        : `감독 목록 보기 (${availableDirectors.length}명)`}
+                    </span>
+                    {directorsVisible ? (
+                      <ChevronUp className="h-3.5 w-3.5" />
+                    ) : (
+                      <ChevronDown className="h-3.5 w-3.5" />
+                    )}
+                  </button>
+
+                  {!directorsVisible && selectedDirectorMeta && (
+                    <button
+                      type="button"
+                      onClick={() => onCollectionChange('all')}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/60 bg-emerald-500/20 px-3 py-1 text-xs font-medium text-emerald-200 transition hover:bg-emerald-500/30"
+                      title="클릭하여 감독 선택 해제"
+                    >
+                      <span>{selectedDirectorMeta.name}</span>
+                      <span className="text-[10px] opacity-80 tabular-nums">
+                        {collectionCounts[selectedDirectorMeta.id] ?? 0}
+                      </span>
+                      <X className="h-3 w-3" />
+                    </button>
+                  )}
+
+                  {directorsVisible &&
+                    availableDirectors.map((did) => {
+                      const meta = DIRECTORS_META[did];
+                      const active = selectedCollection === did;
+                      const count = collectionCounts[did] ?? 0;
+                      return (
+                        <button
+                          key={did}
+                          type="button"
+                          onClick={() => onCollectionChange(active ? 'all' : did)}
+                          className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
+                            active
+                              ? 'border-emerald-400/60 bg-emerald-500/20 text-emerald-200'
+                              : 'border-neutral-800 bg-neutral-900 text-neutral-400 hover:border-neutral-700 hover:text-neutral-200'
+                          }`}
+                        >
+                          <span>{meta.name}</span>
+                          <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
+                        </button>
+                      );
+                    })}
+                </div>
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </section>

@@ -43,7 +43,7 @@ export type DirectorId =
   | 'dardenne_brothers'
   | 'ken_loach';
 
-export type CollectionFilter = 'all' | FestivalId | ListId;
+export type CollectionFilter = 'all' | FestivalId | ListId | DirectorId;
 
 export type AwardTier = 'grand' | 'major';
 

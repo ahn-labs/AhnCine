@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Film, Info, X } from 'lucide-react';
-import { DIRECTOR_ORDER } from './data/directors';
+import { DIRECTOR_ORDER, DIRECTORS_META } from './data/directors';
 import { FESTIVAL_ORDER, FESTIVALS } from './data/festivals';
 import { CURATED_LISTS, LIST_ORDER } from './data/lists';
 import rawMoviesData from './data/movies.json';
@@ -60,7 +60,6 @@ function matchesDecade(movie: MovieEntry, decade: DecadeFilter): boolean {
 export function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCollection, setSelectedCollection] = useState<CollectionFilter>('all');
-  const [selectedDirector, setSelectedDirector] = useState<DirectorId | 'all'>('all');
   const [selectedDecade, setSelectedDecade] = useState<DecadeFilter>('all');
   const [watchedFilter, setWatchedFilter] = useState<WatchedFilter>('all');
   const [sortBy, setSortBy] = useState<SortOption>('ceremony_desc');
@@ -118,7 +117,7 @@ export function App() {
     setSelectedCollection(next);
     if (next === 'bbc_21c' || next === 'nyt_21c') {
       setSortBy('rank_asc');
-    } else if (next === 'all' || next in FESTIVALS) {
+    } else if (next === 'all' || next in FESTIVALS || next in DIRECTORS_META) {
       setSortBy((prev) => (prev === 'rank_asc' ? 'ceremony_desc' : prev));
     }
   }, []);
@@ -128,12 +127,9 @@ export function App() {
     availableLists,
     availableDirectors,
     collectionCounts,
-    directorCounts,
   } = useMemo(() => {
     const counts: Record<string, number> = {};
-    const dirCounts: Record<string, number> = {};
     const seenPerKey = new Map<string, Set<string>>();
-    const seenPerDir = new Map<string, Set<string>>();
 
     for (const m of moviesData) {
       for (const aw of m.awards) {
@@ -145,20 +141,18 @@ export function App() {
         seenPerKey.get(lr.list)!.add(m.id);
       }
       for (const did of m.director_collections ?? []) {
-        if (!seenPerDir.has(did)) seenPerDir.set(did, new Set());
-        seenPerDir.get(did)!.add(m.id);
+        if (!seenPerKey.has(did)) seenPerKey.set(did, new Set());
+        seenPerKey.get(did)!.add(m.id);
       }
     }
 
     for (const [k, set] of seenPerKey.entries()) counts[k] = set.size;
-    for (const [k, set] of seenPerDir.entries()) dirCounts[k] = set.size;
 
     return {
       availableFestivals: FESTIVAL_ORDER.filter((fid): fid is FestivalId => (counts[fid] ?? 0) > 0),
       availableLists: LIST_ORDER.filter((lid): lid is ListId => (counts[lid] ?? 0) > 0),
-      availableDirectors: DIRECTOR_ORDER.filter((did): did is DirectorId => (dirCounts[did] ?? 0) > 0),
+      availableDirectors: DIRECTOR_ORDER.filter((did): did is DirectorId => (counts[did] ?? 0) > 0),
       collectionCounts: counts,
-      directorCounts: dirCounts,
     };
   }, []);
 
@@ -180,14 +174,11 @@ export function App() {
           if (!(movie.lists ?? []).some((l) => l.list === selectedCollection)) {
             return false;
           }
+        } else if (selectedCollection in DIRECTORS_META) {
+          if (!(movie.director_collections ?? []).includes(selectedCollection as DirectorId)) {
+            return false;
+          }
         }
-      }
-
-      if (
-        selectedDirector !== 'all' &&
-        !(movie.director_collections ?? []).includes(selectedDirector)
-      ) {
-        return false;
       }
 
       if (!matchesDecade(movie, selectedDecade)) {
@@ -253,7 +244,6 @@ export function App() {
   }, [
     searchQuery,
     selectedCollection,
-    selectedDirector,
     selectedDecade,
     watchedFilter,
     sortBy,
@@ -311,11 +301,8 @@ export function App() {
         availableLists={availableLists}
         availableDirectors={availableDirectors}
         collectionCounts={collectionCounts}
-        directorCounts={directorCounts}
         selectedCollection={selectedCollection}
         onCollectionChange={handleCollectionChange}
-        selectedDirector={selectedDirector}
-        onDirectorChange={setSelectedDirector}
         selectedDecade={selectedDecade}
         onDecadeChange={setSelectedDecade}
         watchedFilter={watchedFilter}
@@ -364,7 +351,6 @@ export function App() {
               onClick={() => {
                 setSearchQuery('');
                 setSelectedCollection('all');
-                setSelectedDirector('all');
                 setSelectedDecade('all');
                 setWatchedFilter('all');
               }}
