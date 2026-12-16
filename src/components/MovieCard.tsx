@@ -58,7 +58,7 @@ export function MovieCard({
 
         {/* Top-left: ALL festival award badges */}
         {orderedAwards.length > 0 && (
-          <div className="pointer-events-none absolute top-2 right-11 left-2 flex flex-wrap gap-1">
+          <div className="pointer-events-none absolute top-1.5 right-9 left-1.5 flex flex-wrap gap-1 sm:top-2 sm:right-11 sm:left-2">
             {orderedAwards.map((aw, idx) => {
               const meta = FESTIVALS[aw.festival];
               const isHighlighted = aw.festival === selectedCollection;
@@ -66,7 +66,7 @@ export function MovieCard({
                 <span
                   key={`${aw.festival}-${aw.ceremony_year}-${idx}`}
                   title={`${aw.ceremony_year} ${meta.name} · ${aw.category}`}
-                  className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold shadow backdrop-blur-sm ${
+                  className={`inline-flex items-center gap-0.5 rounded-full border px-1.5 py-0.5 text-[9px] font-semibold shadow backdrop-blur-sm sm:gap-1 sm:px-2 sm:text-[10px] ${
                     isHighlighted
                       ? 'border-amber-300 bg-amber-400/90 text-neutral-950'
                       : 'border-amber-400/40 bg-neutral-950/85 text-amber-200'
@@ -74,7 +74,7 @@ export function MovieCard({
                 >
                   <FestivalIcon
                     festival={aw.festival}
-                    className={`h-3 w-3 shrink-0 ${
+                    className={`h-2.5 w-2.5 shrink-0 sm:h-3 sm:w-3 ${
                       isHighlighted ? 'text-neutral-950' : 'text-amber-400'
                     }`}
                   />
@@ -96,18 +96,18 @@ export function MovieCard({
           }}
           aria-label={watched ? '관람 완료 취소' : '관람 완료로 표시'}
           title={watched ? '관람 완료 (클릭하여 해제)' : '관람 완료로 체크'}
-          className={`absolute top-2 right-2 flex h-7 w-7 items-center justify-center rounded-full border backdrop-blur-sm transition sm:h-8 sm:w-8 ${
+          className={`absolute top-1.5 right-1.5 flex h-6 w-6 items-center justify-center rounded-full border backdrop-blur-sm transition sm:top-2 sm:right-2 sm:h-8 sm:w-8 ${
             watched
               ? 'border-emerald-400 bg-emerald-500 text-neutral-950 shadow-md shadow-emerald-500/30'
               : 'border-white/25 bg-neutral-950/75 text-neutral-300 opacity-85 hover:border-amber-400 hover:bg-neutral-900 hover:text-amber-300 group-hover:opacity-100'
           }`}
         >
-          <Check className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={2.8} />
+          <Check className="h-3 w-3 sm:h-4 sm:w-4" strokeWidth={2.8} />
         </button>
 
         {/* Bottom: ALL curated list badges + IMDb rating + watched tag */}
         {(orderedLists.length > 0 || movie.imdb_rating || watched) && (
-          <div className="pointer-events-none absolute right-2 bottom-2 left-2 flex items-end justify-between gap-1.5">
+          <div className="pointer-events-none absolute right-1.5 bottom-1.5 left-1.5 flex items-end justify-between gap-1 sm:right-2 sm:bottom-2 sm:left-2 sm:gap-1.5">
             <div className="flex flex-wrap gap-1">
               {orderedLists.map((rec, idx) => {
                 const meta = CURATED_LISTS[rec.list];
@@ -116,14 +116,14 @@ export function MovieCard({
                   <span
                     key={`${rec.list}-${idx}`}
                     title={rec.rank ? `${meta.name} (#${rec.rank}위)` : meta.name}
-                    className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold shadow backdrop-blur-sm ${
+                    className={`inline-flex items-center gap-0.5 rounded-full border px-1.5 py-0.5 text-[9px] font-semibold shadow backdrop-blur-sm sm:gap-1 sm:px-2 sm:text-[10px] ${
                       isHighlighted
                         ? 'border-cyan-300 bg-cyan-400/90 text-neutral-950'
                         : 'border-cyan-400/35 bg-neutral-950/85 text-cyan-200'
                     }`}
                   >
                     <Sparkles
-                      className={`h-2.5 w-2.5 shrink-0 ${
+                      className={`h-2 w-2 shrink-0 sm:h-2.5 sm:w-2.5 ${
                         isHighlighted ? 'text-neutral-950' : 'text-cyan-400'
                       }`}
                     />
@@ -135,7 +135,7 @@ export function MovieCard({
 
             <div className="ml-auto flex shrink-0 items-center gap-1">
               {watched && (
-                <span className="rounded-md bg-emerald-500/25 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-300 backdrop-blur-sm">
+                <span className="rounded-md bg-emerald-500/25 px-1 py-0.5 text-[9px] font-semibold text-emerald-300 backdrop-blur-sm sm:px-1.5 sm:text-[10px]">
                   관람완료
                 </span>
               )}
@@ -146,9 +146,9 @@ export function MovieCard({
                       ? `IMDb ${movie.imdb_rating.toFixed(1)} (${movie.imdb_votes.toLocaleString()}명 평가)`
                       : `IMDb ${movie.imdb_rating.toFixed(1)}`
                   }
-                  className="inline-flex items-center gap-0.5 rounded-md border border-amber-400/40 bg-neutral-950/90 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 shadow backdrop-blur-sm tabular-nums"
+                  className="inline-flex items-center gap-0.5 rounded-md border border-amber-400/40 bg-neutral-950/90 px-1 py-0.5 text-[9px] font-bold text-amber-300 shadow backdrop-blur-sm tabular-nums sm:px-1.5 sm:text-[10px]"
                 >
-                  <Star className="h-2.5 w-2.5 fill-amber-400 text-amber-400" />
+                  <Star className="h-2 w-2 fill-amber-400 text-amber-400 sm:h-2.5 sm:w-2.5" />
                   <span>{movie.imdb_rating.toFixed(1)}</span>
                 </span>
               )}
@@ -157,11 +157,11 @@ export function MovieCard({
         )}
       </div>
 
-      <div className="mt-2.5 px-0.5">
-        <h3 className="line-clamp-1 text-sm font-semibold text-neutral-100 transition group-hover:text-amber-300">
+      <div className="mt-1.5 px-0.5 sm:mt-2.5">
+        <h3 className="line-clamp-1 text-xs font-semibold text-neutral-100 transition group-hover:text-amber-300 sm:text-sm">
           {movie.title}
         </h3>
-        <div className="mt-0.5 flex items-center justify-between gap-2 text-xs text-neutral-400">
+        <div className="mt-0.5 flex items-center justify-between gap-1.5 text-[11px] text-neutral-400 sm:gap-2 sm:text-xs">
           <span className="line-clamp-1">
             {movie.directors.join(', ') || '감독 정보 없음'}
           </span>

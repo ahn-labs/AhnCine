@@ -71,7 +71,7 @@ export function MovieModal({
         </button>
 
         {/* Backdrop header */}
-        <div className="relative h-44 w-full overflow-hidden bg-gradient-to-br from-neutral-900 via-neutral-900 to-amber-950/40 sm:h-56">
+        <div className="relative h-36 w-full overflow-hidden bg-gradient-to-br from-neutral-900 via-neutral-900 to-amber-950/40 sm:h-56">
           {backdropUrl && (
             <img
               src={backdropUrl}
@@ -83,14 +83,14 @@ export function MovieModal({
         </div>
 
         {/* Content body */}
-        <div className="relative -mt-24 px-5 pb-6 sm:-mt-28 sm:px-8 sm:pb-8">
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-end">
-            <div className="w-32 shrink-0 overflow-hidden rounded-xl border border-neutral-700/80 shadow-2xl aspect-[2/3] sm:w-40">
+        <div className="relative -mt-20 px-4 pb-5 sm:-mt-28 sm:px-8 sm:pb-8">
+          <div className="flex flex-col gap-3.5 sm:flex-row sm:items-end sm:gap-5">
+            <div className="w-24 shrink-0 overflow-hidden rounded-xl border border-neutral-700/80 shadow-2xl aspect-[2/3] sm:w-40">
               <PosterImage movie={movie} size="w500" />
             </div>
 
             <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                 {movie.tmdb_id ? (
                   <span className="rounded-md border border-neutral-700 bg-neutral-900 px-2 py-0.5 text-[11px] font-mono text-neutral-400">
                     TMDB #{movie.tmdb_id}
@@ -114,7 +114,7 @@ export function MovieModal({
                 <span className="text-xs text-neutral-400">{movie.release_year}년 개봉</span>
               </div>
 
-              <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              <h2 className="mt-1.5 text-xl font-bold tracking-tight text-white sm:mt-2 sm:text-3xl">
                 {movie.title}
               </h2>
               <p className="mt-1 text-sm text-neutral-400">
@@ -161,12 +161,12 @@ export function MovieModal({
           </div>
 
           {/* Primary Action: Watched Toggle */}
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-neutral-800 bg-neutral-900/60 p-4">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-neutral-800 bg-neutral-900/60 p-3 sm:mt-6 sm:p-4">
             <div>
-              <p className="text-sm font-semibold text-neutral-100">
+              <p className="text-xs font-semibold text-neutral-100 sm:text-sm">
                 {watched ? '관람을 완료한 작품입니다' : '아직 보지 않은 작품입니다'}
               </p>
-              <p className="mt-0.5 text-xs text-neutral-400">
+              <p className="mt-0.5 text-[11px] text-neutral-400 sm:text-xs">
                 {watched && formattedWatchedDate
                   ? `${formattedWatchedDate}에 기록됨`
                   : '체크하면 나의 관람 진행률에 즉시 반영됩니다.'}
@@ -175,7 +175,7 @@ export function MovieModal({
             <button
               type="button"
               onClick={() => onToggleWatched(movie)}
-              className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition sm:gap-2 sm:px-4 sm:py-2.5 sm:text-sm ${
                 watched
                   ? 'border border-emerald-400/40 bg-emerald-500 text-neutral-950 hover:bg-emerald-400'
                   : 'border border-amber-400/50 bg-amber-400 text-neutral-950 hover:bg-amber-300'

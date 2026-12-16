@@ -315,7 +315,7 @@ export function App() {
         totalUniqueCount={moviesData.length}
       />
 
-      <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
+      <main className="mx-auto max-w-7xl px-3 py-4 sm:px-6 sm:py-8">
         {unsyncedCount > 0 && !dismissSyncBanner && (
           <div className="mb-6 flex items-start justify-between gap-3 rounded-2xl border border-amber-500/25 bg-amber-500/5 px-4 py-3 text-xs text-amber-200/90 sm:items-center sm:text-sm">
             <div className="flex items-start gap-2.5 sm:items-center">
@@ -360,7 +360,7 @@ export function App() {
             </button>
           </div>
         ) : viewMode === 'grid' ? (
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-5 md:grid-cols-4 lg:grid-cols-5">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 md:grid-cols-4 lg:grid-cols-5">
             {filteredMovies.map((movie) => (
               <MovieCard
                 key={movie.id}
@@ -408,7 +408,7 @@ export function App() {
       />
 
       {toast && (
-        <div className="fixed right-4 bottom-4 z-50 rounded-xl border border-neutral-700 bg-neutral-900/95 px-4 py-2.5 text-xs font-medium text-neutral-100 shadow-2xl backdrop-blur-md">
+        <div className="fixed right-3 bottom-3 left-3 z-50 rounded-xl border border-neutral-700 bg-neutral-900/95 px-4 py-2.5 text-center text-xs font-medium text-neutral-100 shadow-2xl backdrop-blur-md sm:right-4 sm:bottom-4 sm:left-auto sm:text-left">
           {toast}
         </div>
       )}
