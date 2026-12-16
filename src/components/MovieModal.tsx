@@ -160,29 +160,29 @@ export function MovieModal({
             </div>
           </div>
 
-          {/* Primary Action: Watched Toggle */}
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-neutral-800 bg-neutral-900/60 p-3 sm:mt-6 sm:p-4">
-            <div>
-              <p className="text-xs font-semibold text-neutral-100 sm:text-sm">
-                {watched ? '관람을 완료한 작품입니다' : '아직 보지 않은 작품입니다'}
-              </p>
-              <p className="mt-0.5 text-[11px] text-neutral-400 sm:text-xs">
-                {watched && formattedWatchedDate
-                  ? `${formattedWatchedDate}에 기록됨`
-                  : '체크하면 나의 관람 진행률에 즉시 반영됩니다.'}
-              </p>
+          {/* Compact Watched Toggle */}
+          <div className="mt-4 flex items-center justify-between gap-2 rounded-xl border border-neutral-800/90 bg-neutral-900/50 px-3 py-2 sm:mt-5">
+            <div className="flex min-w-0 items-center gap-2 text-xs">
+              <span className="font-medium text-neutral-400">관람 여부</span>
+              {watched && formattedWatchedDate ? (
+                <span className="truncate text-neutral-300">
+                  · {formattedWatchedDate}
+                </span>
+              ) : (
+                <span className="text-neutral-500">· 미관람</span>
+              )}
             </div>
             <button
               type="button"
               onClick={() => onToggleWatched(movie)}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition sm:gap-2 sm:px-4 sm:py-2.5 sm:text-sm ${
+              className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                 watched
-                  ? 'border border-emerald-400/40 bg-emerald-500 text-neutral-950 hover:bg-emerald-400'
-                  : 'border border-amber-400/50 bg-amber-400 text-neutral-950 hover:bg-amber-300'
+                  ? 'bg-emerald-500 text-neutral-950 hover:bg-emerald-400'
+                  : 'bg-amber-400 text-neutral-950 hover:bg-amber-300'
               }`}
             >
-              <Check className="h-4 w-4" strokeWidth={2.5} />
-              <span>{watched ? '관람 완료' : '봤어요 체크하기'}</span>
+              <Check className="h-3.5 w-3.5" strokeWidth={2.5} />
+              <span>{watched ? '관람 완료' : '봤어요'}</span>
             </button>
           </div>
 
