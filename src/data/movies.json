@@ -314,41 +314,6 @@
     "title_en": "Woman Unknown"
   },
   {
-    "tmdb_id": 1515899,
-    "id": "1515899",
-    "imdb_id": "tt39018643",
-    "imdb_rating": 7.4,
-    "imdb_votes": 4037,
-    "title": "빌리 아일리시 - 히트 미 하드 앤드 소프트: 더 투어",
-    "original_title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
-    "release_year": 2026,
-    "directors": [
-      "제임스 카메론",
-      "빌리 아일리시"
-    ],
-    "directors_en": [
-      "James Cameron",
-      "Billie Eilish"
-    ],
-    "director_collections": [
-      "james_cameron"
-    ],
-    "poster_path": "/c4WWethl0Jk60kB7ry1LrLmWuaQ.jpg",
-    "backdrop_path": "/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg",
-    "overview": "최고의 팝 아이콘, 영화계의 전설 빌리 아일리시 & 제임스 카메론 두 사람이 창조해낸 새로운 시네마틱 경험! 그래미 어워드 10회, 빌보드 뮤직 어워드 3회, 오스카 2회 수상에 빛나는 동시대 가장 성공적이고 영향력 있는 아티스트, 빌리 아일리시. 전석 매진을 기록한 ‘Hit Me Hard and Soft: The Tour’의 공연 실황이 생생하게 펼쳐진다. <타이타닉> <아바타>의 제임스 카메론 감독이 공동 연출을 맡아 전례 없는 시네마틱 경험을 선사하며, 콘서트 경험의 새로운 기준을 제시한다. 뜨거웠던 투어 현장과 무대 뒤 비하인드, 진솔한 인터뷰까지, 빌리 아일리시의 모든 것이 담긴 <빌리 아일리시 - 히트 미 하드 앤드 소프트: 더 투어>.",
-    "runtime": 115,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "음악",
-      "다큐멘터리"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)"
-  },
-  {
     "tmdb_id": 1553969,
     "id": "1553969",
     "imdb_id": "tt38551209",
@@ -2965,7 +2930,12 @@
       "드라마"
     ],
     "awards": [],
-    "lists": [],
+    "lists": [
+      {
+        "list": "ldj_5star",
+        "rank": null
+      }
+    ],
     "title_en": "The Fabelmans"
   },
   {
@@ -3052,41 +3022,6 @@
       "park_chan_wook"
     ],
     "title_en": "Decision to Leave"
-  },
-  {
-    "tmdb_id": 1013574,
-    "id": "1013574",
-    "imdb_id": "tt12667838",
-    "imdb_rating": 7,
-    "imdb_votes": 542,
-    "title": "Personality Crisis: One Night Only",
-    "original_title": "Personality Crisis: One Night Only",
-    "release_year": 2022,
-    "directors": [
-      "David Tedeschi",
-      "마틴 스콜세지"
-    ],
-    "directors_en": [
-      "Martin Scorsese",
-      "David Tedeschi"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/iyE9AVVNMZnVFoZYvP3hw7CPma.jpg",
-    "backdrop_path": "/gknnHhpNT2kJSNu831eS7gjJVMn.jpg",
-    "overview": "A portrait of musician David Johansen from Martin Scorsese and David Tedeschi featuring a live performance at Café Carlyle in New York City, where he performs as Buster Poindexter singing the Johansen songbook, along with new and archival interviews.",
-    "runtime": 127,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리",
-      "음악"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Personality Crisis: One Night Only"
   },
   {
     "tmdb_id": 817758,
@@ -4107,6 +4042,40 @@
     "title_en": "The Man Standing Next"
   },
   {
+    "tmdb_id": 621749,
+    "id": "621749",
+    "imdb_id": "tt10651850",
+    "title": "니믹",
+    "original_title": "Nimic",
+    "title_en": "Nimic",
+    "release_year": 2020,
+    "directors": [
+      "요르고스 란티모스"
+    ],
+    "directors_en": [
+      "Yorgos Lanthimos"
+    ],
+    "poster_path": "/gRzUDFYke2DCVxmddotNatQ5FDl.jpg",
+    "backdrop_path": "/2mJBGDwpqLQcViV2paaeS8h8JDc.jpg",
+    "overview": "강렬한 첼로의 선율로 시작되는 이 영화는 뉴욕에 사는 한 첼리스트가 지하철에서 낯선 이와 조우하며 벌어지는 이야기",
+    "runtime": 12,
+    "countries": [
+      "Germany",
+      "United Kingdom",
+      "United States"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "yorgos_lanthimos"
+    ],
+    "imdb_rating": 6.5,
+    "imdb_votes": 10579
+  },
+  {
     "tmdb_id": 662401,
     "id": "662401",
     "imdb_id": "tt11697690",
@@ -4477,39 +4446,6 @@
     "title_en": "The Lighthouse"
   },
   {
-    "tmdb_id": 574638,
-    "id": "574638",
-    "imdb_id": "tt9577852",
-    "imdb_rating": 7.5,
-    "imdb_votes": 8833,
-    "title": "롤링 선더 레뷰 - 마틴 스코세이지의 밥 딜런 이야기",
-    "original_title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
-    "release_year": 2019,
-    "directors": [
-      "마틴 스콜세지"
-    ],
-    "directors_en": [
-      "Martin Scorsese"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/sjh0kaybT9WJhQARIq4hWhZjGN4.jpg",
-    "backdrop_path": "/4MYtYsSGzQUUYQqHGWBNeEkT91s.jpg",
-    "overview": "전설의 공연이 부활한다. 밥 딜런의 1975년 롤링 선더 레뷰 투어를 영화로 되살리는 마틴 스코세이지 감독. 그와 함께 진실과 신화가 뒤섞인 뮤지션들의 여정을 따라간다.",
-    "runtime": 142,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리",
-      "음악"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese"
-  },
-  {
     "tmdb_id": 530385,
     "id": "530385",
     "title": "미드소마",
@@ -4695,6 +4631,38 @@
     "imdb_votes": 6654,
     "director_collections": [],
     "title_en": "Synonyms"
+  },
+  {
+    "tmdb_id": 610120,
+    "id": "610120",
+    "imdb_id": "tt10516984",
+    "title": "아니마",
+    "original_title": "Anima",
+    "title_en": "Anima",
+    "release_year": 2019,
+    "directors": [
+      "폴 토마스 앤더슨"
+    ],
+    "directors_en": [
+      "Paul Thomas Anderson"
+    ],
+    "poster_path": "/xCBOjFAzsz8d2kABIPfwIAOeJ5t.jpg",
+    "backdrop_path": "/lF9W3LAlYYfv7R2V2b1k0ZnA3a.jpg",
+    "overview": "폴 토머스 앤더슨이 연출하고, 라디오헤드의 톰 요크가 함께한 짧은 음악영화. 어떤 영화에서도 보지 못한 환상적이고 감각적인 세계로 인도한다. 반드시 크게 들을 것.",
+    "runtime": 15,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "음악"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "paul_thomas_anderson"
+    ],
+    "imdb_rating": 7.5,
+    "imdb_votes": 15078
   },
   {
     "tmdb_id": 398978,
@@ -8267,6 +8235,39 @@
     "title_en": "The Assassin"
   },
   {
+    "tmdb_id": 355600,
+    "id": "355600",
+    "imdb_id": "tt4995590",
+    "title": "주눈",
+    "original_title": "Junun",
+    "title_en": "Junun",
+    "release_year": 2015,
+    "directors": [
+      "폴 토마스 앤더슨"
+    ],
+    "directors_en": [
+      "Paul Thomas Anderson"
+    ],
+    "poster_path": "/tsssow8XqZgP6KhT39Shx45sWBK.jpg",
+    "backdrop_path": "/2s8TbA7w9t4oi87lHI74SNeOc8j.jpg",
+    "overview": "A documentary capturing the creation of the album Junun inside Rajasthan’s 15th-century Mehrangarh Fort. Paul Thomas Anderson follows Jonny Greenwood, Shye Ben Tzur, Nigel Godrich, and the Rajasthan Express as they record a cross-cultural fusion of Indian, Israeli, and Western music.",
+    "runtime": 54,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "음악",
+      "다큐멘터리"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "paul_thomas_anderson"
+    ],
+    "imdb_rating": 7.2,
+    "imdb_votes": 2479
+  },
+  {
     "tmdb_id": 354275,
     "id": "354275",
     "imdb_id": "tt4768776",
@@ -8952,6 +8953,10 @@
       {
         "list": "nyt_21c",
         "rank": 23
+      },
+      {
+        "list": "ldj_5star",
+        "rank": null
       }
     ],
     "imdb_id": "tt1065073",
@@ -9460,40 +9465,6 @@
     "imdb_votes": 156533,
     "director_collections": [],
     "title_en": "Foxcatcher"
-  },
-  {
-    "tmdb_id": 274906,
-    "id": "274906",
-    "imdb_id": "tt3510820",
-    "imdb_rating": 6.6,
-    "imdb_votes": 794,
-    "title": "The 50 Year Argument",
-    "original_title": "The 50 Year Argument",
-    "release_year": 2014,
-    "directors": [
-      "David Tedeschi",
-      "마틴 스콜세지"
-    ],
-    "directors_en": [
-      "David Tedeschi",
-      "Martin Scorsese"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/Ahgiu85pcYWlS9CuXvwpqP6iF8X.jpg",
-    "backdrop_path": "/rJrsEYSl4A97MkDUHuVKXdv5JeB.jpg",
-    "overview": "Follows the waves of literary, political, and cultural history as charted by the The New York Review of Books, America’s leading journal of ideas for over 50 years. Provocative, idiosyncratic and incendiary, the film weaves rarely seen archival material, contributor interviews, excerpts from writings by such icons as James Baldwin, Gore Vidal, and Joan Didion along with original verité footage filmed in the Review’s West Village offices.",
-    "runtime": 95,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "The 50 Year Argument"
   },
   {
     "tmdb_id": 164580,
@@ -10594,6 +10565,42 @@
     "title_en": "Prisoners"
   },
   {
+    "tmdb_id": 186992,
+    "id": "186992",
+    "imdb_id": "tt2852458",
+    "title": "호수의 이방인",
+    "original_title": "L'Inconnu du lac",
+    "title_en": "Stranger by the Lake",
+    "release_year": 2013,
+    "directors": [
+      "알랭 기로디"
+    ],
+    "directors_en": [
+      "Alain Guiraudie"
+    ],
+    "poster_path": "/kZKhvBX0ehLx7mo0RUdGhqdn9bS.jpg",
+    "backdrop_path": "/kwhZU5VYcikvoGMejg6gBo4kpwx.jpg",
+    "overview": "어느 여름 날, 아름다운 호숫가에 게이들이 약속이라도 한듯 모여든다. 프랑크는 일광욕을 하면서 마음에 드는 파트너를 찾아보지만 구석에서 늘 혼자 앉아있는 뚱뚱한 앙리와 수다를 떨다 집에 가는 일이 허다하다. 그러던 어느날 구리빛의 근육을 가진 미셸에게 강한 끌림을 느끼고 애인 사이가 된다. 얼마 후, 프랑크는 미셸이 전 애인을 살해하는 장면을 목격하는데...",
+    "runtime": 100,
+    "countries": [
+      "France"
+    ],
+    "genres": [
+      "드라마",
+      "스릴러"
+    ],
+    "awards": [],
+    "lists": [
+      {
+        "list": "ldj_5star",
+        "rank": null
+      }
+    ],
+    "director_collections": [],
+    "imdb_rating": 6.9,
+    "imdb_votes": 18065
+  },
+  {
     "tmdb_id": 110420,
     "id": "110420",
     "title": "늑대아이",
@@ -11464,6 +11471,38 @@
     "title_en": "Route Irish"
   },
   {
+    "tmdb_id": 396553,
+    "id": "396553",
+    "imdb_id": "tt2947260",
+    "title": "리스트",
+    "original_title": "리스트",
+    "title_en": "List",
+    "release_year": 2011,
+    "directors": [
+      "홍상수"
+    ],
+    "directors_en": [
+      "Hong Sang-soo"
+    ],
+    "poster_path": "/tzUFpJheYDAIIWkZqnJoHVLxn6O.jpg",
+    "backdrop_path": "/cAcTBlLexZqletR2UcqRVuTba1O.jpg",
+    "overview": "빚 때문에 지방 펜션으로 어머니와 같이 도망 내려온 딸은 무료함을 떨쳐내려 `내일의 할 일`을 적어본다. 펜션 근처 동네를 구경하고, 해변을 구경하고, 맛집을 찾아보고, 갯벌체험을 해보고, 누군가와 배드민턴을 치고...내일이 왔을 때 과연 그녀의 계획은 이루어질 수 있을까?",
+    "runtime": 29,
+    "countries": [
+      "South Korea"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "hong_sang_soo"
+    ],
+    "imdb_rating": 6.9,
+    "imdb_votes": 255
+  },
+  {
     "tmdb_id": 44754,
     "id": "44754",
     "title": "마가렛",
@@ -12302,38 +12341,6 @@
     "title_en": "Hugo"
   },
   {
-    "tmdb_id": 54793,
-    "id": "54793",
-    "imdb_id": "tt1734477",
-    "imdb_rating": 7.6,
-    "imdb_votes": 2520,
-    "title": "Public Speaking",
-    "original_title": "Public Speaking",
-    "release_year": 2011,
-    "directors": [
-      "마틴 스콜세지"
-    ],
-    "directors_en": [
-      "Martin Scorsese"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/9vEqQpndZuydRbYueABgIMw34gH.jpg",
-    "backdrop_path": "/ihRoKR2NTENLhDZSI7rgtzLbvJY.jpg",
-    "overview": "Martin Scorsese’s portrait of writer and social commentator Fran Lebowitz, celebrated for her sharp wit and observations on modern life. Filmed at New York’s Waverly Inn and intercut with archival footage and interviews, the documentary captures Lebowitz’s distinctive worldview through her spontaneous monologues and public appearances.",
-    "runtime": 82,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Public Speaking"
-  },
-  {
     "tmdb_id": 46738,
     "id": "46738",
     "imdb_id": "tt1255953",
@@ -13154,40 +13161,6 @@
     "title_en": "The Hurt Locker"
   },
   {
-    "tmdb_id": 65673,
-    "id": "65673",
-    "imdb_id": "tt0808245",
-    "imdb_rating": 7.4,
-    "imdb_votes": 1227,
-    "title": "A Letter to Elia",
-    "original_title": "A Letter to Elia",
-    "release_year": 2010,
-    "directors": [
-      "마틴 스콜세지",
-      "켄트 존스"
-    ],
-    "directors_en": [
-      "Martin Scorsese",
-      "Kent Jones"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/cXBzB2fcuiXwxInKmLOFvaXlG40.jpg",
-    "backdrop_path": "/A5TVNtFnaTyee150GNWhRQPDnE9.jpg",
-    "overview": "Martin Scorsese reflects on the profound influence of director Elia Kazan, tracing his artistic journey from the Group Theatre to Hollywood success and the controversies of the blacklist era. Co-directed with Kent Jones, the film combines interviews and clips from Kazan’s classics—On the Waterfront, A Streetcar Named Desire, and America, America—to portray him as a deeply personal filmmaker within an often impersonal industry.",
-    "runtime": 60,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "A Letter to Elia"
-  },
-  {
     "tmdb_id": 25053,
     "id": "25053",
     "imdb_id": "tt1371630",
@@ -13867,6 +13840,36 @@
     "title_en": "Like You Know It All"
   },
   {
+    "tmdb_id": 222463,
+    "id": "222463",
+    "imdb_id": "tt1487946",
+    "title": "첩첩산중",
+    "original_title": "첩첩산중",
+    "title_en": "Lost in the Mountains",
+    "release_year": 2009,
+    "directors": [
+      "홍상수"
+    ],
+    "directors_en": [
+      "Hong Sang-soo"
+    ],
+    "poster_path": "/eb09thN8PtI45udlXs7CL2IX93q.jpg",
+    "backdrop_path": "/z2sV1CHuySRMXcWwgF3NhbfNbRg.jpg",
+    "overview": "서울에 사는 미숙은 오랜만에 친구 진영을 만나기 위해 훌쩍 전주로 내려간다. 낯선 도시에서 친구와 함께 느긋한 하루를 보낼 생각에 들떠 있던 것도 잠시, 진영은 갑자기 사정이 생겼다며 자리를 비우고 미숙은 홀로 남겨진다. 마침 전주에 머물고 있던 옛 스승이자 한때 연인이었던 상옥과 다시 마주친 미숙은 어색함과 그리움이 뒤섞인 마음으로 그와 시간을 보낸다. 술잔을 기울이며 지난날을 더듬던 미숙은 뜻밖에도 상옥과 진영이 자신 몰래 연인 사이로 지내 왔다는 사실을 알게 되고, 믿었던 두 사람 사이에서 걷잡을 수 없는 감정에 휩싸이는데...",
+    "runtime": 31,
+    "countries": [
+      "South Korea"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "hong_sang_soo"
+    ]
+  },
+  {
     "tmdb_id": 17979,
     "id": "17979",
     "imdb_id": "tt1067106",
@@ -14192,6 +14195,38 @@
       "coen_brothers"
     ],
     "title_en": "No Country for Old Men"
+  },
+  {
+    "tmdb_id": 99343,
+    "id": "99343",
+    "imdb_id": "tt1255891",
+    "title": "다음 층",
+    "original_title": "Next Floor",
+    "title_en": "Next Floor",
+    "release_year": 2008,
+    "directors": [
+      "드니 빌뇌브"
+    ],
+    "directors_en": [
+      "Denis Villeneuve"
+    ],
+    "poster_path": "/1HBizk472Kb0SY8NM8XTbig2xpm.jpg",
+    "backdrop_path": "/ebdXwGc3y5lcbnUs9lJMlkycmsu.jpg",
+    "overview": "연회복 차림의 손님들이 그로테스크한 식탁 앞에 먼지를 잔뜩 뒤집어 쓰고 앉아있다. 시체처럼 움직이지 않던 그들은 음식이 나오자마자 게걸스럽게 먹어 치우고, 바닥이 뚫려 아래층으로 떨어져도 음식을 먹는 데에만 정신이 팔려있다. 끊임없이 반복되는 플롯에 대사라곤 “다음 층!” 밖에 없는 초현실적인 분위기가 매우 인상적이며 11분이란 짧은 러닝타임이 무색할 정도로 그 여운은 길다. 무언가에 쫓기듯 먹는 행위를 멈출 수 없는 인물들은 쳇바퀴 돌듯 현대를 살아가는 우리의 모습과 닮아있다.  2008 칸영화제 Canal+상 수상.",
+    "runtime": 12,
+    "countries": [
+      "Canada"
+    ],
+    "genres": [
+      "코미디"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "denis_villeneuve"
+    ],
+    "imdb_rating": 7.3,
+    "imdb_votes": 7783
   },
   {
     "tmdb_id": 155,
@@ -14660,40 +14695,6 @@
     "title_en": "The Secret of the Grain"
   },
   {
-    "tmdb_id": 7944,
-    "id": "7944",
-    "imdb_id": "tt0893382",
-    "imdb_rating": 7.1,
-    "imdb_votes": 12823,
-    "title": "샤인 어 라이트",
-    "original_title": "Shine a Light",
-    "release_year": 2008,
-    "directors": [
-      "마틴 스콜세지"
-    ],
-    "directors_en": [
-      "Martin Scorsese"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/rMVrNWWaO3xAWZHFUbeamWPzVAC.jpg",
-    "backdrop_path": "/zzAuxUpfZDEspL33N3KlOCWxOLH.jpg",
-    "overview": "아카데미 감독상에 빛나는 마틴 스콜세지 감독과 살아있는 락의 전설 롤링 스톤즈. 두 거장들의 열정이 만난 라이브 무비 <샤인 어 라이트>는 2008년 베를린 국제 영화제 개막작으로 선정된 화제작. 롤링 스톤즈는 20대의 꽃 미남 밴드로 데뷔하여 반세기 동안 멈추지 않는 라이브 무대를 선사하며 최고의 위치에 오른 거장 락 밴드이다. 그들과 오랜 인연을 맺어 온 영화계의 거장 마틴 스콜세지 감독은 롤링 스톤즈의 무대와 삶을 고스란히 영상으로 담아내기 위해 극도의 애정과 심혈을 기울였다. 영화 <샤인 어 라이트> 중 공연 부분은 롤링 스톤즈가 기네스북 사상 최고의 수익을 기록한 Bigger Bang Tour (비거 뱅 공연)의 일부로 뉴욕에 위치한 전설적인 비콘 극장에서 열렸던 공연이다. 감독은 관객에게 마치 VIP좌석에서 공연을 관람하는 것 같은 느낌을 전달하기 위해 아카데미 수상 촬영 감독을 대거 동원하여 총 16대의 카메라와 50만 피트의 필름을 사용해 그 스케일과 열기를 담아 내었다. 또한, 사운드 역시 악기 하나의 움직임과 숨소리까지 잡아내는 장인 정신으로 작업하였다. 세상에서 가장 뜨거운 라이브 무비 <샤인 어 라이트>는 열정을 찾고 싶은 사람이라면 절대 놓치지 말아야 할 영화이다.",
-    "runtime": 122,
-    "countries": [
-      "Canada",
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리",
-      "음악"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Shine a Light"
-  },
-  {
     "tmdb_id": 4960,
     "id": "4960",
     "title": "시네도키, 뉴욕",
@@ -15100,44 +15101,6 @@
     "imdb_votes": 67063,
     "director_collections": [],
     "title_en": "4 Months, 3 Weeks and 2 Days"
-  },
-  {
-    "tmdb_id": 285923,
-    "id": "285923",
-    "imdb_id": "tt0462322",
-    "imdb_rating": 7.5,
-    "imdb_votes": 198552,
-    "title": "그라인드하우스",
-    "original_title": "Grindhouse",
-    "release_year": 2007,
-    "directors": [
-      "로버트 로드리게즈",
-      "쿠엔틴 타란티노"
-    ],
-    "directors_en": [
-      "Robert Rodriguez",
-      "Quentin Tarantino"
-    ],
-    "director_collections": [
-      "quentin_tarantino"
-    ],
-    "poster_path": "/tvMBwJlmQTIQf5EBjHzzyE9tjcN.jpg",
-    "backdrop_path": "/gRd7O8TRijlJK81ONZSEZfV4Ubn.jpg",
-    "overview": "로드리게즈의 좀비영화 [플래닛 테러]와 타란티노의 슬래셔 호러영화 [데스 프루프]로 구성된 ‘동시상영’ 영화로 두 영화 사이에는 마치 진짜 저 옛날의 동시상영처럼 4편의 영화 예고편이 삽입된다. 그러나 모두 실제 존재하지 않는 영화에 대한 가짜 예고편들이다.",
-    "runtime": 191,
-    "countries": [
-      "United States",
-      "Canada",
-      "United Kingdom"
-    ],
-    "genres": [
-      "스릴러",
-      "액션",
-      "공포"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Grindhouse"
   },
   {
     "tmdb_id": 4538,
@@ -15847,6 +15810,45 @@
     "title_en": "Zodiac"
   },
   {
+    "tmdb_id": 2012,
+    "id": "2012",
+    "imdb_id": "tt0841925",
+    "title": "침묵의 빛",
+    "original_title": "Luz silenciosa",
+    "title_en": "Silent Light",
+    "release_year": 2007,
+    "directors": [
+      "카를로스 레이가다스"
+    ],
+    "directors_en": [
+      "Carlos Reygadas"
+    ],
+    "poster_path": "/4bpkqrC1XSwIBzVEFUajEH3oSm5.jpg",
+    "backdrop_path": "/gdQCvXF7TpBez8F4Ud6Chw94oJ3.jpg",
+    "overview": "멕시코 북부의 메노나이트 공동체에서 농사를 짓는 요한은 아내 에스테르와 아이들과 함께 기도하며 하루를 시작한다. 가족을 사랑하고 신앙을 지키려는 그에게는 같은 공동체의 여성 마리안을 사랑한다는, 일상의 평온과 양립하기 어려운 마음이 있다. 에스테르도 남편의 관계를 알지만, 그 사실을 안다고 해서 고통이 덜어지는 것은 아니다. 요한은 아버지에게 속마음을 털어놓으며 길을 찾으려 하지만, 마리안과 함께 있을 때 느끼는 확신도 쉽게 부정하지 못한다. 밭일과 식사와 아이들을 돌보는 일은 그대로 이어지는 가운데, 가까운 이들을 향한 그의 두 가지 마음이 서로에게 상처를 남긴다. 누구에게도 거짓말하고 싶지 않은 요한은 사랑을 따르는 일과 사랑하는 사람을 지키는 일 사이에서 망설인다.",
+    "runtime": 137,
+    "countries": [
+      "Mexico",
+      "Germany",
+      "France",
+      "Netherlands"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [],
+    "lists": [
+      {
+        "list": "ldj_5star",
+        "rank": null
+      }
+    ],
+    "director_collections": [],
+    "imdb_rating": 7.1,
+    "imdb_votes": 7291
+  },
+  {
     "tmdb_id": 2694,
     "id": "2694",
     "title": "투야의 결혼",
@@ -15884,6 +15886,40 @@
     "imdb_votes": 2567,
     "director_collections": [],
     "title_en": "Tuya's Marriage"
+  },
+  {
+    "tmdb_id": 6418,
+    "id": "6418",
+    "imdb_id": "tt1094249",
+    "title": "호텔 슈발리에",
+    "original_title": "Hotel Chevalier",
+    "title_en": "Hotel Chevalier",
+    "release_year": 2007,
+    "directors": [
+      "웨스 앤더슨"
+    ],
+    "directors_en": [
+      "Wes Anderson"
+    ],
+    "poster_path": "/fiWLuGIUAcJtu2hs7KlcZ0O2Ix3.jpg",
+    "backdrop_path": "/kvlXOT8snP7qplRpkOSAZahH5UB.jpg",
+    "overview": "파리의 호텔 슈발리에의 한 객실방은 여러 물건이 흐트러져 있고 침대에 누운채 한 남자가 룸 서비스를 부탁한다. 뒤이어 30분 후에 도착 한다는 여자의 전화를 받고 남자는 방을 정리한다.\r 남녀의 화해장면만을 담은 단편 영화인데 예전의 이 둘에겐 어떤 사랑과 어떤 상처와 어떤 이별이 있었을까...?",
+    "runtime": 13,
+    "countries": [
+      "France",
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "wes_anderson"
+    ],
+    "imdb_rating": 7.1,
+    "imdb_votes": 38028
   },
   {
     "tmdb_id": 64223,
@@ -16233,6 +16269,84 @@
     "title_en": "Fireworks Wednesday"
   },
   {
+    "tmdb_id": 2266,
+    "id": "2266",
+    "imdb_id": "tt0401711",
+    "title": "사랑해, 파리",
+    "original_title": "Paris, je t'aime",
+    "title_en": "Paris Je T'aime",
+    "release_year": 2006,
+    "directors": [
+      "실뱅 쇼메",
+      "톰 티크베어",
+      "Gurinder Chadha",
+      "Richard LaGravenese",
+      "이자벨 코이젯트",
+      "諏訪敦彦",
+      "Frédéric Auburtin",
+      "알폰소 쿠아론",
+      "제라르 드파르디외",
+      "월터 살레스",
+      "Christopher Doyle",
+      "웨스 크레이븐",
+      "Daniela Thomas",
+      "Vincenzo Natali",
+      "Oliver Schmitz",
+      "구스 반 산트",
+      "올리비에 아사야스",
+      "알렉산더 페인",
+      "조엘 코엔",
+      "에단 코엔",
+      "Bruno Podalydès"
+    ],
+    "directors_en": [
+      "Olivier Assayas",
+      "Frédéric Auburtin",
+      "Gurinder Chadha",
+      "Sylvain Chomet",
+      "Isabel Coixet",
+      "Wes Craven",
+      "Alfonso Cuarón",
+      "Gérard Depardieu",
+      "Christopher Doyle",
+      "Richard LaGravenese",
+      "Vincenzo Natali",
+      "Alexander Payne",
+      "Walter Salles",
+      "Oliver Schmitz",
+      "Nobuhiro Suwa",
+      "Daniela Thomas",
+      "Tom Tykwer",
+      "Gus Van Sant",
+      "Joel Coen",
+      "Ethan Coen",
+      "Bruno Podalydès"
+    ],
+    "poster_path": "/8Iq22YCFbDEU8AW2RA7b9NjYbAX.jpg",
+    "backdrop_path": "/z5SQmAzMAkK54qMQJC9WsZ6PddL.jpg",
+    "overview": "몽마르트르 언덕의 비좁은 골목, 센 강변의 산책로, 차이나타운의 미용실, 지하철역의 승강장. 파리의 각기 다른 동네를 무대로 저마다의 사랑이 짧고도 선명하게 펼쳐진다. 주차할 곳을 찾다 쓰러진 낯선 여인을 돕게 된 남자, 강변에서 히잡을 쓴 소녀에게 마음이 끌린 청년, 아내를 떠나려던 순간 그녀의 투병 사실을 알게 된 남편, 앞을 보지 못하는 학생과 배우 지망생의 사랑, 튈르리 역에서 엉뚱한 봉변을 당하는 미국인 관광객, 홀로 파리를 여행하며 서툰 프랑스어로 자신의 삶을 돌아보는 우체부까지. 설렘과 이별, 상실과 위로가 교차하는 열여덟 개의 사랑은 하나의 거대한 연서가 되어 파리라는 도시의 얼굴을 그려 낸다.",
+    "runtime": 120,
+    "countries": [
+      "France",
+      "Liechtenstein",
+      "Switzerland",
+      "Germany",
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "alfonso_cuaron",
+      "coen_brothers"
+    ],
+    "imdb_rating": 7.2,
+    "imdb_votes": 76888
+  },
+  {
     "tmdb_id": 2346,
     "id": "2346",
     "title": "스틸 라이프",
@@ -16487,11 +16601,6 @@
       {
         "list": "nyt_21c",
         "rank": 13
-      },
-      {
-        "list": "ldj_5star",
-        "rank": null,
-        "note": "탁월한 양식에 선명하게 깃든 신성."
       }
     ],
     "imdb_id": "tt0206634",
@@ -17237,40 +17346,6 @@
     "title_en": "Brokeback Mountain"
   },
   {
-    "tmdb_id": 22559,
-    "id": "22559",
-    "imdb_id": "tt0417415",
-    "imdb_rating": 6.3,
-    "imdb_votes": 3733,
-    "title": "에이리언 오브 더 딥",
-    "original_title": "Aliens of the Deep",
-    "release_year": 2005,
-    "directors": [
-      "제임스 카메론",
-      "Steven Quale"
-    ],
-    "directors_en": [
-      "James Cameron",
-      "Steven Quale"
-    ],
-    "director_collections": [
-      "james_cameron"
-    ],
-    "poster_path": "/fr93LZw0vilOK42vbWCgtekyMpQ.jpg",
-    "backdrop_path": "/EKgE2XEu6Gr6IdFX2oJ1Bm7Zqy.jpg",
-    "overview": "30cm 길이의 지렁이, 눈이 먼 하얀색 게 등 그 동안 당신이 볼 수 없었던 바다 속 모든 생물체들을 카메라에 담았다. 제임스 캐머런 감독은 미국 NASA 과학자들과 팀을 이루어 세계에서 특이한 생물체들을 볼 수 있는 대서양과 태평양 연안 부근의 바다로 향한다. 과거 화산 폭발로 특이한 생태계를 구성하고 있는 이 곳은 마치 지구 상에 존재하지 않는 공간처럼 독특한 생물체로 가득하다.",
-    "runtime": 95,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Aliens of the Deep"
-  },
-  {
     "tmdb_id": 45035,
     "id": "45035",
     "title": "왕의 남자",
@@ -17916,6 +17991,10 @@
       {
         "list": "nyt_21c",
         "rank": 49
+      },
+      {
+        "list": "ldj_5star",
+        "rank": null
       }
     ],
     "imdb_id": "tt0381681",
@@ -18425,7 +18504,12 @@
       "스릴러"
     ],
     "awards": [],
-    "lists": [],
+    "lists": [
+      {
+        "list": "ldj_5star",
+        "rank": null
+      }
+    ],
     "title_en": "Kill Bill: Vol. 2"
   },
   {
@@ -19043,38 +19127,6 @@
     "title_en": "Chicago"
   },
   {
-    "tmdb_id": 24982,
-    "id": "24982",
-    "imdb_id": "tt0297144",
-    "imdb_rating": 6.8,
-    "imdb_votes": 6890,
-    "title": "심해의 영혼들",
-    "original_title": "Ghosts of the Abyss",
-    "release_year": 2003,
-    "directors": [
-      "제임스 카메론"
-    ],
-    "directors_en": [
-      "James Cameron"
-    ],
-    "director_collections": [
-      "james_cameron"
-    ],
-    "poster_path": "/aSht7L9Mnr1zc4hDJTOwPuTfnV8.jpg",
-    "backdrop_path": "/us2aG5buhsLUYz4Npcx8i8HvSDs.jpg",
-    "overview": "영화 타이타닉 다큐멘터리 필름 제임스 카메론 감독이 전문가들과 함께 타이타닉호가 가라 앉아 있는 심해를 탐험하는 내용의 다큐멘터리",
-    "runtime": 91,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Ghosts of the Abyss"
-  },
-  {
     "tmdb_id": 1807,
     "id": "1807",
     "title": "엘리펀트",
@@ -19298,6 +19350,10 @@
       {
         "list": "nyt_21c",
         "rank": 61
+      },
+      {
+        "list": "ldj_5star",
+        "rank": null
       }
     ],
     "imdb_id": "tt0266697",
@@ -19431,6 +19487,60 @@
     "awards": [],
     "lists": [],
     "title_en": "The Five Obstructions"
+  },
+  {
+    "tmdb_id": 1926,
+    "id": "1926",
+    "imdb_id": "tt0328802",
+    "title": "2001년 9월 11일",
+    "original_title": "11’09”01 – September 11",
+    "title_en": "September 11",
+    "release_year": 2002,
+    "directors": [
+      "켄 로치",
+      "Idrissa Ouedraogo",
+      "Samira Makhmalbaf",
+      "알레한드로 곤살레스 이냐리투",
+      "Amos Gitai",
+      "이마무라 쇼헤이",
+      "숀 펜",
+      "미라 네어",
+      "Danis Tanović",
+      "Youssef Chahine",
+      "클로드 를루치"
+    ],
+    "directors_en": [
+      "Ken Loach",
+      "Idrissa Ouedraogo",
+      "Samira Makhmalbaf",
+      "Alejandro G. Iñárritu",
+      "Amos Gitai",
+      "Shōhei Imamura",
+      "Sean Penn",
+      "Mira Nair",
+      "Danis Tanović",
+      "Youssef Chahine",
+      "Claude Lelouch"
+    ],
+    "poster_path": "/t8BsiZfIP3fQ15H3xhXukYSHEIc.jpg",
+    "backdrop_path": "/mpCIVcb4ywBGU6K0Qt1DCIcKoJp.jpg",
+    "overview": "세계적인 미디어 그룹인 프랑스의 비벤디 유니버설 스튜디오의 카날 프로덕션이 전세계 11명의 주요 영화감독에게 의뢰해 9.11사태와 관련된 견해를 담아 만든 옴니버스 영화.",
+    "runtime": 134,
+    "countries": [
+      "France"
+    ],
+    "genres": [
+      "드라마",
+      "다큐멘터리"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "shohei_imamura",
+      "ken_loach"
+    ],
+    "imdb_rating": 6.8,
+    "imdb_votes": 6223
   },
   {
     "tmdb_id": 1429,
@@ -20651,6 +20761,42 @@
     "title_en": "The Royal Tenenbaums"
   },
   {
+    "tmdb_id": 16664,
+    "id": "16664",
+    "imdb_id": "tt0297721",
+    "title": "릴리 슈슈의 모든 것",
+    "original_title": "リリイ・シュシュのすべて",
+    "title_en": "All About Lily Chou-Chou",
+    "release_year": 2001,
+    "directors": [
+      "이와이 슌지"
+    ],
+    "directors_en": [
+      "Shunji Iwai"
+    ],
+    "poster_path": "/gnKTXX5SmQlu0iS9bGbvds3bcOa.jpg",
+    "backdrop_path": "/wTWy7b1SKslcNn1GDah6S7MQa5p.jpg",
+    "overview": "가상의 가수 릴리 슈슈의 노래를 너무나 사랑하는 열네 살 소년 유이치. 그러나 그의 중학교 생활은 끔찍하기만 하다. 단짝 친구였던 반 아이들의 리더가 된 후 자신을 이지메시킨다. 한밤중에 불려나가 그들 앞에서 자위를 하거나 원조교제를 하고 있는 여학생의 일거수일투족도 감시해야 하며, 심지어 첫사랑 쿠노 역시 이지메를 당하지만 그녀를 도와주기에는 자신의 슬픔을 감당하기에도 벅차다. 그의 유일한 안식처는 오로지 영혼을 뒤흔드는 듯한 릴리 슈슈의 노래 뿐. 그러나 현실은 노래로 감출 만큼 만만하지 않다.",
+    "runtime": 146,
+    "countries": [
+      "Japan"
+    ],
+    "genres": [
+      "드라마",
+      "범죄"
+    ],
+    "awards": [],
+    "lists": [
+      {
+        "list": "ldj_5star",
+        "rank": null
+      }
+    ],
+    "director_collections": [],
+    "imdb_rating": 7.5,
+    "imdb_votes": 14934
+  },
+  {
     "tmdb_id": 1018,
     "id": "1018",
     "title": "멀홀랜드 드라이브",
@@ -21116,6 +21262,11 @@
       {
         "list": "bbc_21c",
         "rank": 83
+      },
+      {
+        "list": "ldj_5star",
+        "rank": null,
+        "note": "스티븐 스필버그의 최고작."
       }
     ],
     "imdb_id": "tt0212720",
@@ -21430,44 +21581,6 @@
     "awards": [],
     "lists": [],
     "title_en": "Hannibal"
-  },
-  {
-    "tmdb_id": 671,
-    "id": "671",
-    "title": "해리 포터와 마법사의 돌",
-    "original_title": "Harry Potter and the Philosopher's Stone",
-    "release_year": 2001,
-    "directors": [
-      "크리스 콜럼버스"
-    ],
-    "directors_en": [
-      "Chris Columbus"
-    ],
-    "poster_path": "/8YaP48tVfngbURGldWk1I5odsBK.jpg",
-    "backdrop_path": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-    "overview": "해리 포터는 위압적인 버논 숙부와 냉담한 이모 페투니아, 욕심 많고 버릇없는 사촌 더즐리 밑에서 갖은 구박을 견디며 계단 밑 벽장에서 생활한다. 이모네 식구들 역시 해리와의 동거가 불편하기는 마찬가지. 이모 페투니아에겐 해리가 이상한 언니 부부에 관한 기억을 떠올리게 만드는 달갑지 않은 존재다. 11살 생일이 며칠 앞으로 다가왔지만 한번도 생일파티를 치르거나 제대로 된 생일선물을 받아 본 적이 없는 해리로서는 특별히 신날 것도 기대 할 것도 없다. 11살 생일을 며칠 앞둔 어느 날 해리에게 초록색 잉크로 쓰여진 한 통의 편지가 배달된다. 그 편지의 내용은 다름 아닌 해리의 11살 생일을 맞이하여 호그와트에서 보낸 입학 초대장이었다. 그리고 해리의 생일을 축하하러 온 거인 해그리드는 해리가 모르고 있었던 해리의 진정한 정체를 알려주는데...",
-    "runtime": 152,
-    "countries": [
-      "United Kingdom",
-      "United States"
-    ],
-    "genres": [
-      "모험",
-      "판타지"
-    ],
-    "awards": [],
-    "lists": [
-      {
-        "list": "ldj_5star",
-        "rank": null,
-        "note": "스티븐 스필버그의 최고작."
-      }
-    ],
-    "imdb_id": "tt0241527",
-    "imdb_rating": 7.7,
-    "imdb_votes": 979405,
-    "director_collections": [],
-    "title_en": "Harry Potter and the Philosopher's Stone"
   },
   {
     "tmdb_id": 2440,
@@ -21785,28 +21898,32 @@
     "title_en": "The Foul King"
   },
   {
-    "tmdb_id": 125707,
-    "id": "125707",
+    "tmdb_id": 20152,
+    "id": "20152",
+    "imdb_id": "tt0233651",
     "title": "버림받은 천사들",
-    "original_title": "Innocence",
+    "original_title": "Englar alheimsins",
+    "title_en": "Angels of the Universe",
     "release_year": 2000,
     "directors": [
-      "Paul Cox"
+      "프리드릭 토르 프리드릭슨"
     ],
     "directors_en": [
-      "Paul Cox"
+      "Fridrik Thor Fridriksson"
     ],
-    "poster_path": "/pXr2zYUFkxqXQ9UG4W3S1VrUzMM.jpg",
-    "backdrop_path": "/9fZriiKFvp589TlBIRgg68we6ny.jpg",
-    "overview": "After more than forty years apart, Andreas and Claire embark on an affair as reckless and intense as when they were young lovers. Widowed musician Andreas decides to get back in touch with his one great love, Claire, who is still married to her first husband, John. Andreas and Claire find that the connection they shared when they were young is still there and they soon become involved in a rekindled love affair.",
-    "runtime": 94,
+    "poster_path": "/7ylhuBS1aBmZXgoOwCWPwcaWwNs.jpg",
+    "backdrop_path": "/vP5hmJoc0zbbBElSFKw5PsgqTNV.jpg",
+    "overview": "The story of an Icelandic man and his slow descent into madness. Along his journey he meets Dagný, the initial cause of his breakdown. Other people he meets in the asylum have been committed for various reasons, such as signing cheques for Adolf Hitler and, believing themselves to be writing songs for the Beatles and telepathically transmitting to the band.",
+    "runtime": 100,
     "countries": [
-      "Australia",
-      "Belgium"
+      "Denmark",
+      "Germany",
+      "Iceland",
+      "Norway",
+      "Sweden"
     ],
     "genres": [
-      "드라마",
-      "로맨스"
+      "드라마"
     ],
     "awards": [],
     "lists": [
@@ -21815,11 +21932,9 @@
         "rank": null
       }
     ],
-    "imdb_id": "tt0251141",
-    "imdb_rating": 7.1,
-    "imdb_votes": 2078,
     "director_collections": [],
-    "title_en": "Innocence"
+    "imdb_rating": 7.5,
+    "imdb_votes": 3166
   },
   {
     "tmdb_id": 13785,
@@ -23166,39 +23281,6 @@
     "title_en": "Fight Club"
   },
   {
-    "tmdb_id": 53198,
-    "id": "53198",
-    "imdb_id": "tt0173772",
-    "imdb_rating": 8.1,
-    "imdb_votes": 3737,
-    "title": "My Voyage to Italy",
-    "original_title": "Il mio viaggio in Italia",
-    "release_year": 1999,
-    "directors": [
-      "마틴 스콜세지"
-    ],
-    "directors_en": [
-      "Martin Scorsese"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/tGJ7l54tHXMdh406ggs4BmelrrE.jpg",
-    "backdrop_path": "/aOEsoi4PLECCsoNH0XQajlwupf6.jpg",
-    "overview": "World-renowned director Martin Scorsese narrates this journey through his favorites in Italian cinema.",
-    "runtime": 246,
-    "countries": [
-      "United States",
-      "Italy"
-    ],
-    "genres": [
-      "다큐멘터리"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "My Voyage to Italy"
-  },
-  {
     "tmdb_id": 26935,
     "id": "26935",
     "title": "8월의 크리스마스",
@@ -23910,6 +23992,39 @@
     "imdb_votes": 795,
     "director_collections": [],
     "title_en": "No. 3"
+  },
+  {
+    "tmdb_id": 43629,
+    "id": "43629",
+    "imdb_id": "tt0411302",
+    "title": "두들버그",
+    "original_title": "Doodlebug",
+    "title_en": "Doodlebug",
+    "release_year": 1997,
+    "directors": [
+      "크리스토퍼 놀란"
+    ],
+    "directors_en": [
+      "Christopher Nolan"
+    ],
+    "poster_path": "/cXDFFv6yZNW3vUHOKKUPJNnL0So.jpg",
+    "backdrop_path": "/t1NlvLU5xJamUTPVwnWi2o9nR76.jpg",
+    "overview": "There's something in his apartment. A man looking for an insect-like thing devolves into a bout of insanity as his subconscious mind begins to strangle his waking one.",
+    "runtime": 3,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "공포",
+      "스릴러"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "christopher_nolan"
+    ],
+    "imdb_rating": 7,
+    "imdb_votes": 20707
   },
   {
     "tmdb_id": 1630,
@@ -25942,10 +26057,12 @@
     "title_en": "Schindler's List"
   },
   {
-    "tmdb_id": 695792,
-    "id": "695792",
+    "tmdb_id": 61560,
+    "id": "61560",
+    "imdb_id": "tt0108167",
     "title": "스모킹/노스모킹",
-    "original_title": "No Smoking",
+    "original_title": "Smoking / No Smoking",
+    "title_en": "Smoking / No Smoking",
     "release_year": 1993,
     "directors": [
       "알랭 레네"
@@ -25953,12 +26070,14 @@
     "directors_en": [
       "Alain Resnais"
     ],
-    "poster_path": "/6dMgBWnLnRmYVseagm7XMi2WrXk.jpg",
-    "backdrop_path": "/l2zav0W3DxToUAhP9mVWOXg0LT1.jpg",
-    "overview": "요크셔의 어느 마을. 학교 교장의 아내인 실리아는 정원에서 담배를 피우려다 멈춘다. 실리아의 선택으로 <스모킹>과는 전혀 다른 이야기가 전개된다. <스모킹>과 동시에 만든 ‘자매’영화로 실리아의 단순한 선택은 또 다른 상황들을 만들어내고, 다양한 결말들을 이끌어낸다. 앨런 에이크번의 희곡을 바탕으로 <스모킹>과 마찬가지로 장 피에르 바크리, 아녜스 자우이가 시나리오를 썼다. 희곡을 바탕으로 했지만 안이한 코미디의 형식을 전혀 따르지 않으며, 레네는 내러티브적인 실험의 극한을 보여준다. 어느 순서로 봐도 상관없는 이 두 편의 독특한 영화에서 레네는 우리를 미로에서 길을 잃게 만들고, 심지어 그것을 즐기게 만든다.",
-    "runtime": 141,
+    "poster_path": "/ubJEj8iiitB9MFC5ZDOqIsu3vrf.jpg",
+    "backdrop_path": "/6CNeV4TA0pULJBWh1m3bnDnyeIf.jpg",
+    "overview": "영국 요크셔 지방의 어느 마을을 배경으로 교장, 그의 아내, 학교 수위, 그의 여자친구의 일상사를 선택과 운명의 카오스로 만들어낸 작품. 교장의 아내 셀리아가 탁자 위에 놓인 담배를 피느냐 아니냐에 따라 서로 다른 운명이 만들어진다.",
+    "runtime": 280,
     "countries": [
-      "France"
+      "France",
+      "Italy",
+      "Switzerland"
     ],
     "genres": [
       "드라마",
@@ -25974,11 +26093,9 @@
       }
     ],
     "lists": [],
-    "imdb_id": null,
-    "imdb_rating": null,
-    "imdb_votes": null,
     "director_collections": [],
-    "title_en": "No Smoking"
+    "imdb_rating": 7.3,
+    "imdb_votes": 2089
   },
   {
     "tmdb_id": 7984,
@@ -26242,6 +26359,39 @@
     "awards": [],
     "lists": [],
     "title_en": "The Hudsucker Proxy"
+  },
+  {
+    "tmdb_id": 239122,
+    "id": "239122",
+    "imdb_id": "tt0237630",
+    "title": "REW-FFWD",
+    "original_title": "REW-FFWD",
+    "title_en": "REW-FFWD",
+    "release_year": 1994,
+    "directors": [
+      "드니 빌뇌브"
+    ],
+    "directors_en": [
+      "Denis Villeneuve"
+    ],
+    "poster_path": "/etqbjH1YQLkuSKc6xtgRNw4Pmpn.jpg",
+    "backdrop_path": "/s2Y0Nctmb7wNQ08l3wp0cGEHQPP.jpg",
+    "overview": "A young photographer is on assignment in Jamaica. It's a cultural shock! First anguished, he later becomes quite fascinated by the people he meets, their neighbourhood and their music.",
+    "runtime": 31,
+    "countries": [
+      "Canada"
+    ],
+    "genres": [
+      "드라마",
+      "다큐멘터리"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "denis_villeneuve"
+    ],
+    "imdb_rating": 6.5,
+    "imdb_votes": 502
   },
   {
     "tmdb_id": 9261,
@@ -28667,44 +28817,6 @@
     "imdb_votes": 8124,
     "director_collections": [],
     "title_en": "Camille Claudel"
-  },
-  {
-    "tmdb_id": 9686,
-    "id": "9686",
-    "imdb_id": "tt0097965",
-    "imdb_rating": 6.4,
-    "imdb_votes": 21221,
-    "title": "뉴욕 스토리",
-    "original_title": "New York Stories",
-    "release_year": 1989,
-    "directors": [
-      "마틴 스콜세지",
-      "프란시스 포드 코폴라",
-      "우디 앨런"
-    ],
-    "directors_en": [
-      "Martin Scorsese",
-      "Francis Ford Coppola",
-      "Woody Allen"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/mViGEH5dfsAnUgJmce1RJkFycAi.jpg",
-    "backdrop_path": "/41EKMZkoZY2GSGwGLVsZIRVFViM.jpg",
-    "overview": "전시를 앞두고 그림을 그리지 못하는 화가 라이오넬은 같은 작업실에 사는 조수 폴레트가 자기와 헤어진 뒤에도 떠나지 않기를 바란다. 폴레트는 그림을 더 배우고 싶을 뿐인데, 라이오넬은 그녀가 다른 사람을 만날 때마다 홀로 남아 감정을 그림으로 옮긴다. 고급 호텔에 사는 열두 살 조이는 아버지에게 오래전 보석을 선물한 공주를 돕고, 따로 살아가는 부모에게 다시 함께할 기회를 마련하려 한다. 변호사 셸던은 약혼자를 데려간 자리에서도 어머니의 간섭이 그치지 않자, 상담을 받으며 어머니가 잠시라도 사라지면 좋겠다는 말을 한다. 작업실에서는 떠나지 말기를, 호텔방에서는 다시 모이기를, 상담실에서는 잠시 사라지기를 바란다. 같은 뉴욕 안에서도 세 사람이 바라보는 빈자리는 제각각이다.",
-    "runtime": 120,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "코미디",
-      "드라마",
-      "로맨스"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "New York Stories"
   },
   {
     "tmdb_id": 62637,
@@ -33488,39 +33600,6 @@
     "title_en": "I Wanna Hold Your Hand"
   },
   {
-    "tmdb_id": 13963,
-    "id": "13963",
-    "imdb_id": "tt0077838",
-    "imdb_rating": 8.1,
-    "imdb_votes": 22826,
-    "title": "라스트 왈츠",
-    "original_title": "The Last Waltz",
-    "release_year": 1978,
-    "directors": [
-      "마틴 스콜세지"
-    ],
-    "directors_en": [
-      "Martin Scorsese"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
-    "backdrop_path": "/noOz8qEQKBJZ7aEk7VboOUsJyR2.jpg",
-    "overview": "1976년 추수감사절, 샌프란시스코의 윈터랜드 극장. 16년 동안 함께 길 위를 달려온 전설적인 록 그룹 더 밴드가 마지막 무대에 오른다. 블루스와 로큰롤, 뉴올리언스 R&B, 포크와 컨트리, 가스펠까지 미국 음악의 뿌리를 아우르는 이 고별 공연에는 시대를 대표하는 거장 뮤지션들이 차례로 무대에 올라 그들과 함께 노래한다. 거대한 혼 섹션을 등에 업은 밴드는 자신들의 대표곡들을 쏟아내고, 공연 실황 사이사이에는 따로 촬영한 스튜디오 연주와 멤버들의 솔직한 인터뷰가 이어진다. 길 위에서 보낸 세월과 음악에 대한 회한, 그리고 한 시대를 떠나보내는 순간의 공기가 고스란히 스크린 위로 되살아난다.",
-    "runtime": 117,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "다큐멘터리",
-      "음악"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "The Last Waltz"
-  },
-  {
     "tmdb_id": 162439,
     "id": "162439",
     "title": "막스가 말한 것",
@@ -36984,6 +37063,38 @@
     "imdb_votes": 109246,
     "director_collections": [],
     "title_en": "My Fair Lady"
+  },
+  {
+    "tmdb_id": 49457,
+    "id": "49457",
+    "imdb_id": "tt0346645",
+    "title": "소년과 자전거",
+    "original_title": "Boy and Bicycle",
+    "title_en": "Boy and Bicycle",
+    "release_year": 1965,
+    "directors": [
+      "리들리 스콧"
+    ],
+    "directors_en": [
+      "Ridley Scott"
+    ],
+    "poster_path": "/l8APEAGZk3FT7tLS6MypcozryVw.jpg",
+    "backdrop_path": "/dDJS3OCmFMn8KQJCL9UC8XHpmsQ.jpg",
+    "overview": "A teenage boy plays truant from school, and spends the day riding around the town and the deserted beach on his bicycle, letting his mind wander as he imagines he is the only person in the world...",
+    "runtime": 27,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [],
+    "lists": [],
+    "director_collections": [
+      "ridley_scott"
+    ],
+    "imdb_rating": 5.8,
+    "imdb_votes": 1352
   },
   {
     "tmdb_id": 8072,
@@ -40799,6 +40910,54 @@
     "title_en": "Gentleman's Agreement"
   },
   {
+    "tmdb_id": 11360,
+    "id": "11360",
+    "imdb_id": "tt0033563",
+    "title": "덤보",
+    "original_title": "Dumbo",
+    "title_en": "Dumbo",
+    "release_year": 1941,
+    "directors": [
+      "Ben Sharpsteen",
+      "Jack Kinney",
+      "Bill Roberts",
+      "Wilfred Jackson",
+      "Samuel Armstrong",
+      "Norman Ferguson"
+    ],
+    "directors_en": [
+      "Ben Sharpsteen",
+      "Jack Kinney",
+      "Bill Roberts",
+      "Wilfred Jackson",
+      "Samuel Armstrong",
+      "Norman Ferguson"
+    ],
+    "poster_path": "/wgI4iZ3ZYTedSkx12rbAjjqpsD3.jpg",
+    "backdrop_path": "/eEKpOowAkVAF3sKJKqY2h4h12GV.jpg",
+    "overview": "아기 코끼리 덤보는 자신의 커다란 귀 때문에 항상 서커스단 식구들에게 놀림을 받는다. 처음 서커스에 출연하는 날 덤보는 귀엽게 단장을 하고 손님들 앞에서 묘기를 보이지만 커다란 귀 때문에 구경 온 아이들의 놀림만 받는다. 덤보를 끔찍이 아끼는 엄마 점보 부인은 덤보를 놀리는 아이들을 혼을 내주게 되고, 서커스장은 온통 아수라장이 되어 버린다. 이 사건으로 덤보의 엄마 점보 부인은 미친 코끼리로 낙인이 찍힌 채 서커스단을 떠나게 된다. 다른 코끼리들은 이 모든 것이 덤보의 커다란 귀 때문이라며 그를 따돌린다. 엄마 잃은 덤보는 서커스단에서 친구 하나 없는 외로운 신세가 되고 마는데...",
+    "runtime": 64,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "애니메이션",
+      "가족"
+    ],
+    "awards": [
+      {
+        "festival": "cannes",
+        "ceremony_year": 1947,
+        "category": "황금종려상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.2,
+    "imdb_votes": 152813
+  },
+  {
     "tmdb_id": 204721,
     "id": "204721",
     "title": "시레나",
@@ -40834,6 +40993,44 @@
     "imdb_votes": 121,
     "director_collections": [],
     "title_en": "The Strike"
+  },
+  {
+    "tmdb_id": 28120,
+    "id": "28120",
+    "imdb_id": "tt0039286",
+    "title": "십자포화",
+    "original_title": "Crossfire",
+    "title_en": "Crossfire",
+    "release_year": 1947,
+    "directors": [
+      "Edward Dmytryk"
+    ],
+    "directors_en": [
+      "Edward Dmytryk"
+    ],
+    "poster_path": "/s3EFBiCsc4Ckc1tntoHAEnhZtSO.jpg",
+    "backdrop_path": "/9QYqNGVKx0YabMExlwPXyUSuQFl.jpg",
+    "overview": "2차 대전 귀환 장병들의 정신적 방황과 전후 사회에의 부적응 문제를 어둡기 그지없는 시각으로 그린 문제작으로, 윌리암 와일러 감독의 가 같은 문제를 밝은 시각으로 그린 명작이라면 이것은 그 반대의 시각으로 본 영화들 중 가장 높게 평가받은 작품이다.  '십자포화'는 오프닝에 '그림자살인'으로 시작합니다. 살해된 사람은 어느 유태인이고, 용의자로 그가 살해된 아파트에서 지갑을 떨어뜨린 군인 미첼이 떠오릅니다. 수사관인 핀레이 서장은 그 유태인과 함께 바에 있었던 군인들을 하나씩 조사합니다. 이때 또 다른 살인이 발생하는데...",
+    "runtime": 86,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "범죄",
+      "미스터리"
+    ],
+    "awards": [
+      {
+        "festival": "cannes",
+        "ceremony_year": 1947,
+        "category": "황금종려상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.2,
+    "imdb_votes": 11145
   },
   {
     "tmdb_id": 887,
@@ -40873,6 +41070,134 @@
     "imdb_votes": 77861,
     "director_collections": [],
     "title_en": "The Best Years of Our Lives"
+  },
+  {
+    "tmdb_id": 43176,
+    "id": "43176",
+    "imdb_id": "tt0039116",
+    "title": "지그펠드 폴리스",
+    "original_title": "Ziegfeld Follies",
+    "title_en": "Ziegfeld Follies",
+    "release_year": 1945,
+    "directors": [
+      "빈센트 미넬리",
+      "Lemuel Ayers",
+      "George Sidney",
+      "Roy Del Ruth",
+      "Robert Lewis",
+      "Norman Taurog",
+      "Merrill Pye"
+    ],
+    "directors_en": [
+      "Vincente Minnelli",
+      "Lemuel Ayers",
+      "Roy Del Ruth",
+      "George Sidney",
+      "Robert Lewis",
+      "Norman Taurog",
+      "Merrill Pye"
+    ],
+    "poster_path": "/f5CPLtMX9vSMoumnZi1s8KbbD6p.jpg",
+    "backdrop_path": "/wasyZjFu1VWxRaiyYWfbg69d7lB.jpg",
+    "overview": "The late, great impresario Florenz Ziegfeld looks down from heaven and ordains a new revue in his grand old style.",
+    "runtime": 110,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "음악",
+      "코미디"
+    ],
+    "awards": [
+      {
+        "festival": "cannes",
+        "ceremony_year": 1947,
+        "category": "황금종려상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 6.4,
+    "imdb_votes": 4101
+  },
+  {
+    "tmdb_id": 44532,
+    "id": "44532",
+    "imdb_id": "tt0039155",
+    "title": "Antoine & Antoinette",
+    "original_title": "Antoine et Antoinette",
+    "title_en": "Antoine & Antoinette",
+    "release_year": 1947,
+    "directors": [
+      "Jacques Becker"
+    ],
+    "directors_en": [
+      "Jacques Becker"
+    ],
+    "poster_path": "/lqxsbBoCkTsIwxovkSQVtpE4335.jpg",
+    "backdrop_path": "/dV0LX2CiLDem4CZRZFO0N6fxlK7.jpg",
+    "overview": "1947, in France, Antoine and Antoinette, a young couple living in Paris, lead a monotonous existence: he works in a print shop while she is a shop assistant. But one evening, they regain hope: Antoine finds a winning lottery ticket in his girlfriend's handbag. He decides to cash it in, but loses his wallet. What follows is a series of twists and turns that redefine the couple's priorities while forcing them to remain optimistic.",
+    "runtime": 88,
+    "countries": [
+      "France"
+    ],
+    "genres": [
+      "드라마",
+      "코미디",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "cannes",
+        "ceremony_year": 1947,
+        "category": "황금종려상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.3,
+    "imdb_votes": 1285
+  },
+  {
+    "tmdb_id": 87245,
+    "id": "87245",
+    "imdb_id": "tt0039615",
+    "title": "The Damned",
+    "original_title": "Les Maudits",
+    "title_en": "The Damned",
+    "release_year": 1947,
+    "directors": [
+      "르네 클레망"
+    ],
+    "directors_en": [
+      "René Clément"
+    ],
+    "poster_path": "/pPpveXmvBMOpt4MyKFUgoOJA1X2.jpg",
+    "backdrop_path": "/x1q88uHMllcOyN6xJGwc1DbySI1.jpg",
+    "overview": "In April 1945, a group of Nazis and collaborators gather in Oslo to board a submarine headed for South America, aiming to avoid justice. Kidnapped Doctor Guilbert is forced to accompany them.",
+    "runtime": 105,
+    "countries": [
+      "France"
+    ],
+    "genres": [
+      "드라마",
+      "전쟁",
+      "스릴러"
+    ],
+    "awards": [
+      {
+        "festival": "cannes",
+        "ceremony_year": 1947,
+        "category": "황금종려상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7,
+    "imdb_votes": 1323
   },
   {
     "tmdb_id": 154620,
