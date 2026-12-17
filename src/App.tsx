@@ -397,7 +397,7 @@ export function App() {
       </main>
 
       <footer className="border-t border-neutral-900 py-8 text-center text-xs text-neutral-500">
-        <p>Ahns Cinémathèque · 관람 기록은 현재 브라우저(localStorage)에 저장됩니다.</p>
+        <p>AhnCine · 관람 기록은 현재 브라우저(localStorage)에 저장됩니다.</p>
         <p className="mt-1">
           Film metadata &amp; posters powered by{' '}
           <a

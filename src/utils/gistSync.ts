@@ -2,7 +2,7 @@ import type { WatchedMap } from '../types/movie';
 
 export const GIST_FILENAME = 'ahns-cinematheque-watched.json';
 export const GITHUB_TOKEN_CREATE_URL =
-  'https://github.com/settings/tokens/new?scopes=gist&description=Ahns+Cinematheque+Sync';
+  'https://github.com/settings/tokens/new?scopes=gist&description=AhnCine+Sync';
 
 export type DeletedWatchedMap = Record<string, string>;
 
@@ -167,7 +167,7 @@ export async function createSyncGist(
   const res = await githubFetch('/gists', token, {
     method: 'POST',
     body: JSON.stringify({
-      description: 'Ahns Cinémathèque - 관람 기록 동기화',
+      description: 'AhnCine - 관람 기록 동기화',
       public: false,
       files: {
         [GIST_FILENAME]: {

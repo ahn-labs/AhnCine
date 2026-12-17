@@ -43,7 +43,7 @@ export function Header({
           <div className="min-w-0">
             <div className="flex items-center gap-2">
               <h1 className="truncate text-lg font-bold tracking-tight text-neutral-50 sm:text-2xl">
-                Ahns Cinémathèque
+                AhnCine
               </h1>
               <span className="hidden rounded-full border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-[11px] font-medium text-amber-300 sm:inline-flex">
                 영화제 · 명작 컬렉션

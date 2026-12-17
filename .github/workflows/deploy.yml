@@ -32,7 +32,7 @@ jobs:
 
       - name: Build for GitHub Pages
         env:
-          VITE_BASE_PATH: /AhnsCine/
+          VITE_BASE_PATH: /AhnCine/
         run: npm run build
 
       - name: Setup Pages
