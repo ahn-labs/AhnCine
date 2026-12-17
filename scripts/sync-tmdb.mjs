@@ -246,7 +246,10 @@ async function main() {
           continue;
         }
 
-        const detailKo = await tmdbFetch(`/movie/${tmdbId}`, { language: 'ko-KR' });
+        const [detailKo, detailEn] = await Promise.all([
+          tmdbFetch(`/movie/${tmdbId}`, { language: 'ko-KR' }),
+          tmdbFetch(`/movie/${tmdbId}`, { language: 'en-US' }),
+        ]);
         const officialKoTitle =
           TITLE_OVERRIDES_BY_TMDB_ID[tmdbId] ??
           (hasKorean(detailKo.title) ? detailKo.title.trim() : movie.title);
@@ -257,6 +260,7 @@ async function main() {
           id: String(tmdbId),
           title: officialKoTitle,
           original_title: detailKo.original_title || movie.original_title,
+          title_en: detailEn.title || movie.title_en || detailKo.original_title,
           release_year: detailKo.release_date
             ? Number(detailKo.release_date.slice(0, 4))
             : movie.release_year,

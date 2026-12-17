@@ -69,6 +69,7 @@ export interface MovieEntry {
   imdb_votes?: number | null;
   title: string;
   original_title: string;
+  title_en?: string;
   release_year: number;
   directors: string[];
   directors_en: string[];

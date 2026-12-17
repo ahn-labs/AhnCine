@@ -32,3 +32,15 @@ export function getJustWatchSearchUrl(title: string): string {
 export function getGoogleSearchUrl(title: string, year: number): string {
   return `https://www.google.com/search?q=${encodeURIComponent(`${title} ${year} 영화`)}`;
 }
+
+export function getBluraySearchUrl(title: string, year?: number): string {
+  const url = new URL('https://www.blu-ray.com/movies/search.php');
+  url.searchParams.set('keyword', title);
+  url.searchParams.set('country', 'all');
+  if (year) {
+    url.searchParams.set('yearfrom', String(Math.max(1900, year - 2)));
+    url.searchParams.set('yearto', String(year + 1));
+  }
+  url.searchParams.set('action', 'search');
+  return url.toString();
+}

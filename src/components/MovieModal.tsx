@@ -6,6 +6,7 @@ import { FestivalIcon } from './FestivalIcon';
 import type { MovieEntry } from '../types/movie';
 import {
   getBackdropUrl,
+  getBluraySearchUrl,
   getGoogleSearchUrl,
   getImdbMovieUrl,
   getJustWatchSearchUrl,
@@ -40,6 +41,7 @@ export function MovieModal({
   if (!movie) return null;
 
   const backdropUrl = getBackdropUrl(movie.backdrop_path, 'w1280');
+  const blurayQueryTitle = movie.title_en || movie.original_title || movie.title;
   const externalLinkClass =
     'inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs font-medium text-neutral-700 transition hover:border-neutral-300 hover:text-neutral-950 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:text-white';
   const formattedWatchedDate = watchedAt
@@ -310,6 +312,15 @@ export function MovieModal({
               className={externalLinkClass}
             >
               <span>구글 영화 검색</span>
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+            <a
+              href={getBluraySearchUrl(blurayQueryTitle, movie.release_year)}
+              target="_blank"
+              rel="noreferrer"
+              className={externalLinkClass}
+            >
+              <span>Blu-ray.com</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
           </div>
