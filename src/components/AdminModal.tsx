@@ -12,8 +12,14 @@ import {
   Trophy,
   X,
 } from 'lucide-react';
+import { DIRECTORS_META } from '../data/directors';
 import { FESTIVAL_ORDER, FESTIVALS } from '../data/festivals';
-import type { AwardRecord, FestivalId, MovieEntry } from '../types/movie';
+import type {
+  AwardRecord,
+  FestivalId,
+  ListRecord,
+  MovieEntry,
+} from '../types/movie';
 import type {
   CustomCatalogRecord,
   DeletedCatalogRecord,
@@ -24,6 +30,8 @@ import {
   searchTmdbMovies,
   type TmdbSearchHit,
 } from '../utils/tmdbClient';
+
+type AdminCategoryChoice = 'none' | FestivalId | 'ldj_5star';
 
 const FESTIVAL_CATEGORY_MAP: Record<FestivalId, string> = {
   oscars: '최우수 작품상',
@@ -42,7 +50,10 @@ interface AdminModalProps {
   deletedRecords: DeletedCatalogRecord[];
   tmdbCredential: string;
   onSaveTmdbCredential: (credential: string) => Promise<void>;
-  onAddAwardMovie: (entry: MovieEntry, award: AwardRecord) => Promise<void>;
+  onAddMovie: (
+    entry: MovieEntry,
+    options?: { award?: AwardRecord; listRecord?: ListRecord }
+  ) => Promise<void>;
   onDeleteMovie: (
     movie: Pick<MovieEntry, 'id' | 'tmdb_id' | 'title' | 'release_year'>
   ) => Promise<void>;
@@ -58,27 +69,39 @@ export function AdminModal({
   deletedRecords,
   tmdbCredential,
   onSaveTmdbCredential,
-  onAddAwardMovie,
+  onAddMovie,
   onDeleteMovie,
   onRestoreMovie,
   onToast,
 }: AdminModalProps) {
-  const [festival, setFestival] = useState<FestivalId>('oscars');
+  const [categoryChoice, setCategoryChoice] = useState<AdminCategoryChoice>('none');
   const [ceremonyYear, setCeremonyYear] = useState(() => new Date().getFullYear());
+  const [ldjNote, setLdjNote] = useState('');
   const [query, setQuery] = useState('');
   const [searching, setSearching] = useState(false);
   const [savingId, setSavingId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  const [localMatches, setLocalMatches] = useState<MovieEntry[]>([]);
+  const [localMatchKeys, setLocalMatchKeys] = useState<string[]>([]);
   const [tmdbHits, setTmdbHits] = useState<TmdbSearchHit[]>([]);
 
   const [showKeyForm, setShowKeyForm] = useState(false);
   const [keyInput, setKeyInput] = useState('');
   const [savingKey, setSavingKey] = useState(false);
 
+  // Reset search results & transient form state whenever entering/leaving the modal
   useEffect(() => {
-    if (!isOpen) return;
+    if (!isOpen) {
+      setCategoryChoice('none');
+      setCeremonyYear(new Date().getFullYear());
+      setLdjNote('');
+      setQuery('');
+      setLocalMatchKeys([]);
+      setTmdbHits([]);
+      setError(null);
+      return;
+    }
+
     setError(null);
     setShowKeyForm(!tmdbCredential);
     setKeyInput('');
@@ -90,6 +113,15 @@ export function AdminModal({
   }, [isOpen, onClose, tmdbCredential]);
 
   if (!isOpen) return null;
+
+  const isFestivalSelected =
+    categoryChoice !== 'none' && categoryChoice !== 'ldj_5star';
+
+  const localMatches = localMatchKeys
+    .map((k) =>
+      existingMovies.find((m) => (m.tmdb_id ? String(m.tmdb_id) : m.id) === k)
+    )
+    .filter((m): m is MovieEntry => Boolean(m));
 
   const handleSaveKey = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -126,7 +158,9 @@ export function AdminModal({
           .includes(lower)
       )
       .slice(0, 8);
-    setLocalMatches(matchedLocal);
+    setLocalMatchKeys(
+      matchedLocal.map((m) => (m.tmdb_id ? String(m.tmdb_id) : m.id))
+    );
 
     try {
       if (tmdbCredential) {
@@ -143,25 +177,64 @@ export function AdminModal({
     }
   };
 
-  const buildAward = (): AwardRecord => ({
-    festival,
-    ceremony_year: ceremonyYear,
-    category: FESTIVAL_CATEGORY_MAP[festival],
-    tier: 'grand',
-  });
+  const buildAddOptions = (): { award?: AwardRecord; listRecord?: ListRecord } => {
+    if (categoryChoice === 'ldj_5star') {
+      return {
+        listRecord: {
+          list: 'ldj_5star',
+          rank: null,
+          ...(ldjNote.trim() ? { note: ldjNote.trim() } : {}),
+        },
+      };
+    }
+    if (categoryChoice !== 'none') {
+      return {
+        award: {
+          festival: categoryChoice,
+          ceremony_year: ceremonyYear,
+          category: FESTIVAL_CATEGORY_MAP[categoryChoice],
+          tier: 'grand',
+        },
+      };
+    }
+    return {};
+  };
+
+  const buildToastSummary = (
+    entry: MovieEntry,
+    options: { award?: AwardRecord; listRecord?: ListRecord }
+  ) => {
+    const tags: string[] = [];
+    if (options.award) {
+      tags.push(`${options.award.ceremony_year} ${FESTIVALS[options.award.festival].shortName}`);
+    }
+    if (options.listRecord) {
+      tags.push('이동진 ★5');
+    }
+    for (const did of entry.director_collections ?? []) {
+      const name = DIRECTORS_META[did]?.name;
+      if (name) tags.push(`${name} 감독`);
+    }
+    return tags.length > 0
+      ? `${entry.title} — ${tags.join(' · ')} 반영 완료`
+      : `${entry.title} 영화를 목록에 추가했습니다.`;
+  };
 
   const handleAddLocal = async (movie: MovieEntry) => {
     const key = movie.tmdb_id ? String(movie.tmdb_id) : movie.id;
+    const options = buildAddOptions();
+    if (!options.award && !options.listRecord) {
+      setError('기존 영화에 추가로 붙일 영화제 또는 이동진 ★5를 선택해 주세요.');
+      return;
+    }
+
     setSavingId(`local:${key}`);
     setError(null);
     try {
-      const award = buildAward();
-      await onAddAwardMovie(movie, award);
-      onToast(
-        `${movie.title} — ${award.ceremony_year} ${FESTIVALS[award.festival].shortName} 수상작으로 추가했습니다.`
-      );
+      await onAddMovie(movie, options);
+      onToast(buildToastSummary(movie, options));
     } catch (err) {
-      setError(err instanceof Error ? err.message : '수상작 추가 실패');
+      setError(err instanceof Error ? err.message : '영화 정보 추가 실패');
     } finally {
       setSavingId(null);
     }
@@ -171,12 +244,13 @@ export function AdminModal({
     setSavingId(`tmdb:${hit.tmdbId}`);
     setError(null);
     try {
-      const award = buildAward();
-      const entry = await buildMovieEntryFromTmdbId(hit.tmdbId, tmdbCredential, award);
-      await onAddAwardMovie(entry, award);
-      onToast(
-        `${entry.title} — ${award.ceremony_year} ${FESTIVALS[award.festival].shortName} 수상작으로 추가했습니다.`
-      );
+      const options = buildAddOptions();
+      const entry = await buildMovieEntryFromTmdbId(hit.tmdbId, tmdbCredential, options);
+      await onAddMovie(entry, options);
+      const key = entry.tmdb_id ? String(entry.tmdb_id) : entry.id;
+      setLocalMatchKeys((prev) => (prev.includes(key) ? prev : [key, ...prev]));
+      setTmdbHits((prev) => prev.filter((h) => h.tmdbId !== hit.tmdbId));
+      onToast(buildToastSummary(entry, options));
     } catch (err) {
       setError(err instanceof Error ? err.message : 'TMDB 상세 조회 및 추가 실패');
     } finally {
@@ -192,9 +266,7 @@ export function AdminModal({
     setError(null);
     try {
       await onDeleteMovie(movie);
-      setLocalMatches((prev) =>
-        prev.filter((m) => (m.tmdb_id ? String(m.tmdb_id) : m.id) !== key)
-      );
+      setLocalMatchKeys((prev) => prev.filter((k) => k !== key));
       onToast(`${movie.title} 영화를 목록에서 삭제했습니다.`);
     } catch (err) {
       setError(err instanceof Error ? err.message : '영화 삭제 실패');
@@ -222,7 +294,7 @@ export function AdminModal({
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label="관리자: 영화제 수상작 추가 및 삭제"
+      aria-label="관리자: 영화 추가 및 삭제"
     >
       <div
         className="relative flex max-h-[90vh] w-full max-w-xl flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-2xl dark:border-neutral-800 dark:bg-neutral-950"
@@ -239,7 +311,7 @@ export function AdminModal({
                 관리자 · 영화 관리
               </h2>
               <p className="text-xs text-neutral-500 dark:text-neutral-400">
-                영화 제목을 검색해 영화제 수상작을 추가하거나 기존 영화를 삭제할 수 있습니다.
+                영화를 추가하면 TMDB 감독 정보로 감독 태그가 자동 연결되며, 영화제 · 이동진 ★5 태그를 선택해 붙일 수 있습니다.
               </p>
             </div>
           </div>
@@ -303,55 +375,75 @@ export function AdminModal({
             )}
           </div>
 
-          {/* Award Form + Movie Search */}
+          {/* Unified Category Selector (Festivals + LDJ 5-star) + Movie Search */}
           <form onSubmit={handleSearch} className="space-y-3">
-            <div className="grid grid-cols-2 gap-2.5">
-              <div>
+            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+              <div className={isFestivalSelected ? '' : 'sm:col-span-2'}>
                 <label
-                  htmlFor="admin-festival-select"
+                  htmlFor="admin-category-select"
                   className="mb-1 block text-xs font-medium text-neutral-600 dark:text-neutral-400"
                 >
-                  영화제 (추가 시 적용)
+                  영화제 · 추천 목록 (선택 사항)
                 </label>
                 <select
-                  id="admin-festival-select"
-                  value={festival}
-                  onChange={(e) => setFestival(e.target.value as FestivalId)}
+                  id="admin-category-select"
+                  value={categoryChoice}
+                  onChange={(e) => setCategoryChoice(e.target.value as AdminCategoryChoice)}
                   className="w-full rounded-xl border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs font-medium text-neutral-900 outline-none focus:border-amber-500 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-100"
                 >
-                  {FESTIVAL_ORDER.map((fid) => (
-                    <option key={fid} value={fid}>
-                      {FESTIVALS[fid].name}
-                    </option>
-                  ))}
+                  <option value="none">선택 안 함 (영화만 추가 / 감독 자동 연결)</option>
+                  <optgroup label="영화제 수상">
+                    {FESTIVAL_ORDER.map((fid) => (
+                      <option key={fid} value={fid}>
+                        {FESTIVALS[fid].name}
+                      </option>
+                    ))}
+                  </optgroup>
+                  <optgroup label="추천 목록">
+                    <option value="ldj_5star">이동진 평론가 별점 5점</option>
+                  </optgroup>
                 </select>
               </div>
 
+              {isFestivalSelected && (
+                <div>
+                  <label
+                    htmlFor="admin-year-input"
+                    className="mb-1 block text-xs font-medium text-neutral-600 dark:text-neutral-400"
+                  >
+                    수상 연도
+                  </label>
+                  <input
+                    id="admin-year-input"
+                    type="number"
+                    min={1920}
+                    max={2100}
+                    value={ceremonyYear}
+                    onChange={(e) => setCeremonyYear(Number(e.target.value))}
+                    className="w-full rounded-xl border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs font-medium text-neutral-900 outline-none focus:border-amber-500 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-100"
+                  />
+                </div>
+              )}
+            </div>
+
+            {categoryChoice === 'ldj_5star' && (
               <div>
-                <label
-                  htmlFor="admin-year-input"
-                  className="mb-1 block text-xs font-medium text-neutral-600 dark:text-neutral-400"
-                >
-                  수상 연도
-                </label>
                 <input
-                  id="admin-year-input"
-                  type="number"
-                  min={1920}
-                  max={2100}
-                  value={ceremonyYear}
-                  onChange={(e) => setCeremonyYear(Number(e.target.value))}
-                  className="w-full rounded-xl border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs font-medium text-neutral-900 outline-none focus:border-amber-500 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-100"
+                  type="text"
+                  value={ldjNote}
+                  onChange={(e) => setLdjNote(e.target.value)}
+                  placeholder="이동진 평론가 한줄평 (선택 사항)..."
+                  className="w-full rounded-xl border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs text-neutral-900 placeholder-neutral-400 outline-none focus:border-emerald-500 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-100 dark:placeholder-neutral-500"
                 />
               </div>
-            </div>
+            )}
 
             <div>
               <label
                 htmlFor="admin-movie-query"
                 className="mb-1 block text-xs font-medium text-neutral-600 dark:text-neutral-400"
               >
-                영화 제목 검색 (추가 · 삭제 공용)
+                영화 제목 검색 (추가 · 태그 추가 · 삭제 공용)
               </label>
               <div className="flex items-center gap-2">
                 <div className="relative min-w-0 flex-1">
@@ -397,9 +489,17 @@ export function AdminModal({
               {localMatches.map((m) => {
                 const key = m.tmdb_id ? String(m.tmdb_id) : m.id;
                 const poster = getPosterUrl(m.poster_path, 'w342');
-                const alreadyHasAward = m.awards.some(
-                  (a) => a.festival === festival && a.ceremony_year === ceremonyYear
-                );
+                const hasAward =
+                  isFestivalSelected &&
+                  m.awards.some(
+                    (a) => a.festival === categoryChoice && a.ceremony_year === ceremonyYear
+                  );
+                const hasLdj =
+                  categoryChoice === 'ldj_5star' &&
+                  (m.lists ?? []).some((l) => l.list === 'ldj_5star');
+                const canUpdateLocal =
+                  (isFestivalSelected && !hasAward) ||
+                  (categoryChoice === 'ldj_5star' && !hasLdj);
                 const addingBusy = savingId === `local:${key}`;
                 const deletingBusy = savingId === `del:${key}`;
                 return (
@@ -429,21 +529,23 @@ export function AdminModal({
                       </span>
                     </div>
                     <div className="flex shrink-0 items-center gap-1.5">
-                      <button
-                        type="button"
-                        disabled={addingBusy || deletingBusy || alreadyHasAward}
-                        onClick={() => handleAddLocal(m)}
-                        className="inline-flex items-center gap-1 rounded-lg bg-amber-400 px-2.5 py-1.5 text-xs font-semibold text-neutral-950 transition hover:bg-amber-300 disabled:opacity-50"
-                      >
-                        {addingBusy ? (
-                          <Loader2 className="h-3.5 w-3.5 animate-spin" />
-                        ) : alreadyHasAward ? (
-                          <Check className="h-3.5 w-3.5" />
-                        ) : (
-                          <Plus className="h-3.5 w-3.5" />
-                        )}
-                        <span>{alreadyHasAward ? '등록됨' : '수상추가'}</span>
-                      </button>
+                      {categoryChoice !== 'none' && (
+                        <button
+                          type="button"
+                          disabled={addingBusy || deletingBusy || !canUpdateLocal}
+                          onClick={() => handleAddLocal(m)}
+                          className="inline-flex items-center gap-1 rounded-lg bg-amber-400 px-2.5 py-1.5 text-xs font-semibold text-neutral-950 transition hover:bg-amber-300 disabled:opacity-50"
+                        >
+                          {addingBusy ? (
+                            <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                          ) : !canUpdateLocal ? (
+                            <Check className="h-3.5 w-3.5" />
+                          ) : (
+                            <Plus className="h-3.5 w-3.5" />
+                          )}
+                          <span>{!canUpdateLocal ? '적용됨' : '태그추가'}</span>
+                        </button>
+                      )}
                       <button
                         type="button"
                         disabled={addingBusy || deletingBusy}
@@ -510,18 +612,29 @@ export function AdminModal({
             </div>
           )}
 
-          {/* Custom Admin Additions List */}
+          {/* Custom Admin Additions History */}
           {customMovies.length > 0 && (
             <div className="space-y-2 border-t border-neutral-200 pt-4 dark:border-neutral-800">
               <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-700 dark:text-neutral-300">
                 <Trophy className="h-3.5 w-3.5 text-amber-500" />
-                <span>웹에서 추가된 수상작 ({customMovies.length}편)</span>
+                <span>웹에서 추가된 영화 ({customMovies.length}편)</span>
               </p>
 
               <div className="space-y-1.5">
                 {customMovies.map((item) => {
                   const key = item.tmdb_id ? String(item.tmdb_id) : item.id;
                   const busy = savingId === `del:${key}`;
+                  const tagLabels = [
+                    ...item.awards.map(
+                      (a) => `${a.ceremony_year} ${FESTIVALS[a.festival].shortName}`
+                    ),
+                    ...(item.lists ?? []).some((l) => l.list === 'ldj_5star')
+                      ? ['이동진 ★5']
+                      : [],
+                    ...(item.director_collections ?? []).map(
+                      (did) => DIRECTORS_META[did]?.name ?? did
+                    ),
+                  ];
                   return (
                     <div
                       key={key}
@@ -532,9 +645,7 @@ export function AdminModal({
                           {item.title}
                         </span>
                         <span className="ml-1.5 text-[11px] text-neutral-500">
-                          {item.awards
-                            .map((a) => `${a.ceremony_year} ${FESTIVALS[a.festival].shortName}`)
-                            .join(', ')}
+                          {tagLabels.length > 0 ? tagLabels.join(', ') : '일반 등록'}
                         </span>
                       </div>
                       <button
@@ -553,7 +664,7 @@ export function AdminModal({
             </div>
           )}
 
-          {/* Deleted Movies List (with Restore) */}
+          {/* Deleted Movies History (with Restore) */}
           {deletedRecords.length > 0 && (
             <div className="space-y-2 border-t border-neutral-200 pt-4 dark:border-neutral-800">
               <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-700 dark:text-neutral-300">

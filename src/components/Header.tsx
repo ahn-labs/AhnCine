@@ -1,5 +1,4 @@
 import {
-  Clapperboard,
   Cloud,
   CloudOff,
   Moon,
@@ -51,10 +50,12 @@ export function Header({
       <div className="mx-auto flex max-w-7xl flex-col gap-2 px-3 py-2.5 sm:gap-2.5 sm:px-6 sm:py-3.5">
         {/* Top Row: Brand title on left + compact utility buttons (Theme, Sync/Login) on top-right */}
         <div className="flex items-center justify-between gap-2">
-          <div className="flex min-w-0 items-center gap-2 sm:gap-3">
-            <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 text-neutral-950 shadow-md shadow-amber-500/20 sm:h-9 sm:w-9 sm:rounded-xl">
-              <Clapperboard className="h-4 w-4 sm:h-5 sm:w-5" strokeWidth={2.2} />
-            </div>
+          <div className="flex min-w-0 items-center gap-2 sm:gap-2.5">
+            <img
+              src={`${import.meta.env.BASE_URL}favicon.svg`}
+              alt=""
+              className="h-8 w-8 shrink-0 sm:h-9 sm:w-9"
+            />
             <div className="flex min-w-0 items-center gap-2">
               <h1 className="truncate text-base font-bold tracking-tight text-neutral-900 sm:text-xl dark:text-neutral-50">
                 AhnCine

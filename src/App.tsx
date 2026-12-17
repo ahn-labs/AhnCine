@@ -108,7 +108,7 @@ export function App() {
     isAdmin,
     tmdbCredential,
     saveTmdbCredential,
-    addCatalogAwardMovie,
+    addCatalogMovie,
     deleteCatalogMovie,
     restoreCatalogMovie,
   } = useCatalogMovies(baseMoviesData, firebaseUser);
@@ -199,7 +199,9 @@ export function App() {
     return {
       availableFestivals: FESTIVAL_ORDER.filter((fid): fid is FestivalId => (counts[fid] ?? 0) > 0),
       availableLists: LIST_ORDER.filter((lid): lid is ListId => (counts[lid] ?? 0) > 0),
-      availableDirectors: DIRECTOR_ORDER.filter((did): did is DirectorId => (counts[did] ?? 0) > 0),
+      availableDirectors: DIRECTOR_ORDER.filter(
+        (did): did is DirectorId => (counts[did] ?? 0) > 0
+      ).sort((a, b) => DIRECTORS_META[a].name.localeCompare(DIRECTORS_META[b].name, 'ko')),
       collectionCounts: counts,
     };
   }, [moviesData]);
@@ -470,7 +472,7 @@ export function App() {
         deletedRecords={deletedRecords}
         tmdbCredential={tmdbCredential}
         onSaveTmdbCredential={saveTmdbCredential}
-        onAddAwardMovie={addCatalogAwardMovie}
+        onAddMovie={addCatalogMovie}
         onDeleteMovie={deleteCatalogMovie}
         onRestoreMovie={restoreCatalogMovie}
         onToast={showToast}

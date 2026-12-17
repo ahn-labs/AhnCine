@@ -1,4 +1,10 @@
-import type { AwardRecord, MovieEntry } from '../types/movie';
+import { DIRECTOR_ORDER, DIRECTORS_META } from '../data/directors';
+import type {
+  AwardRecord,
+  DirectorId,
+  ListRecord,
+  MovieEntry,
+} from '../types/movie';
 
 export interface TmdbSearchHit {
   tmdbId: number;
@@ -95,14 +101,46 @@ interface TmdbDetailResponse {
   production_countries?: Array<{ name: string }>;
   genres?: Array<{ name: string }>;
   credits?: {
-    crew?: Array<{ job: string; name: string }>;
+    crew?: Array<{ id?: number; job: string; name: string }>;
   };
+}
+
+function matchDirectorsFromCrew(
+  crewEn: Array<{ id?: number; job: string; name: string }>,
+  crewKo: Array<{ id?: number; job: string; name: string }>
+): DirectorId[] {
+  const directorCrewEn = crewEn.filter((c) => c.job === 'Director');
+  const directorCrewKo = crewKo.filter((c) => c.job === 'Director');
+  const crewIds = new Set(
+    [...directorCrewEn, ...directorCrewKo]
+      .map((c) => c.id)
+      .filter((id): id is number => typeof id === 'number')
+  );
+  const crewNamesLower = new Set(
+    [...directorCrewEn, ...directorCrewKo].map((c) => c.name.trim().toLowerCase())
+  );
+
+  const matched: DirectorId[] = [];
+  for (const did of DIRECTOR_ORDER) {
+    const meta = DIRECTORS_META[did];
+    const byId = meta.personIds.some((pid) => crewIds.has(pid));
+    const byName =
+      crewNamesLower.has(meta.nameEn.toLowerCase()) ||
+      crewNamesLower.has(meta.name.toLowerCase());
+    if (byId || byName) {
+      matched.push(did);
+    }
+  }
+  return matched;
 }
 
 export async function buildMovieEntryFromTmdbId(
   tmdbId: number,
   credential: string,
-  award: AwardRecord
+  options?: {
+    award?: AwardRecord;
+    listRecord?: ListRecord;
+  }
 ): Promise<MovieEntry> {
   const [detailKo, detailEn] = await Promise.all([
     tmdbClientFetch<TmdbDetailResponse>(`/movie/${tmdbId}`, credential, {
@@ -115,15 +153,22 @@ export async function buildMovieEntryFromTmdbId(
     }),
   ]);
 
-  const directorsKo = (detailKo.credits?.crew ?? [])
+  const crewKo = detailKo.credits?.crew ?? [];
+  const crewEn = detailEn.credits?.crew ?? [];
+
+  const directorsKo = crewKo
     .filter((c) => c.job === 'Director')
     .map((c) => c.name);
-  const directorsEn = (detailEn.credits?.crew ?? [])
+  const directorsEn = crewEn
     .filter((c) => c.job === 'Director')
     .map((c) => c.name);
 
+  const autoDirectorCollections = matchDirectorsFromCrew(crewEn, crewKo);
+
   const releaseDate = detailKo.release_date || detailEn.release_date || '';
-  const releaseYear = releaseDate ? Number(releaseDate.slice(0, 4)) : award.ceremony_year;
+  const releaseYear = releaseDate
+    ? Number(releaseDate.slice(0, 4))
+    : options?.award?.ceremony_year || new Date().getFullYear();
 
   const titleKo = hasKorean(detailKo.title)
     ? detailKo.title!.trim()
@@ -145,8 +190,8 @@ export async function buildMovieEntryFromTmdbId(
     runtime: detailKo.runtime ?? detailEn.runtime ?? null,
     countries: (detailKo.production_countries ?? []).map((c) => c.name),
     genres: (detailKo.genres ?? []).map((g) => g.name),
-    awards: [award],
-    lists: [],
-    director_collections: [],
+    awards: options?.award ? [options.award] : [],
+    lists: options?.listRecord ? [options.listRecord] : [],
+    director_collections: autoDirectorCollections,
   };
 }

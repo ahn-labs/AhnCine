@@ -9,7 +9,12 @@ import {
   serverTimestamp,
   setDoc,
 } from 'firebase/firestore';
-import type { AwardRecord, MovieEntry } from '../types/movie';
+import type {
+  AwardRecord,
+  DirectorId,
+  ListRecord,
+  MovieEntry,
+} from '../types/movie';
 import { formatFirebaseError, getFirestoreInstance } from '../utils/firebase';
 
 const ADMIN_EMAIL = 'zeal4gsm@gmail.com';
@@ -38,6 +43,23 @@ function mergeAwardLists(existing: AwardRecord[], incoming: AwardRecord[]): Awar
   return next.sort((a, b) => b.ceremony_year - a.ceremony_year);
 }
 
+function mergeDirectorLists(existing: DirectorId[] = [], incoming: DirectorId[] = []): DirectorId[] {
+  return Array.from(new Set([...existing, ...incoming]));
+}
+
+function mergeListRecords(existing: ListRecord[] = [], incoming: ListRecord[] = []): ListRecord[] {
+  const next = [...existing];
+  for (const rec of incoming) {
+    const idx = next.findIndex((x) => x.list === rec.list);
+    if (idx === -1) {
+      next.push(rec);
+    } else if (rec.note && !next[idx].note) {
+      next[idx] = { ...next[idx], note: rec.note };
+    }
+  }
+  return next;
+}
+
 export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | null) {
   const [customMovies, setCustomMovies] = useState<CustomCatalogRecord[]>([]);
   const [deletedRecords, setDeletedRecords] = useState<DeletedCatalogRecord[]>([]);
@@ -49,6 +71,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
   const isAdmin = isEmailAdmin || isAdminDoc;
 
   // Subscribe to public Firestore catalog_movies collection for live additions
+  // Re-subscribes on firebaseUser change so rule updates or auth transitions recover automatically
   useEffect(() => {
     const db = getFirestoreInstance();
     if (!db) return;
@@ -70,7 +93,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
         // Ignore read errors if Firestore rules haven't been published yet
       }
     );
-  }, []);
+  }, [firebaseUser]);
 
   // Subscribe to public Firestore catalog_deleted collection for admin-deleted movies
   useEffect(() => {
@@ -96,7 +119,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
         // Ignore read errors if Firestore rules haven't been published yet
       }
     );
-  }, []);
+  }, [firebaseUser]);
 
   // Check optional admins/{uid} doc and load admin TMDB credential
   useEffect(() => {
@@ -163,6 +186,11 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
         byKey.set(key, {
           ...existing,
           awards: mergeAwardLists(existing.awards, custom.awards ?? []),
+          lists: mergeListRecords(existing.lists, custom.lists),
+          director_collections: mergeDirectorLists(
+            existing.director_collections,
+            custom.director_collections
+          ),
         });
       } else {
         brandNew.push(custom);
@@ -189,8 +217,11 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     }
   }, []);
 
-  const addCatalogAwardMovie = useCallback(
-    async (entry: MovieEntry, award: AwardRecord) => {
+  const addCatalogMovie = useCallback(
+    async (
+      entry: MovieEntry,
+      options?: { award?: AwardRecord; listRecord?: ListRecord }
+    ) => {
       const db = getFirestoreInstance();
       if (!db) throw new Error('Firebase가 설정되지 않았습니다.');
 
@@ -199,22 +230,45 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
         (c) => (c.tmdb_id ? String(c.tmdb_id) : c.id) === key
       );
 
-      const mergedAwards = mergeAwardLists(existingCustom?.awards ?? [], [award]);
+      const mergedAwards = mergeAwardLists(
+        existingCustom?.awards ?? [],
+        options?.award ? [options.award] : []
+      );
+      const mergedLists = mergeListRecords(
+        existingCustom?.lists ?? [],
+        options?.listRecord ? [options.listRecord] : []
+      );
+      const mergedDirectors = mergeDirectorLists(
+        existingCustom?.director_collections,
+        entry.director_collections
+      );
 
       try {
         if (deletedIdSet.has(key)) {
           await deleteDoc(doc(db, 'catalog_deleted', key));
+          setDeletedRecords((prev) => prev.filter((r) => r.id !== key));
         }
+        const nextRecord: CustomCatalogRecord = {
+          ...entry,
+          id: key,
+          awards: mergedAwards,
+          lists: mergedLists,
+          director_collections: mergedDirectors,
+        };
         await setDoc(
           doc(db, 'catalog_movies', key),
           {
-            ...entry,
-            id: key,
-            awards: mergedAwards,
+            ...nextRecord,
             updatedAt: serverTimestamp(),
           },
           { merge: true }
         );
+        setCustomMovies((prev) => {
+          const filtered = prev.filter(
+            (c) => (c.tmdb_id ? String(c.tmdb_id) : c.id) !== key
+          );
+          return [nextRecord, ...filtered];
+        });
       } catch (err) {
         throw new Error(formatFirebaseError(err));
       }
@@ -237,17 +291,26 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
       try {
         if (existsInCustom) {
           await deleteDoc(doc(db, 'catalog_movies', key));
+          setCustomMovies((prev) =>
+            prev.filter((c) => (c.tmdb_id ? String(c.tmdb_id) : c.id) !== key)
+          );
         }
         if (existsInBase) {
+          const deletedRecord: DeletedCatalogRecord = {
+            id: key,
+            title: movie.title,
+            release_year: movie.release_year,
+          };
           await setDoc(
             doc(db, 'catalog_deleted', key),
             {
-              id: key,
-              title: movie.title,
-              release_year: movie.release_year,
+              ...deletedRecord,
               deletedAt: serverTimestamp(),
             },
             { merge: true }
+          );
+          setDeletedRecords((prev) =>
+            prev.some((r) => r.id === key) ? prev : [...prev, deletedRecord]
           );
         }
       } catch (err) {
@@ -262,6 +325,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     if (!db) throw new Error('Firebase가 설정되지 않았습니다.');
     try {
       await deleteDoc(doc(db, 'catalog_deleted', movieKey));
+      setDeletedRecords((prev) => prev.filter((r) => r.id !== movieKey));
     } catch (err) {
       throw new Error(formatFirebaseError(err));
     }
@@ -274,7 +338,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     isAdmin,
     tmdbCredential,
     saveTmdbCredential,
-    addCatalogAwardMovie,
+    addCatalogMovie,
     deleteCatalogMovie,
     restoreCatalogMovie,
   };
