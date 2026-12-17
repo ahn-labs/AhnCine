@@ -21,6 +21,7 @@ export const DIRECTOR_ORDER: DirectorId[] = [
   'bong_joon_ho',
   'stanley_kubrick',
   'steven_spielberg',
+  'ari_aster',
   'asghar_farhadi',
   'alfonso_cuaron',
   'wes_anderson',
@@ -67,4 +68,5 @@ export const DIRECTORS_META: Record<DirectorId, DirectorMeta> = {
   robert_zemeckis: { id: 'robert_zemeckis', name: '로버트 저메키스', nameEn: 'Robert Zemeckis', personIds: [24] },
   dardenne_brothers: { id: 'dardenne_brothers', name: '다르덴 형제', nameEn: 'Jean-Pierre & Luc Dardenne', personIds: [56209, 45138] },
   ken_loach: { id: 'ken_loach', name: '켄 로치', nameEn: 'Ken Loach', personIds: [15488] },
+  ari_aster: { id: 'ari_aster', name: '아리 애스터', nameEn: 'Ari Aster', personIds: [1145520] },
 };

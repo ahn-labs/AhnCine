@@ -41,7 +41,8 @@ export type DirectorId =
   | 'wes_anderson'
   | 'robert_zemeckis'
   | 'dardenne_brothers'
-  | 'ken_loach';
+  | 'ken_loach'
+  | 'ari_aster';
 
 export type CollectionFilter = 'all' | FestivalId | ListId | DirectorId;
 
