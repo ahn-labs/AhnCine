@@ -38,10 +38,10 @@ export function MovieCard({
       className="group cursor-pointer select-none"
     >
       <div
-        className={`relative aspect-[2/3] overflow-hidden rounded-xl border bg-neutral-900 shadow-lg transition duration-300 group-hover:-translate-y-1 group-hover:shadow-2xl ${
+        className={`relative aspect-[2/3] overflow-hidden rounded-xl border bg-neutral-200 shadow-sm transition duration-300 group-hover:-translate-y-1 group-hover:shadow-xl dark:bg-neutral-900 dark:shadow-lg dark:group-hover:shadow-2xl ${
           watched
-            ? 'border-emerald-500/40 group-hover:border-emerald-400/70'
-            : 'border-neutral-800 group-hover:border-amber-500/50'
+            ? 'border-emerald-500/70 group-hover:border-emerald-500 dark:border-emerald-500/40 dark:group-hover:border-emerald-400/70'
+            : 'border-neutral-200 group-hover:border-amber-500/60 dark:border-neutral-800 dark:group-hover:border-amber-500/50'
         }`}
       >
         <PosterImage
@@ -158,14 +158,14 @@ export function MovieCard({
       </div>
 
       <div className="mt-1.5 px-0.5 sm:mt-2.5">
-        <h3 className="line-clamp-1 text-xs font-semibold text-neutral-100 transition group-hover:text-amber-300 sm:text-sm">
+        <h3 className="line-clamp-1 text-xs font-semibold text-neutral-900 transition group-hover:text-amber-700 sm:text-sm dark:text-neutral-100 dark:group-hover:text-amber-300">
           {movie.title}
         </h3>
-        <div className="mt-0.5 flex items-center justify-between gap-1.5 text-[11px] text-neutral-400 sm:gap-2 sm:text-xs">
+        <div className="mt-0.5 flex items-center justify-between gap-1.5 text-[11px] text-neutral-600 sm:gap-2 sm:text-xs dark:text-neutral-400">
           <span className="line-clamp-1">
             {movie.directors.join(', ') || '감독 정보 없음'}
           </span>
-          <span className="shrink-0 tabular-nums text-neutral-500">
+          <span className="shrink-0 tabular-nums text-neutral-500 dark:text-neutral-500">
             {movie.release_year}
           </span>
         </div>

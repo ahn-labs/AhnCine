@@ -36,7 +36,8 @@ export const FESTIVALS: Record<FestivalId, FestivalMeta> = {
     shortName: '아카데미',
     country: '미국',
     accentColor: '#f59e0b',
-    badgeClass: 'bg-amber-500/20 text-amber-300 border-amber-400/30',
+    badgeClass:
+      'bg-amber-50 text-amber-800 border-amber-300 dark:bg-amber-500/20 dark:text-amber-300 dark:border-amber-400/30',
   },
   cannes: {
     id: 'cannes',
@@ -44,7 +45,8 @@ export const FESTIVALS: Record<FestivalId, FestivalMeta> = {
     shortName: '칸',
     country: '프랑스',
     accentColor: '#eab308',
-    badgeClass: 'bg-yellow-500/20 text-yellow-300 border-yellow-400/30',
+    badgeClass:
+      'bg-yellow-50 text-yellow-800 border-yellow-300 dark:bg-yellow-500/20 dark:text-yellow-300 dark:border-yellow-400/30',
   },
   venice: {
     id: 'venice',
@@ -52,7 +54,8 @@ export const FESTIVALS: Record<FestivalId, FestivalMeta> = {
     shortName: '베니스',
     country: '이탈리아',
     accentColor: '#fb923c',
-    badgeClass: 'bg-orange-500/20 text-orange-300 border-orange-400/30',
+    badgeClass:
+      'bg-orange-50 text-orange-800 border-orange-300 dark:bg-orange-500/20 dark:text-orange-300 dark:border-orange-400/30',
   },
   berlin: {
     id: 'berlin',
@@ -60,7 +63,8 @@ export const FESTIVALS: Record<FestivalId, FestivalMeta> = {
     shortName: '베를린',
     country: '독일',
     accentColor: '#38bdf8',
-    badgeClass: 'bg-sky-500/20 text-sky-300 border-sky-400/30',
+    badgeClass:
+      'bg-sky-50 text-sky-800 border-sky-300 dark:bg-sky-500/20 dark:text-sky-300 dark:border-sky-400/30',
   },
   blue_dragon: {
     id: 'blue_dragon',
@@ -68,7 +72,8 @@ export const FESTIVALS: Record<FestivalId, FestivalMeta> = {
     shortName: '청룡',
     country: '대한민국',
     accentColor: '#60a5fa',
-    badgeClass: 'bg-blue-500/20 text-blue-300 border-blue-400/30',
+    badgeClass:
+      'bg-blue-50 text-blue-800 border-blue-300 dark:bg-blue-500/20 dark:text-blue-300 dark:border-blue-400/30',
   },
   cesar: {
     id: 'cesar',
@@ -76,6 +81,7 @@ export const FESTIVALS: Record<FestivalId, FestivalMeta> = {
     shortName: '세자르',
     country: '프랑스',
     accentColor: '#a78bfa',
-    badgeClass: 'bg-violet-500/20 text-violet-300 border-violet-400/30',
+    badgeClass:
+      'bg-violet-50 text-violet-800 border-violet-300 dark:bg-violet-500/20 dark:text-violet-300 dark:border-violet-400/30',
   },
 };

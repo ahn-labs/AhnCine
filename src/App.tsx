@@ -26,6 +26,8 @@ import type {
 } from './types/movie';
 import { getTotalBadgeCount } from './utils/badge';
 
+const THEME_STORAGE_KEY = 'ahncine:theme:v1';
+
 const moviesData = rawMoviesData as MovieEntry[];
 
 function getMovieSortYear(movie: MovieEntry): number {
@@ -67,6 +69,13 @@ export function App() {
   const [viewMode, setViewMode] = useState<ViewMode>(() =>
     typeof window !== 'undefined' && window.innerWidth < 640 ? 'timeline' : 'grid'
   );
+  const [theme, setTheme] = useState<'dark' | 'light'>(() => {
+    try {
+      return localStorage.getItem(THEME_STORAGE_KEY) === 'light' ? 'light' : 'dark';
+    } catch {
+      return 'dark';
+    }
+  });
   const [selectedMovieId, setSelectedMovieId] = useState<string | null>(() => {
     const params = new URLSearchParams(window.location.search);
     return params.get('movie');
@@ -92,6 +101,20 @@ export function App() {
   const showToast = useCallback((message: string) => {
     setToast(message);
   }, []);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (theme === 'dark') {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch {
+      // Ignore storage errors
+    }
+  }, [theme]);
 
   useEffect(() => {
     if (!toast) return;
@@ -294,7 +317,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-neutral-950 text-neutral-100">
+    <div className="min-h-screen bg-neutral-50 text-neutral-900 transition-colors dark:bg-neutral-950 dark:text-neutral-100">
       <Header
         totalCount={moviesData.length}
         watchedCount={totalWatchedCount}
@@ -305,6 +328,8 @@ export function App() {
         isSyncConnected={Boolean(syncConfig)}
         syncStatus={syncStatus}
         onOpenSync={() => setSyncModalOpen(true)}
+        theme={theme}
+        onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
       />
 
       <FilterBar
@@ -330,20 +355,20 @@ export function App() {
 
       <main className="mx-auto max-w-7xl px-3 py-4 sm:px-6 sm:py-8">
         {unsyncedCount > 0 && !dismissSyncBanner && (
-          <div className="mb-6 flex items-start justify-between gap-3 rounded-2xl border border-amber-500/25 bg-amber-500/5 px-4 py-3 text-xs text-amber-200/90 sm:items-center sm:text-sm">
+          <div className="mb-6 flex items-start justify-between gap-3 rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs text-amber-900 sm:items-center sm:text-sm dark:border-amber-500/25 dark:bg-amber-500/5 dark:text-amber-200/90">
             <div className="flex items-start gap-2.5 sm:items-center">
-              <Info className="mt-0.5 h-4 w-4 shrink-0 text-amber-400 sm:mt-0" />
+              <Info className="mt-0.5 h-4 w-4 shrink-0 text-amber-600 sm:mt-0 dark:text-amber-400" />
               <p>
                 현재 <strong>{unsyncedCount}편</strong>의 TMDB 포스터 및 상세 정보가 동기화되지 않았습니다.
-                프로젝트 루트에 <code className="rounded bg-neutral-900 px-1.5 py-0.5 text-amber-300">.env</code> 설정 후{' '}
-                <code className="rounded bg-neutral-900 px-1.5 py-0.5 text-amber-300">npm run sync:tmdb</code>를 실행하세요.
+                프로젝트 루트에 <code className="rounded bg-white px-1.5 py-0.5 text-amber-800 dark:bg-neutral-900 dark:text-amber-300">.env</code> 설정 후{' '}
+                <code className="rounded bg-white px-1.5 py-0.5 text-amber-800 dark:bg-neutral-900 dark:text-amber-300">npm run sync:tmdb</code>를 실행하세요.
               </p>
             </div>
             <button
               type="button"
               onClick={() => setDismissSyncBanner(true)}
               aria-label="안내 닫기"
-              className="rounded-lg p-1 text-amber-300/70 hover:bg-amber-500/10 hover:text-amber-200"
+              className="rounded-lg p-1 text-amber-700 hover:bg-amber-100 hover:text-amber-950 dark:text-amber-300/70 dark:hover:bg-amber-500/10 dark:hover:text-amber-200"
             >
               <X className="h-4 w-4" />
             </button>
@@ -351,9 +376,9 @@ export function App() {
         )}
 
         {filteredMovies.length === 0 ? (
-          <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-neutral-800 py-20 text-center">
-            <Film className="h-10 w-10 text-neutral-600" />
-            <p className="mt-3 text-base font-medium text-neutral-300">
+          <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-neutral-300 py-20 text-center dark:border-neutral-800">
+            <Film className="h-10 w-10 text-neutral-400 dark:text-neutral-600" />
+            <p className="mt-3 text-base font-medium text-neutral-700 dark:text-neutral-300">
               조건에 맞는 영화가 없습니다
             </p>
             <p className="mt-1 text-xs text-neutral-500">
@@ -367,7 +392,7 @@ export function App() {
                 setSelectedDecade('all');
                 setWatchedFilter('all');
               }}
-              className="mt-4 rounded-xl border border-neutral-700 bg-neutral-900 px-4 py-2 text-xs font-medium text-neutral-200 hover:bg-neutral-800"
+              className="mt-4 rounded-xl border border-neutral-300 bg-white px-4 py-2 text-xs font-medium text-neutral-800 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800"
             >
               필터 초기화
             </button>
@@ -396,7 +421,7 @@ export function App() {
         )}
       </main>
 
-      <footer className="border-t border-neutral-900 py-8 text-center text-xs text-neutral-500">
+      <footer className="border-t border-neutral-200 py-8 text-center text-xs text-neutral-500 dark:border-neutral-900">
         <p>AhnCine · 관람 기록은 현재 브라우저(localStorage)에 저장됩니다.</p>
         <p className="mt-1">
           Film metadata &amp; posters powered by{' '}
@@ -404,7 +429,7 @@ export function App() {
             href="https://www.themoviedb.org/"
             target="_blank"
             rel="noreferrer"
-            className="text-neutral-400 underline hover:text-amber-300"
+            className="text-neutral-600 underline hover:text-amber-600 dark:text-neutral-400 dark:hover:text-amber-300"
           >
             TMDB
           </a>
@@ -434,7 +459,7 @@ export function App() {
       />
 
       {toast && (
-        <div className="fixed right-3 bottom-3 left-3 z-50 rounded-xl border border-neutral-700 bg-neutral-900/95 px-4 py-2.5 text-center text-xs font-medium text-neutral-100 shadow-2xl backdrop-blur-md sm:right-4 sm:bottom-4 sm:left-auto sm:text-left">
+        <div className="fixed right-3 bottom-3 left-3 z-50 rounded-xl border border-neutral-200 bg-white/95 px-4 py-2.5 text-center text-xs font-medium text-neutral-900 shadow-2xl backdrop-blur-md sm:right-4 sm:bottom-4 sm:left-auto sm:text-left dark:border-neutral-700 dark:bg-neutral-900/95 dark:text-neutral-100">
           {toast}
         </div>
       )}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" class="dark">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,8 +8,18 @@
       name="description"
       content="주요 영화제 수상작, 비평가·매체 추천 명작, 감독별 필모그래피를 탐색하고 나의 관람 기록을 관리하는 아카이브"
     />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('ahncine:theme:v1');
+          if (t !== 'light') document.documentElement.classList.add('dark');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
   </head>
-  <body class="bg-neutral-950 text-neutral-100 antialiased selection:bg-amber-400/30 selection:text-amber-200">
+  <body class="bg-neutral-50 text-neutral-900 antialiased selection:bg-amber-400/30 selection:text-amber-900 dark:bg-neutral-950 dark:text-neutral-100 dark:selection:text-amber-200">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
