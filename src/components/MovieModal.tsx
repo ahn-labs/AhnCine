@@ -9,7 +9,7 @@ import {
   getBluraySearchUrl,
   getGoogleSearchUrl,
   getImdbMovieUrl,
-  getJustWatchSearchUrl,
+  getKinolightsMovieUrl,
   getTmdbMovieUrl,
 } from '../utils/poster';
 import { PosterImage } from './PosterImage';
@@ -297,12 +297,12 @@ export function MovieModal({
               </a>
             )}
             <a
-              href={getJustWatchSearchUrl(movie.title)}
+              href={getKinolightsMovieUrl(movie.kinolights_id, movie.title)}
               target="_blank"
               rel="noreferrer"
               className={externalLinkClass}
             >
-              <span>JustWatch (OTT 찾기)</span>
+              <span>키노라이츠 (OTT 찾기)</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
             <a

@@ -25,8 +25,18 @@ export function getImdbMovieUrl(imdbId: string): string {
   return `https://www.imdb.com/title/${imdbId}/`;
 }
 
-export function getJustWatchSearchUrl(title: string): string {
-  return `https://www.justwatch.com/kr/%EA%B2%80%EC%83%89?q=${encodeURIComponent(title)}`;
+export function getKinolightsSearchUrl(title: string): string {
+  return `https://kinolights.com/search?keyword=${encodeURIComponent(title)}`;
+}
+
+export function getKinolightsMovieUrl(
+  kinolightsId: number | null | undefined,
+  title: string
+): string {
+  if (kinolightsId) {
+    return `https://kinolights.com/season/${kinolightsId}`;
+  }
+  return getKinolightsSearchUrl(title);
 }
 
 export function getGoogleSearchUrl(title: string, year: number): string {

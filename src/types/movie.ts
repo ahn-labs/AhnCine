@@ -68,6 +68,7 @@ export interface MovieEntry {
   imdb_id?: string | null;
   imdb_rating?: number | null;
   imdb_votes?: number | null;
+  kinolights_id?: number | null;
   title: string;
   original_title: string;
   title_en?: string;
