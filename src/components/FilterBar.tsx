@@ -213,50 +213,37 @@ export function FilterBar({
               <option value="title_asc">제목순</option>
             </select>
 
-            {/* Mobile: compact single toggle button (grid <-> list) */}
+            {/* View mode toggle: shows both Grid & List icons, toggles on tap/click */}
             <button
               type="button"
               onClick={() => onViewModeChange(viewMode === 'grid' ? 'timeline' : 'grid')}
               title={viewMode === 'grid' ? '리스트 보기로 전환' : '그리드 보기로 전환'}
-              aria-label={viewMode === 'grid' ? '리스트 보기로 전환' : '그리드 보기로 전환'}
-              className="inline-flex items-center justify-center rounded-xl border border-neutral-200 bg-neutral-100 p-1.5 text-amber-600 transition hover:bg-neutral-200 sm:hidden dark:border-neutral-800 dark:bg-neutral-900 dark:text-amber-300 dark:hover:bg-neutral-800"
+              aria-label={
+                viewMode === 'grid'
+                  ? '현재 포스터 그리드 보기 (클릭하여 리스트 보기로 전환)'
+                  : '현재 리스트 보기 (클릭하여 포스터 그리드 보기로 전환)'
+              }
+              className="inline-flex items-center gap-0.5 rounded-xl border border-neutral-200 bg-neutral-100 p-0.5 transition hover:border-neutral-300 sm:p-1 dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-neutral-700"
             >
-              {viewMode === 'grid' ? (
-                <LayoutGrid className="h-3.5 w-3.5" />
-              ) : (
-                <List className="h-3.5 w-3.5" />
-              )}
-            </button>
-
-            {/* Desktop/tablet: separate grid & list buttons */}
-            <div className="hidden items-center rounded-xl border border-neutral-200 bg-neutral-100 p-1 sm:flex dark:border-neutral-800 dark:bg-neutral-900">
-              <button
-                type="button"
-                onClick={() => onViewModeChange('grid')}
-                className={`rounded-lg p-1.5 transition ${
+              <span
+                className={`rounded-lg p-1 transition sm:p-1.5 ${
                   viewMode === 'grid'
                     ? 'bg-white text-amber-600 shadow-sm dark:bg-neutral-800 dark:text-amber-300'
-                    : 'text-neutral-500 hover:text-neutral-800 dark:hover:text-neutral-200'
+                    : 'text-neutral-400 dark:text-neutral-500'
                 }`}
-                title="포스터 그리드 보기"
-                aria-label="포스터 그리드 보기"
               >
-                <LayoutGrid className="h-4 w-4" />
-              </button>
-              <button
-                type="button"
-                onClick={() => onViewModeChange('timeline')}
-                className={`rounded-lg p-1.5 transition ${
+                <LayoutGrid className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+              </span>
+              <span
+                className={`rounded-lg p-1 transition sm:p-1.5 ${
                   viewMode === 'timeline'
                     ? 'bg-white text-amber-600 shadow-sm dark:bg-neutral-800 dark:text-amber-300'
-                    : 'text-neutral-500 hover:text-neutral-800 dark:hover:text-neutral-200'
+                    : 'text-neutral-400 dark:text-neutral-500'
                 }`}
-                title="리스트 보기"
-                aria-label="리스트 보기"
               >
-                <List className="h-4 w-4" />
-              </button>
-            </div>
+                <List className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+              </span>
+            </button>
 
             <span className="ml-auto text-[11px] text-neutral-500 tabular-nums sm:text-xs lg:ml-1 dark:text-neutral-400">
               <span className="hidden sm:inline">검색 결과 </span>

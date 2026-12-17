@@ -40,6 +40,8 @@ export function MovieModal({
   if (!movie) return null;
 
   const backdropUrl = getBackdropUrl(movie.backdrop_path, 'w1280');
+  const externalLinkClass =
+    'inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs font-medium text-neutral-700 transition hover:border-neutral-300 hover:text-neutral-950 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:text-white';
   const formattedWatchedDate = watchedAt
     ? new Date(watchedAt).toLocaleDateString('ko-KR', {
         year: 'numeric',
@@ -276,7 +278,7 @@ export function MovieModal({
               href={getTmdbMovieUrl(movie.tmdb_id, movie.original_title)}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs font-medium text-neutral-700 transition hover:border-neutral-300 hover:text-neutral-950 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:text-white"
+              className={externalLinkClass}
             >
               <span>TMDB에서 보기</span>
               <ExternalLink className="h-3.5 w-3.5" />
@@ -286,7 +288,7 @@ export function MovieModal({
                 href={getImdbMovieUrl(movie.imdb_id)}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs font-medium text-amber-800 transition hover:border-amber-400 hover:bg-amber-100 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200 dark:hover:border-amber-400/50 dark:hover:text-amber-100"
+                className={externalLinkClass}
               >
                 <span>IMDb에서 보기</span>
                 <ExternalLink className="h-3.5 w-3.5" />
@@ -296,7 +298,7 @@ export function MovieModal({
               href={getJustWatchSearchUrl(movie.title)}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs font-medium text-neutral-700 transition hover:border-neutral-300 hover:text-neutral-950 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:text-white"
+              className={externalLinkClass}
             >
               <span>JustWatch (OTT 찾기)</span>
               <ExternalLink className="h-3.5 w-3.5" />
@@ -305,7 +307,7 @@ export function MovieModal({
               href={getGoogleSearchUrl(movie.title, movie.release_year)}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-neutral-100 px-3 py-2 text-xs font-medium text-neutral-700 transition hover:border-neutral-300 hover:text-neutral-950 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:text-white"
+              className={externalLinkClass}
             >
               <span>구글 영화 검색</span>
               <ExternalLink className="h-3.5 w-3.5" />
