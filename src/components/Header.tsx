@@ -1,23 +1,18 @@
-import { useRef } from 'react';
 import {
   Clapperboard,
   Cloud,
   CloudOff,
-  Download,
   Moon,
   RefreshCw,
   Sun,
-  Upload,
 } from 'lucide-react';
-import type { SyncStatus } from '../utils/gistSync';
+import type { SyncStatus } from '../utils/watchedSync';
 
 interface HeaderProps {
   totalCount: number;
   watchedCount: number;
   filteredTotal: number;
   filteredWatched: number;
-  onExport: () => void;
-  onImport: (file: File) => void;
   isSyncConnected: boolean;
   syncStatus: SyncStatus;
   onOpenSync: () => void;
@@ -30,15 +25,12 @@ export function Header({
   watchedCount,
   filteredTotal,
   filteredWatched,
-  onExport,
-  onImport,
   isSyncConnected,
   syncStatus,
   onOpenSync,
   theme,
   onToggleTheme,
 }: HeaderProps) {
-  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const overallPercent =
     totalCount > 0 ? Math.round((watchedCount / totalCount) * 100) : 0;
@@ -52,7 +44,7 @@ export function Header({
   return (
     <header className="border-b border-neutral-200 bg-white/90 backdrop-blur-md dark:border-neutral-800/80 dark:bg-neutral-950/90">
       <div className="mx-auto flex max-w-7xl flex-col gap-2 px-3 py-2.5 sm:gap-2.5 sm:px-6 sm:py-3.5">
-        {/* Top Row: Brand title on left + compact utility buttons (Theme, Sync, Backup, Restore) on top-right */}
+        {/* Top Row: Brand title on left + compact utility buttons (Theme, Sync/Login) on top-right */}
         <div className="flex items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-2 sm:gap-3">
             <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 text-neutral-950 shadow-md shadow-amber-500/20 sm:h-9 sm:w-9 sm:rounded-xl">
@@ -94,7 +86,7 @@ export function Header({
                     ? 'border-emerald-300 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:border-emerald-500/40 dark:bg-emerald-500/10 dark:text-emerald-200 dark:hover:bg-emerald-500/20'
                     : 'border-neutral-200 bg-neutral-100 text-neutral-700 hover:border-neutral-300 hover:bg-neutral-200/70 hover:text-neutral-950 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:bg-neutral-800 dark:hover:text-white'
               }`}
-              title="GitHub Gist 관람 기록 동기화 설정"
+              title="Firebase 클라우드 관람 기록 동기화"
             >
               {syncStatus === 'syncing' ? (
                 <RefreshCw className="h-3 w-3 animate-spin" />
@@ -110,43 +102,9 @@ export function Header({
                     ? '오류'
                     : isSyncConnected
                       ? '동기화됨'
-                      : '동기화'}
+                      : '로그인'}
               </span>
             </button>
-
-            <button
-              type="button"
-              onClick={onExport}
-              className={compactBtnClass}
-              title="관람 기록 JSON 백업 다운로드"
-            >
-              <Download className="h-3 w-3" />
-              <span>백업</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => fileInputRef.current?.click()}
-              className={compactBtnClass}
-              title="관람 기록 JSON 파일 불러오기"
-            >
-              <Upload className="h-3 w-3" />
-              <span>복원</span>
-            </button>
-
-            <input
-              ref={fileInputRef}
-              type="file"
-              accept="application/json,.json"
-              className="hidden"
-              onChange={(e) => {
-                const file = e.target.files?.[0];
-                if (file) {
-                  onImport(file);
-                  e.target.value = '';
-                }
-              }}
-            />
           </div>
         </div>
 

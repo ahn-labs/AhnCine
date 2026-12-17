@@ -5,7 +5,7 @@ import { FESTIVAL_ORDER, FESTIVALS } from './data/festivals';
 import { CURATED_LISTS, LIST_ORDER } from './data/lists';
 import rawMoviesData from './data/movies.json';
 import { FilterBar, type DecadeFilter } from './components/FilterBar';
-import { GistSyncModal } from './components/GistSyncModal';
+import { FirebaseSyncModal } from './components/FirebaseSyncModal';
 import { Header } from './components/Header';
 import { MovieCard } from './components/MovieCard';
 import { MovieModal } from './components/MovieModal';
@@ -88,13 +88,13 @@ export function App() {
     isWatched,
     getWatchedDate,
     toggleWatched,
-    exportJson,
-    importJson,
-    syncConfig,
+    firebaseUser,
+    isFirebaseConfigured,
     syncStatus,
     syncError,
-    connectGistSync,
-    disconnectGistSync,
+    lastSyncedAt,
+    loginWithGoogle,
+    logoutFirebase,
     syncNow,
   } = useWatchedMovies(moviesData);
 
@@ -302,20 +302,6 @@ export function App() {
     );
   }, [selectedMovieId]);
 
-  const handleImport = async (file: File) => {
-    try {
-      const count = await importJson(file);
-      showToast(`관람 기록 ${count}건을 불러왔습니다.`);
-    } catch (err) {
-      showToast(err instanceof Error ? err.message : '파일을 불러오지 못했습니다.');
-    }
-  };
-
-  const handleExport = () => {
-    exportJson();
-    showToast('관람 기록 백업 파일을 다운로드했습니다.');
-  };
-
   return (
     <div className="min-h-screen bg-neutral-50 text-neutral-900 transition-colors dark:bg-neutral-950 dark:text-neutral-100">
       <Header
@@ -323,9 +309,7 @@ export function App() {
         watchedCount={totalWatchedCount}
         filteredTotal={filteredMovies.length}
         filteredWatched={filteredWatchedCount}
-        onExport={handleExport}
-        onImport={handleImport}
-        isSyncConnected={Boolean(syncConfig)}
+        isSyncConnected={Boolean(firebaseUser)}
         syncStatus={syncStatus}
         onOpenSync={() => setSyncModalOpen(true)}
         theme={theme}
@@ -422,7 +406,7 @@ export function App() {
       </main>
 
       <footer className="border-t border-neutral-200 py-8 text-center text-xs text-neutral-500 dark:border-neutral-900">
-        <p>AhnCine · 관람 기록은 현재 브라우저(localStorage)에 저장됩니다.</p>
+        <p>AhnCine · 관람 기록은 브라우저(localStorage) 및 Firebase에 저장됩니다.</p>
         <p className="mt-1">
           Film metadata &amp; posters powered by{' '}
           <a
@@ -445,15 +429,17 @@ export function App() {
         onClose={closeMovieModal}
       />
 
-      <GistSyncModal
+      <FirebaseSyncModal
         isOpen={syncModalOpen}
         onClose={() => setSyncModalOpen(false)}
-        syncConfig={syncConfig}
+        isConfigured={isFirebaseConfigured}
+        user={firebaseUser}
         syncStatus={syncStatus}
         syncError={syncError}
+        lastSyncedAt={lastSyncedAt}
         watchedCount={totalWatchedCount}
-        onConnect={connectGistSync}
-        onDisconnect={disconnectGistSync}
+        onLogin={loginWithGoogle}
+        onLogout={logoutFirebase}
         onSyncNow={syncNow}
         onToast={showToast}
       />
