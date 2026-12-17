@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react';
 import type { User } from 'firebase/auth';
 import {
   AlertTriangle,
+  Check,
   Cloud,
+  Copy,
   Loader2,
   LogIn,
   LogOut,
@@ -42,6 +44,7 @@ export function FirebaseSyncModal({
 }: FirebaseSyncModalProps) {
   const [submitting, setSubmitting] = useState(false);
   const [localError, setLocalError] = useState<string | null>(null);
+  const [copiedUid, setCopiedUid] = useState(false);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -200,6 +203,31 @@ export function FirebaseSyncModal({
                   </span>
                 </div>
               )}
+
+              <div className="mt-1.5 flex items-center justify-between gap-2 text-[11px] text-neutral-500 dark:text-neutral-400">
+                <span>사용자 UID</span>
+                <button
+                  type="button"
+                  onClick={async () => {
+                    try {
+                      await navigator.clipboard.writeText(user.uid);
+                      setCopiedUid(true);
+                      window.setTimeout(() => setCopiedUid(false), 1800);
+                    } catch {
+                      onToast('UID 복사에 실패했습니다.');
+                    }
+                  }}
+                  title="UID 복사 (관리자 등록용)"
+                  className="inline-flex items-center gap-1 rounded bg-white/80 px-1.5 py-0.5 font-mono text-[10px] text-neutral-700 hover:text-neutral-950 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:text-white"
+                >
+                  <span className="max-w-[140px] truncate">{user.uid}</span>
+                  {copiedUid ? (
+                    <Check className="h-3 w-3 text-emerald-500" />
+                  ) : (
+                    <Copy className="h-3 w-3" />
+                  )}
+                </button>
+              </div>
             </div>
 
             {(localError || syncError) && (

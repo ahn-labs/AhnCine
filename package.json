@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "import:data": "node scripts/import-festivals.mjs",
     "sync:tmdb": "node scripts/sync-tmdb.mjs",
-    "sync:lists": "node scripts/sync-lists.mjs"
+    "sync:lists": "node scripts/sync-lists.mjs",
+    "sync:directors": "node scripts/sync-directors.mjs"
   },
   "dependencies": {
     "firebase": "^13.5.1",

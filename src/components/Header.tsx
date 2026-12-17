@@ -4,6 +4,7 @@ import {
   CloudOff,
   Moon,
   RefreshCw,
+  ShieldCheck,
   Sun,
 } from 'lucide-react';
 import type { SyncStatus } from '../utils/watchedSync';
@@ -16,6 +17,8 @@ interface HeaderProps {
   isSyncConnected: boolean;
   syncStatus: SyncStatus;
   onOpenSync: () => void;
+  isAdmin: boolean;
+  onOpenAdmin: () => void;
   theme: 'dark' | 'light';
   onToggleTheme: () => void;
 }
@@ -28,6 +31,8 @@ export function Header({
   isSyncConnected,
   syncStatus,
   onOpenSync,
+  isAdmin,
+  onOpenAdmin,
   theme,
   onToggleTheme,
 }: HeaderProps) {
@@ -61,6 +66,18 @@ export function Header({
           </div>
 
           <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
+            {isAdmin && (
+              <button
+                type="button"
+                onClick={onOpenAdmin}
+                className={compactBtnClass}
+                title="관리자: 영화제 수상작 추가"
+              >
+                <ShieldCheck className="h-3 w-3 text-amber-600 dark:text-amber-400" />
+                <span>관리</span>
+              </button>
+            )}
+
             <button
               type="button"
               onClick={onToggleTheme}

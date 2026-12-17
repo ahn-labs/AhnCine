@@ -4,12 +4,14 @@ import { DIRECTOR_ORDER, DIRECTORS_META } from './data/directors';
 import { FESTIVAL_ORDER, FESTIVALS } from './data/festivals';
 import { CURATED_LISTS, LIST_ORDER } from './data/lists';
 import rawMoviesData from './data/movies.json';
+import { AdminModal } from './components/AdminModal';
 import { FilterBar, type DecadeFilter } from './components/FilterBar';
 import { FirebaseSyncModal } from './components/FirebaseSyncModal';
 import { Header } from './components/Header';
 import { MovieCard } from './components/MovieCard';
 import { MovieModal } from './components/MovieModal';
 import { TimelineView } from './components/TimelineView';
+import { useCatalogMovies } from './hooks/useCatalogMovies';
 import {
   getCanonicalMovieKey,
   useWatchedMovies,
@@ -28,7 +30,7 @@ import { getTotalBadgeCount } from './utils/badge';
 
 const THEME_STORAGE_KEY = 'ahncine:theme:v1';
 
-const moviesData = rawMoviesData as MovieEntry[];
+const baseMoviesData = rawMoviesData as MovieEntry[];
 
 function getMovieSortYear(movie: MovieEntry): number {
   if (movie.awards.length > 0) {
@@ -82,6 +84,7 @@ export function App() {
   });
   const [dismissSyncBanner, setDismissSyncBanner] = useState(false);
   const [syncModalOpen, setSyncModalOpen] = useState(false);
+  const [adminModalOpen, setAdminModalOpen] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
   const {
@@ -96,7 +99,19 @@ export function App() {
     loginWithGoogle,
     logoutFirebase,
     syncNow,
-  } = useWatchedMovies(moviesData);
+  } = useWatchedMovies(baseMoviesData);
+
+  const {
+    movies: moviesData,
+    customMovies,
+    deletedRecords,
+    isAdmin,
+    tmdbCredential,
+    saveTmdbCredential,
+    addCatalogAwardMovie,
+    deleteCatalogMovie,
+    restoreCatalogMovie,
+  } = useCatalogMovies(baseMoviesData, firebaseUser);
 
   const showToast = useCallback((message: string) => {
     setToast(message);
@@ -187,11 +202,11 @@ export function App() {
       availableDirectors: DIRECTOR_ORDER.filter((did): did is DirectorId => (counts[did] ?? 0) > 0),
       collectionCounts: counts,
     };
-  }, []);
+  }, [moviesData]);
 
   const unsyncedCount = useMemo(
     () => moviesData.filter((m) => !m.tmdb_id || !m.poster_path).length,
-    []
+    [moviesData]
   );
 
   const filteredMovies = useMemo(() => {
@@ -275,6 +290,7 @@ export function App() {
 
     return list;
   }, [
+    moviesData,
     searchQuery,
     selectedCollection,
     selectedDecade,
@@ -285,7 +301,7 @@ export function App() {
 
   const totalWatchedCount = useMemo(
     () => moviesData.filter((m) => isWatched(m)).length,
-    [isWatched]
+    [moviesData, isWatched]
   );
 
   const filteredWatchedCount = useMemo(
@@ -300,7 +316,7 @@ export function App() {
         (m) => getCanonicalMovieKey(m) === selectedMovieId || m.id === selectedMovieId
       ) ?? null
     );
-  }, [selectedMovieId]);
+  }, [moviesData, selectedMovieId]);
 
   return (
     <div className="min-h-screen bg-neutral-50 text-neutral-900 transition-colors dark:bg-neutral-950 dark:text-neutral-100">
@@ -312,6 +328,8 @@ export function App() {
         isSyncConnected={Boolean(firebaseUser)}
         syncStatus={syncStatus}
         onOpenSync={() => setSyncModalOpen(true)}
+        isAdmin={isAdmin}
+        onOpenAdmin={() => setAdminModalOpen(true)}
         theme={theme}
         onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
       />
@@ -441,6 +459,20 @@ export function App() {
         onLogin={loginWithGoogle}
         onLogout={logoutFirebase}
         onSyncNow={syncNow}
+        onToast={showToast}
+      />
+
+      <AdminModal
+        isOpen={adminModalOpen}
+        onClose={() => setAdminModalOpen(false)}
+        existingMovies={moviesData}
+        customMovies={customMovies}
+        deletedRecords={deletedRecords}
+        tmdbCredential={tmdbCredential}
+        onSaveTmdbCredential={saveTmdbCredential}
+        onAddAwardMovie={addCatalogAwardMovie}
+        onDeleteMovie={deleteCatalogMovie}
+        onRestoreMovie={restoreCatalogMovie}
         onToast={showToast}
       />
 
