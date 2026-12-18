@@ -9,6 +9,7 @@ const moviesJsonPath = path.join(rootDir, 'src', 'data', 'movies.json');
 const envPath = path.join(rootDir, '.env');
 
 const DRY_RUN = process.argv.includes('--dry-run');
+const EXCLUDED_DIRECTOR_IDS = new Set(['hong_sang_soo']);
 
 function loadEnvFile() {
   if (!fs.existsSync(envPath)) return;
@@ -104,8 +105,17 @@ async function fetchNewMovieDetails(tmdbId, directorMeta) {
   const minYear = Math.max(2026, currentYear - 1);
   if (!releaseYear || releaseYear < minYear || releaseYear > currentYear) return null;
 
-  const genres = (detailKo.genres || []).map((g) => g.name);
-  if (genres.includes('TV 영화')) return null;
+  const genresKo = (detailKo.genres || []).map((g) => g.name);
+  const genresEn = (detailEn.genres || []).map((g) => g.name);
+  if (
+    genresKo.includes('TV 영화') ||
+    genresEn.includes('TV Movie') ||
+    genresKo.includes('다큐멘터리') ||
+    genresEn.includes('Documentary') ||
+    ((genresKo.includes('음악') || genresEn.includes('Music')) && genresKo.length <= 1)
+  ) {
+    return null;
+  }
 
   const crewKo = detailKo.credits?.crew || [];
   const crewEn = detailEn.credits?.crew || [];
@@ -141,7 +151,8 @@ async function fetchNewMovieDetails(tmdbId, directorMeta) {
 }
 
 async function main() {
-  const directors = parseDirectorsFromTs();
+  const allDirectors = parseDirectorsFromTs();
+  const directors = allDirectors.filter((d) => !EXCLUDED_DIRECTOR_IDS.has(d.id));
   const movies = JSON.parse(fs.readFileSync(moviesJsonPath, 'utf-8'));
 
   const byTmdbId = new Map();
