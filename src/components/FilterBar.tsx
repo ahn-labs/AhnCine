@@ -88,6 +88,16 @@ export function FilterBar({
     ...DIRECTOR_ORDER,
   ].filter((id) => visibleSet.has(id) && availableSet.has(id));
 
+  const quickFestivalIds = orderedQuickFilters.filter(
+    (id): id is FestivalId => id in FESTIVALS
+  );
+  const quickListIds = orderedQuickFilters.filter(
+    (id): id is ListId => id in CURATED_LISTS
+  );
+  const quickDirectorIds = orderedQuickFilters.filter(
+    (id): id is DirectorId => id in DIRECTORS_META
+  );
+
   const renderWatchedButtons = (compact = false) => (
     <div
       className={`flex items-center rounded-xl border border-neutral-200 bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-900/80 ${
@@ -168,113 +178,93 @@ export function FilterBar({
     </select>
   );
 
-  const renderQuickFilterButtons = (compact = false) => (
-    <>
+  const renderAllQuickButton = (compact = false) => (
+    <button
+      type="button"
+      onClick={() => onCollectionChange('all')}
+      className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${
+        compact
+          ? 'gap-1 px-1.5 py-0.5 text-[10px] leading-tight tracking-tight'
+          : 'gap-1.5 px-3 py-1 text-xs'
+      } ${
+        selectedCollection === 'all'
+          ? 'border-amber-400 bg-amber-50 text-amber-900 dark:border-amber-400/60 dark:bg-amber-400/15 dark:text-amber-200'
+          : 'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200'
+      }`}
+    >
+      <span>전체</span>
+      <span className={`${compact ? 'text-[9px]' : 'text-[10px]'} opacity-70 tabular-nums`}>
+        {totalUniqueCount.toLocaleString()}
+      </span>
+    </button>
+  );
+
+  const renderQuickFilterButton = (id: QuickFilterId, compact = false) => {
+    const active = selectedCollection === id;
+    const count = collectionCounts[id] ?? 0;
+    const sizeClass = compact
+      ? 'gap-1 px-1.5 py-0.5 text-[10px] leading-tight tracking-tight'
+      : 'gap-1.5 px-3 py-1 text-xs';
+    const countClass = `${compact ? 'text-[9px]' : 'text-[10px]'} opacity-70 tabular-nums`;
+    const inactiveClass =
+      'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200';
+
+    if (id in FESTIVALS) {
+      const fid = id as FestivalId;
+      const meta = FESTIVALS[fid];
+      return (
+        <button
+          key={fid}
+          type="button"
+          onClick={() => onCollectionChange(active ? 'all' : fid)}
+          className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${sizeClass} ${
+            active ? meta.badgeClass : inactiveClass
+          }`}
+        >
+          {!compact && <FestivalIcon festival={fid} className="h-3.5 w-3.5 shrink-0" />}
+          <span>{meta.shortName}</span>
+          <span className={countClass}>{count}</span>
+        </button>
+      );
+    }
+
+    if (id in CURATED_LISTS) {
+      const lid = id as ListId;
+      const meta = CURATED_LISTS[lid];
+      return (
+        <button
+          key={lid}
+          type="button"
+          onClick={() => onCollectionChange(active ? 'all' : lid)}
+          title={meta.description}
+          className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${sizeClass} ${
+            active ? meta.badgeClass : inactiveClass
+          }`}
+        >
+          <span>{meta.shortName}</span>
+          <span className={countClass}>{count}</span>
+        </button>
+      );
+    }
+
+    const did = id as DirectorId;
+    const meta = DIRECTORS_META[did];
+    return (
       <button
+        key={did}
         type="button"
-        onClick={() => onCollectionChange('all')}
-        className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${
-          compact
-            ? 'px-2 py-0.5 text-[10px] leading-tight tracking-tight'
-            : 'gap-1.5 px-3 py-1 text-xs'
-        } ${
-          selectedCollection === 'all'
-            ? 'border-amber-400 bg-amber-50 text-amber-900 dark:border-amber-400/60 dark:bg-amber-400/15 dark:text-amber-200'
-            : 'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200'
+        onClick={() => onCollectionChange(active ? 'all' : did)}
+        className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${sizeClass} ${
+          active
+            ? 'border-emerald-400 bg-emerald-50 text-emerald-800 dark:border-emerald-400/60 dark:bg-emerald-500/20 dark:text-emerald-200'
+            : inactiveClass
         }`}
       >
-        <span>전체</span>
-        {!compact && (
-          <span className="text-[10px] opacity-70 tabular-nums">
-            {totalUniqueCount.toLocaleString()}
-          </span>
-        )}
+        <span>{meta.name}</span>
+        <span className={countClass}>{count}</span>
       </button>
-
-      {orderedQuickFilters.map((id) => {
-        const active = selectedCollection === id;
-        const count = collectionCounts[id] ?? 0;
-
-        if (id in FESTIVALS) {
-          const fid = id as FestivalId;
-          const meta = FESTIVALS[fid];
-          return (
-            <button
-              key={fid}
-              type="button"
-              onClick={() => onCollectionChange(active ? 'all' : fid)}
-              className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${
-                compact
-                  ? 'px-2 py-0.5 text-[10px] leading-tight tracking-tight'
-                  : 'gap-1.5 px-3 py-1 text-xs'
-              } ${
-                active
-                  ? meta.badgeClass
-                  : 'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200'
-              }`}
-            >
-              {!compact && <FestivalIcon festival={fid} className="h-3.5 w-3.5 shrink-0" />}
-              <span>{meta.shortName}</span>
-              {!compact && (
-                <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
-              )}
-            </button>
-          );
-        }
-
-        if (id in CURATED_LISTS) {
-          const lid = id as ListId;
-          const meta = CURATED_LISTS[lid];
-          return (
-            <button
-              key={lid}
-              type="button"
-              onClick={() => onCollectionChange(active ? 'all' : lid)}
-              title={meta.description}
-              className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${
-                compact
-                  ? 'px-2 py-0.5 text-[10px] leading-tight tracking-tight'
-                  : 'gap-1.5 px-3 py-1 text-xs'
-              } ${
-                active
-                  ? meta.badgeClass
-                  : 'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200'
-              }`}
-            >
-              <span>{meta.shortName}</span>
-              {!compact && (
-                <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
-              )}
-            </button>
-          );
-        }
-
-        const did = id as DirectorId;
-        const meta = DIRECTORS_META[did];
-        return (
-          <button
-            key={did}
-            type="button"
-            onClick={() => onCollectionChange(active ? 'all' : did)}
-            className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${
-              compact
-                ? 'px-2 py-0.5 text-[10px] leading-tight tracking-tight'
-                : 'gap-1.5 px-3 py-1 text-xs'
-            } ${
-              active
-                ? 'border-emerald-400 bg-emerald-50 text-emerald-800 dark:border-emerald-400/60 dark:bg-emerald-500/20 dark:text-emerald-200'
-                : 'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200'
-            }`}
-          >
-            <span>{meta.name}</span>
-            {!compact && (
-              <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
-            )}
-          </button>
-        );
-      })}
-    </>
-  );
+    );
+  };
 
   const renderDecadeSelect = (className: string) => (
     <select
@@ -391,9 +381,22 @@ export function FilterBar({
             )}
           </div>
 
-          {/* Mobile Row 3: Quick Filters selected by Admin */}
-          <div className="flex flex-wrap items-center gap-1 pt-0.5 sm:hidden">
-            {renderQuickFilterButtons(true)}
+          {/* Mobile Quick Filters split by category rows (Festivals / Curated Lists / Directors) */}
+          <div className="flex flex-col gap-1 pt-0.5 sm:hidden">
+            <div className="flex flex-wrap items-center gap-1">
+              {renderAllQuickButton(true)}
+              {quickFestivalIds.map((fid) => renderQuickFilterButton(fid, true))}
+            </div>
+            {quickListIds.length > 0 && (
+              <div className="flex flex-wrap items-center gap-1">
+                {quickListIds.map((lid) => renderQuickFilterButton(lid, true))}
+              </div>
+            )}
+            {quickDirectorIds.length > 0 && (
+              <div className="flex flex-wrap items-center gap-1">
+                {quickDirectorIds.map((did) => renderQuickFilterButton(did, true))}
+              </div>
+            )}
           </div>
 
           {/* Desktop controls row: Watched + Unified Filter Select + Year + Sort + View + Count */}
@@ -423,7 +426,8 @@ export function FilterBar({
 
         {/* Desktop Quick Filters row */}
         <div className="hidden flex-wrap items-center gap-1.5 sm:flex">
-          {renderQuickFilterButtons(false)}
+          {renderAllQuickButton(false)}
+          {orderedQuickFilters.map((id) => renderQuickFilterButton(id, false))}
         </div>
       </div>
     </section>
