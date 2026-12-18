@@ -8,7 +8,6 @@ import {
   getBackdropUrl,
   getBluraySearchUrl,
   getGoogleSearchUrl,
-  getImdbMovieUrl,
   getKinolightsMovieUrl,
   getTmdbMovieUrl,
 } from '../utils/poster';
@@ -285,17 +284,6 @@ export function MovieModal({
               <span>TMDB에서 보기</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
-            {movie.imdb_id && (
-              <a
-                href={getImdbMovieUrl(movie.imdb_id)}
-                target="_blank"
-                rel="noreferrer"
-                className={externalLinkClass}
-              >
-                <span>IMDb에서 보기</span>
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-            )}
             <a
               href={getKinolightsMovieUrl(movie.kinolights_id, movie.title)}
               target="_blank"
