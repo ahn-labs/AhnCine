@@ -111,7 +111,7 @@ export function TimelineView({
                 e.stopPropagation();
                 onToggleWatched(movie);
               }}
-              aria-label={watched ? '관람 완료 취소' : '관람 완료로 표시'}
+              aria-label={watched ? '시청 완료 취소' : '시청 완료로 표시'}
               className={`flex h-8 w-8 shrink-0 items-center justify-center gap-1 rounded-lg border text-xs font-semibold transition sm:h-auto sm:w-auto sm:px-2.5 sm:py-1.5 ${
                 watched
                   ? 'border-emerald-400 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:border-emerald-400/40 dark:bg-emerald-500/20 dark:text-emerald-300 dark:hover:bg-emerald-500/30'
@@ -120,7 +120,7 @@ export function TimelineView({
             >
               <Check className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">
-                {watched ? '관람완료' : '봤어요'}
+                {watched ? '시청완료' : '봤어요'}
               </span>
             </button>
           </article>

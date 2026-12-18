@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { User } from 'firebase/auth';
 import {
   collection,
@@ -58,6 +58,30 @@ function mergeListRecords(existing: ListRecord[] = [], incoming: ListRecord[] = 
     }
   }
   return next;
+}
+
+function isCustomAlreadyInBase(
+  custom: CustomCatalogRecord,
+  base: MovieEntry | undefined
+): boolean {
+  if (!base) return false;
+  const awardsCovered = (custom.awards ?? []).every((aw) =>
+    base.awards.some(
+      (b) =>
+        b.festival === aw.festival &&
+        b.ceremony_year === aw.ceremony_year &&
+        b.category === aw.category
+    )
+  );
+  const listsCovered = (custom.lists ?? []).every((rec) =>
+    (base.lists ?? []).some(
+      (b) => b.list === rec.list && (!rec.note || Boolean(b.note))
+    )
+  );
+  const directorsCovered = (custom.director_collections ?? []).every((did) =>
+    (base.director_collections ?? []).includes(did)
+  );
+  return awardsCovered && listsCovered && directorsCovered;
 }
 
 export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | null) {
@@ -161,9 +185,64 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     };
   }, [firebaseUser, isEmailAdmin]);
 
+  const baseByKey = useMemo(() => {
+    const map = new Map<string, MovieEntry>();
+    for (const m of baseMovies) {
+      map.set(m.tmdb_id ? String(m.tmdb_id) : m.id, m);
+    }
+    return map;
+  }, [baseMovies]);
+
+  const pendingCustomMovies = useMemo(
+    () =>
+      customMovies.filter((c) => {
+        const key = c.tmdb_id ? String(c.tmdb_id) : c.id;
+        return !isCustomAlreadyInBase(c, baseByKey.get(key));
+      }),
+    [customMovies, baseByKey]
+  );
+
+  const pendingDeletedRecords = useMemo(
+    () => deletedRecords.filter((r) => baseByKey.has(r.id)),
+    [deletedRecords, baseByKey]
+  );
+
+  // When an admin is signed in, automatically prune Firestore overrides that have already been applied to movies.json
+  const reconciledKeysRef = useRef<Set<string>>(new Set());
+  useEffect(() => {
+    if (!isAdmin) return;
+    const db = getFirestoreInstance();
+    if (!db) return;
+
+    for (const c of customMovies) {
+      const key = c.tmdb_id ? String(c.tmdb_id) : c.id;
+      if (isCustomAlreadyInBase(c, baseByKey.get(key))) {
+        const token = `add:${key}`;
+        if (!reconciledKeysRef.current.has(token)) {
+          reconciledKeysRef.current.add(token);
+          deleteDoc(doc(db, 'catalog_movies', key)).catch(() => {
+            reconciledKeysRef.current.delete(token);
+          });
+        }
+      }
+    }
+
+    for (const r of deletedRecords) {
+      if (!baseByKey.has(r.id)) {
+        const token = `del:${r.id}`;
+        if (!reconciledKeysRef.current.has(token)) {
+          reconciledKeysRef.current.add(token);
+          deleteDoc(doc(db, 'catalog_deleted', r.id)).catch(() => {
+            reconciledKeysRef.current.delete(token);
+          });
+        }
+      }
+    }
+  }, [isAdmin, customMovies, deletedRecords, baseByKey]);
+
   const deletedIdSet = useMemo(
-    () => new Set(deletedRecords.map((r) => r.id)),
-    [deletedRecords]
+    () => new Set(pendingDeletedRecords.map((r) => r.id)),
+    [pendingDeletedRecords]
   );
 
   const mergedMovies = useMemo(() => {
@@ -178,7 +257,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     }
 
     const brandNew: MovieEntry[] = [];
-    for (const custom of customMovies) {
+    for (const custom of pendingCustomMovies) {
       const key = custom.tmdb_id ? String(custom.tmdb_id) : custom.id;
       if (deletedIdSet.has(key)) continue;
       const existing = byKey.get(key);
@@ -199,7 +278,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
 
     const existingMerged = order.map((k) => byKey.get(k)!);
     return [...brandNew, ...existingMerged];
-  }, [baseMovies, customMovies, deletedIdSet]);
+  }, [baseMovies, pendingCustomMovies, deletedIdSet]);
 
   const saveTmdbCredential = useCallback(async (credential: string) => {
     const db = getFirestoreInstance();
@@ -333,8 +412,8 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
 
   return {
     movies: mergedMovies,
-    customMovies,
-    deletedRecords,
+    customMovies: pendingCustomMovies,
+    deletedRecords: pendingDeletedRecords,
     isAdmin,
     tmdbCredential,
     saveTmdbCredential,

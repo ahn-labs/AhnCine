@@ -94,8 +94,8 @@ export function MovieCard({
             e.stopPropagation();
             onToggleWatched(movie);
           }}
-          aria-label={watched ? '관람 완료 취소' : '관람 완료로 표시'}
-          title={watched ? '관람 완료 (클릭하여 해제)' : '관람 완료로 체크'}
+          aria-label={watched ? '시청 완료 취소' : '시청 완료로 표시'}
+          title={watched ? '시청 완료 (클릭하여 해제)' : '시청 완료로 체크'}
           className={`absolute top-1.5 right-1.5 flex h-6 w-6 items-center justify-center rounded-full border backdrop-blur-sm transition sm:top-2 sm:right-2 sm:h-8 sm:w-8 ${
             watched
               ? 'border-emerald-400 bg-emerald-500 text-neutral-950 shadow-md shadow-emerald-500/30'
@@ -136,7 +136,7 @@ export function MovieCard({
             <div className="ml-auto flex shrink-0 items-center gap-1">
               {watched && (
                 <span className="rounded-md bg-emerald-500/25 px-1 py-0.5 text-[9px] font-semibold text-emerald-300 backdrop-blur-sm sm:px-1.5 sm:text-[10px]">
-                  관람완료
+                  시청완료
                 </span>
               )}
               {typeof movie.imdb_rating === 'number' && (

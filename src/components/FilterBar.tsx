@@ -112,9 +112,9 @@ export function FilterBar({
           }`}
         >
           {compact && opt.value === 'unwatched'
-            ? '미관람'
+            ? '미시청'
             : compact && opt.value === 'watched'
-              ? '관람'
+              ? '시청'
               : opt.label}
         </button>
       ))}

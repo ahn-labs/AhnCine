@@ -167,13 +167,13 @@ export function MovieModal({
           {/* Compact Watched Toggle */}
           <div className="mt-4 flex items-center justify-between gap-2 rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 sm:mt-5 dark:border-neutral-800/90 dark:bg-neutral-900/50">
             <div className="flex min-w-0 items-center gap-2 text-xs">
-              <span className="font-medium text-neutral-600 dark:text-neutral-400">관람 여부</span>
+              <span className="font-medium text-neutral-600 dark:text-neutral-400">시청 여부</span>
               {watched && formattedWatchedDate ? (
                 <span className="truncate text-neutral-800 dark:text-neutral-300">
                   · {formattedWatchedDate}
                 </span>
               ) : (
-                <span className="text-neutral-500">· 미관람</span>
+                <span className="text-neutral-500">· 미시청</span>
               )}
             </div>
             <button
@@ -186,7 +186,7 @@ export function MovieModal({
               }`}
             >
               <Check className="h-3.5 w-3.5" strokeWidth={2.5} />
-              <span>{watched ? '관람 완료' : '봤어요'}</span>
+              <span>{watched ? '시청 완료' : '봤어요'}</span>
             </button>
           </div>
 

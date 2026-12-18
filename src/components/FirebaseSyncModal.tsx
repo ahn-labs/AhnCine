@@ -95,7 +95,7 @@ export function FirebaseSyncModal({
     setSubmitting(true);
     try {
       await onLogout();
-      onToast('로그아웃했습니다. (로컬 관람 기록은 유지됩니다)');
+      onToast('로그아웃했습니다. (로컬 시청 기록은 유지됩니다)');
     } catch (err) {
       setLocalError(err instanceof Error ? err.message : '로그아웃에 실패했습니다.');
     } finally {
@@ -109,7 +109,7 @@ export function FirebaseSyncModal({
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label="Firebase 관람 기록 동기화"
+      aria-label="Firebase 시청 기록 동기화"
     >
       <div
         className="relative max-h-[90vh] w-full max-w-md overflow-y-auto rounded-2xl border border-neutral-200 bg-white p-4 shadow-2xl sm:p-6 dark:border-neutral-800 dark:bg-neutral-950"
@@ -122,7 +122,7 @@ export function FirebaseSyncModal({
             </div>
             <div>
               <h2 className="text-base font-bold text-neutral-900 sm:text-lg dark:text-white">
-                관람 기록 클라우드 동기화
+                시청 기록 클라우드 동기화
               </h2>
               <p className="text-xs text-neutral-500 dark:text-neutral-400">
                 Firebase · Google 계정 기반 실시간 동기화
@@ -269,7 +269,7 @@ export function FirebaseSyncModal({
         ) : (
           <div className="mt-5 space-y-4">
             <p className="text-xs leading-relaxed text-neutral-600 dark:text-neutral-300">
-              Google 계정으로 로그인하면 PC와 모바일에서 관람 여부를 실시간으로 동기화할 수 있습니다.
+              Google 계정으로 로그인하면 PC와 모바일에서 시청 여부를 실시간으로 동기화할 수 있습니다.
               현재 이 브라우저에 저장된 기록({watchedCount}편)은 로그인 즉시 안전하게 병합됩니다.
             </p>
 

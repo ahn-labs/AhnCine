@@ -104,7 +104,7 @@ export function Header({
                     ? 'border-emerald-300 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:border-emerald-500/40 dark:bg-emerald-500/10 dark:text-emerald-200 dark:hover:bg-emerald-500/20'
                     : 'border-neutral-200 bg-neutral-100 text-neutral-700 hover:border-neutral-300 hover:bg-neutral-200/70 hover:text-neutral-950 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:bg-neutral-800 dark:hover:text-white'
               }`}
-              title="Firebase 클라우드 관람 기록 동기화"
+              title="Firebase 클라우드 시청 기록 동기화"
             >
               {syncStatus === 'syncing' ? (
                 <RefreshCw className="h-3 w-3 animate-spin" />
@@ -135,7 +135,7 @@ export function Header({
           <div className="w-full sm:w-64">
             <div className="mb-1 flex items-baseline justify-between gap-2 text-[11px]">
               <span className="font-medium text-neutral-600 dark:text-neutral-300">
-                {isFiltered ? '현재 조건 관람률' : '전체 관람률'}
+                {isFiltered ? '현재 조건 시청률' : '전체 시청률'}
               </span>
               <span className="tabular-nums text-amber-700 dark:text-amber-300">
                 <strong className="font-semibold">
