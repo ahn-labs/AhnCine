@@ -5,11 +5,13 @@ import {
   KeyRound,
   Loader2,
   Plus,
+  RefreshCw,
   RotateCcw,
   Search,
   ShieldCheck,
   Trash2,
   Trophy,
+  Tv,
   X,
 } from 'lucide-react';
 import { DIRECTORS_META } from '../data/directors';
@@ -19,12 +21,14 @@ import type {
   FestivalId,
   ListRecord,
   MovieEntry,
+  WatchedMap,
 } from '../types/movie';
 import type {
   CustomCatalogRecord,
   DeletedCatalogRecord,
 } from '../hooks/useCatalogMovies';
 import { getPosterUrl } from '../utils/poster';
+import { fetchPlexWatchedUpdates, type PlexConfig } from '../utils/plexClient';
 import {
   buildMovieEntryFromTmdbId,
   searchTmdbMovies,
@@ -40,6 +44,7 @@ const FESTIVAL_CATEGORY_MAP: Record<FestivalId, string> = {
   berlin: '황금곰상',
   blue_dragon: '최우수작품상',
   cesar: '최우수 작품상',
+  bafta: '최우수 작품상',
 };
 
 interface AdminModalProps {
@@ -50,6 +55,12 @@ interface AdminModalProps {
   deletedRecords: DeletedCatalogRecord[];
   tmdbCredential: string;
   onSaveTmdbCredential: (credential: string) => Promise<void>;
+  plexConfig: PlexConfig;
+  onSavePlexConfig: (url: string, token: string) => Promise<void>;
+  watchedMap: WatchedMap;
+  onSyncWatchedFromPlex: (
+    updates: Array<{ key: string; watchedAt: string }>
+  ) => Promise<number>;
   onAddMovie: (
     entry: MovieEntry,
     options?: { award?: AwardRecord; listRecord?: ListRecord }
@@ -69,6 +80,10 @@ export function AdminModal({
   deletedRecords,
   tmdbCredential,
   onSaveTmdbCredential,
+  plexConfig,
+  onSavePlexConfig,
+  watchedMap,
+  onSyncWatchedFromPlex,
   onAddMovie,
   onDeleteMovie,
   onRestoreMovie,
@@ -89,6 +104,13 @@ export function AdminModal({
   const [keyInput, setKeyInput] = useState('');
   const [savingKey, setSavingKey] = useState(false);
 
+  const [showPlexForm, setShowPlexForm] = useState(false);
+  const [plexUrlInput, setPlexUrlInput] = useState('');
+  const [plexTokenInput, setPlexTokenInput] = useState('');
+  const [savingPlexConfig, setSavingPlexConfig] = useState(false);
+  const [syncingPlex, setSyncingPlex] = useState(false);
+  const [plexSyncSummary, setPlexSyncSummary] = useState<string | null>(null);
+
   // Reset search results & transient form state whenever entering/leaving the modal
   useEffect(() => {
     if (!isOpen) {
@@ -99,18 +121,22 @@ export function AdminModal({
       setLocalMatchKeys([]);
       setTmdbHits([]);
       setError(null);
+      setPlexSyncSummary(null);
       return;
     }
 
     setError(null);
     setShowKeyForm(!tmdbCredential);
     setKeyInput('');
+    setShowPlexForm(!plexConfig.token);
+    setPlexUrlInput(plexConfig.url);
+    setPlexTokenInput('');
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [isOpen, onClose, tmdbCredential]);
+  }, [isOpen, onClose, tmdbCredential, plexConfig.token, plexConfig.url]);
 
   if (!isOpen) return null;
 
@@ -137,6 +163,49 @@ export function AdminModal({
       setError(err instanceof Error ? err.message : 'TMDB 키 저장 실패');
     } finally {
       setSavingKey(false);
+    }
+  };
+
+  const handleSavePlexConfig = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const token = plexTokenInput.trim() || plexConfig.token.trim();
+    if (!token) return;
+    setSavingPlexConfig(true);
+    setError(null);
+    try {
+      await onSavePlexConfig(plexUrlInput, token);
+      setPlexTokenInput('');
+      setShowPlexForm(false);
+      onToast('Plex 접속 정보가 관리자 설정에 저장되었습니다.');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Plex 설정 저장 실패');
+    } finally {
+      setSavingPlexConfig(false);
+    }
+  };
+
+  const handleSyncFromPlex = async () => {
+    setSyncingPlex(true);
+    setError(null);
+    setPlexSyncSummary(null);
+    try {
+      const result = await fetchPlexWatchedUpdates(plexConfig, existingMovies, watchedMap);
+      const added =
+        result.updates.length > 0 ? await onSyncWatchedFromPlex(result.updates) : 0;
+      const summary =
+        added > 0
+          ? `Plex 시청완료 ${result.plexWatchedTotal.toLocaleString()}편 중 미시청 ${added.toLocaleString()}편을 시청 완료로 반영했습니다.`
+          : `Plex 시청완료 ${result.plexWatchedTotal.toLocaleString()}편과 대조 완료 — 새로 반영할 미시청 영화가 없습니다. (일치 ${result.matchedInCatalog.toLocaleString()}편 이미 시청 완료)`;
+      setPlexSyncSummary(summary);
+      onToast(
+        added > 0
+          ? `Plex에서 미시청 영화 ${added}편의 시청 여부를 가져왔습니다.`
+          : '새로 반영할 미시청 영화가 없습니다.'
+      );
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Plex 시청 여부 가져오기 실패');
+    } finally {
+      setSyncingPlex(false);
     }
   };
 
@@ -371,6 +440,90 @@ export function AdminModal({
                 >
                   {savingKey ? '저장 중' : '저장'}
                 </button>
+              </form>
+            )}
+          </div>
+
+          {/* Plex Watched Sync */}
+          <div className="rounded-xl border border-neutral-200 bg-neutral-50 p-3 dark:border-neutral-800 dark:bg-neutral-900/50">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span className="inline-flex items-center gap-1.5 font-medium text-neutral-700 dark:text-neutral-300">
+                <Tv className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
+                <span>
+                  Plex 시청여부 가져오기:{' '}
+                  <strong
+                    className={
+                      plexConfig.token
+                        ? 'text-emerald-600 dark:text-emerald-400'
+                        : 'text-amber-700 dark:text-amber-300'
+                    }
+                  >
+                    {plexConfig.token ? '설정됨' : '미설정'}
+                  </strong>
+                </span>
+              </span>
+
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setShowPlexForm((prev) => !prev)}
+                  className="text-[11px] font-medium text-neutral-500 underline hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white"
+                >
+                  {showPlexForm ? '접기' : plexConfig.token ? '설정 변경' : '서버 설정'}
+                </button>
+                <button
+                  type="button"
+                  disabled={syncingPlex || !plexConfig.token}
+                  onClick={handleSyncFromPlex}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-600 disabled:opacity-50 dark:text-neutral-950 dark:hover:bg-emerald-400"
+                >
+                  {syncingPlex ? (
+                    <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                  ) : (
+                    <RefreshCw className="h-3.5 w-3.5" />
+                  )}
+                  <span>{syncingPlex ? '가져오는 중...' : 'Plex에서 가져오기'}</span>
+                </button>
+              </div>
+            </div>
+
+            {plexSyncSummary && (
+              <p className="mt-2 rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1.5 text-[11px] text-emerald-800 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-200">
+                {plexSyncSummary}
+              </p>
+            )}
+
+            {showPlexForm && (
+              <form onSubmit={handleSavePlexConfig} className="mt-2.5 space-y-2">
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  <input
+                    type="text"
+                    value={plexUrlInput}
+                    onChange={(e) => setPlexUrlInput(e.target.value)}
+                    placeholder="Plex 주소 (예: http://192.168.1.2:32400)"
+                    autoComplete="off"
+                    className="min-w-0 rounded-lg border border-neutral-200 bg-white px-2.5 py-1.5 text-xs text-neutral-900 outline-none focus:border-emerald-500 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-100"
+                  />
+                  <input
+                    type="password"
+                    value={plexTokenInput}
+                    onChange={(e) => setPlexTokenInput(e.target.value)}
+                    placeholder={
+                      plexConfig.token ? '새 X-Plex-Token (유지 시 비워둠)' : 'X-Plex-Token 입력...'
+                    }
+                    autoComplete="off"
+                    className="min-w-0 rounded-lg border border-neutral-200 bg-white px-2.5 py-1.5 text-xs text-neutral-900 outline-none focus:border-emerald-500 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-100"
+                  />
+                </div>
+                <div className="flex justify-end">
+                  <button
+                    type="submit"
+                    disabled={savingPlexConfig || (!plexTokenInput.trim() && !plexConfig.token)}
+                    className="rounded-lg bg-amber-400 px-3 py-1.5 text-xs font-semibold text-neutral-950 hover:bg-amber-300 disabled:opacity-50"
+                  >
+                    {savingPlexConfig ? '저장 중' : 'Plex 설정 저장'}
+                  </button>
+                </div>
               </form>
             )}
           </div>

@@ -383,11 +383,67 @@ export function useWatchedMovies(movies: MovieEntry[]) {
     }
   }, []);
 
+  const markMoviesWatchedBatch = useCallback(
+    async (updates: Array<{ key: string; watchedAt: string }>): Promise<number> => {
+      const nextWatched = { ...watchedRef.current };
+      const nextDeleted = { ...deletedRef.current };
+      let addedCount = 0;
+
+      for (const { key, watchedAt } of updates) {
+        if (nextWatched[key]) continue;
+        let finalWatchedAt = watchedAt;
+        if (nextDeleted[key]) {
+          const deletedMs = Date.parse(nextDeleted[key]) || 0;
+          const plexMs = Date.parse(watchedAt) || 0;
+          finalWatchedAt = new Date(
+            Math.max(plexMs, deletedMs + 1000, Date.now())
+          ).toISOString();
+          delete nextDeleted[key];
+        }
+        nextWatched[key] = { watchedAt: finalWatchedAt };
+        addedCount += 1;
+      }
+
+      if (addedCount === 0) return 0;
+
+      watchedRef.current = nextWatched;
+      deletedRef.current = nextDeleted;
+      setWatchedMap(nextWatched);
+      setDeletedMap(nextDeleted);
+
+      const user = userRef.current;
+      const db = getFirestoreInstance();
+      if (user && db) {
+        const userDocRef = doc(db, 'users', user.uid);
+        setSyncStatus('syncing');
+        setSyncError(null);
+        try {
+          await setDoc(userDocRef, {
+            watched: nextWatched,
+            deleted: nextDeleted,
+            updatedAt: serverTimestamp(),
+          });
+          setSyncStatus('synced');
+          setLastSyncedAt(new Date().toISOString());
+        } catch (err) {
+          const message = formatFirebaseError(err);
+          setSyncStatus('error');
+          setSyncError(message);
+          throw new Error(message);
+        }
+      }
+
+      return addedCount;
+    },
+    []
+  );
+
   return {
     watchedMap,
     isWatched,
     getWatchedDate,
     toggleWatched,
+    markMoviesWatchedBatch,
     firebaseUser,
     authReady,
     isFirebaseConfigured,

@@ -88,9 +88,11 @@ export function App() {
   const [toast, setToast] = useState<string | null>(null);
 
   const {
+    watchedMap,
     isWatched,
     getWatchedDate,
     toggleWatched,
+    markMoviesWatchedBatch,
     firebaseUser,
     isFirebaseConfigured,
     syncStatus,
@@ -108,6 +110,8 @@ export function App() {
     isAdmin,
     tmdbCredential,
     saveTmdbCredential,
+    plexConfig,
+    savePlexConfig,
     addCatalogMovie,
     deleteCatalogMovie,
     restoreCatalogMovie,
@@ -472,6 +476,10 @@ export function App() {
         deletedRecords={deletedRecords}
         tmdbCredential={tmdbCredential}
         onSaveTmdbCredential={saveTmdbCredential}
+        plexConfig={plexConfig}
+        onSavePlexConfig={savePlexConfig}
+        watchedMap={watchedMap}
+        onSyncWatchedFromPlex={markMoviesWatchedBatch}
         onAddMovie={addCatalogMovie}
         onDeleteMovie={deleteCatalogMovie}
         onRestoreMovie={restoreCatalogMovie}

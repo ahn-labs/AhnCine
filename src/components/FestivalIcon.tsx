@@ -13,6 +13,7 @@ interface FestivalIconProps {
  * - berlin: Renée Sintenis Golden Bear standing with left arm raised on pedestal
  * - blue_dragon: Blue Dragon Goddess holding circular dragon medallion overhead
  * - cesar: César compressed geometric bronze sculpture on pedestal
+ * - bafta: BAFTA bronze theatrical mask on pedestal
  */
 export function FestivalIcon({ festival, className = 'h-3.5 w-3.5' }: FestivalIconProps) {
   switch (festival) {
@@ -99,6 +100,20 @@ export function FestivalIcon({ festival, className = 'h-3.5 w-3.5' }: FestivalIc
           {/* César compressed geometric bronze sculpture */}
           <path d="M8.5 3.5h7v3.2h-1.2v2.1h1.7v4.5h-1.3v2.5h1.1V19H8.2v-3.2h1.1v-2.5H8V8.8h1.7V6.7H8.5V3.5Z" />
           <rect x="7" y="19.8" width="10" height="2" rx="0.6" />
+        </svg>
+      );
+
+    case 'bafta':
+      return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+          {/* BAFTA bronze theatrical mask on pedestal */}
+          <path
+            fillRule="evenodd"
+            clipRule="evenodd"
+            d="M12 2.5C8.1 2.5 5.4 5.2 5.4 9.1c0 4.4 2.8 8 6.6 8.3 3.8-.3 6.6-3.9 6.6-8.3 0-3.9-2.7-6.6-6.6-6.6ZM8.3 8.8c0-.9.8-1.5 1.8-1.4.8.1 1.4.7 1.4 1.4 0 .7-.7 1.2-1.6 1.2-.9 0-1.6-.5-1.6-1.2Zm4.2 0c0-.7.6-1.3 1.4-1.4 1-.1 1.8.5 1.8 1.4 0 .7-.7 1.2-1.6 1.2-.9 0-1.6-.5-1.6-1.2Zm-3 4.1c.6-.7 1.5-1.1 2.5-1.1s1.9.4 2.5 1.1c.3.4-.1 1-.6 1-.5 0-1.1-.3-1.9-.3s-1.4.3-1.9.3c-.5 0-.9-.6-.6-1Z"
+          />
+          <rect x="10.8" y="17.1" width="2.4" height="2.4" />
+          <rect x="6.5" y="19.5" width="11" height="2.2" rx="0.6" />
         </svg>
       );
   }

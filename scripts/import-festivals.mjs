@@ -44,6 +44,12 @@ const FESTIVAL_SOURCES = [
     category: '최우수 작품상',
     tier: 'grand',
   },
+  {
+    festival: 'bafta',
+    file: 'bafta_best_film_winners.csv',
+    category: '최우수 작품상',
+    tier: 'grand',
+  },
 ];
 
 function parseCsvLine(line) {

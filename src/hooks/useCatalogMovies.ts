@@ -16,6 +16,7 @@ import type {
   MovieEntry,
 } from '../types/movie';
 import { formatFirebaseError, getFirestoreInstance } from '../utils/firebase';
+import type { PlexConfig } from '../utils/plexClient';
 
 const ADMIN_EMAIL = 'zeal4gsm@gmail.com';
 
@@ -89,6 +90,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
   const [deletedRecords, setDeletedRecords] = useState<DeletedCatalogRecord[]>([]);
   const [isAdminDoc, setIsAdminDoc] = useState(false);
   const [tmdbCredential, setTmdbCredential] = useState('');
+  const [plexConfig, setPlexConfig] = useState<PlexConfig>({ url: '', token: '' });
 
   const isEmailAdmin =
     Boolean(firebaseUser?.email) && firebaseUser!.email!.toLowerCase() === ADMIN_EMAIL;
@@ -152,6 +154,7 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     if (!firebaseUser || !db) {
       setIsAdminDoc(false);
       setTmdbCredential('');
+      setPlexConfig({ url: '', token: '' });
       return;
     }
 
@@ -169,10 +172,20 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
 
       if (isEmailAdmin || hasAdminDoc) {
         try {
-          const cfgSnap = await getDoc(doc(db, 'admin_config', 'tmdb'));
+          const [cfgSnap, plexSnap] = await Promise.all([
+            getDoc(doc(db, 'admin_config', 'tmdb')),
+            getDoc(doc(db, 'admin_config', 'plex')),
+          ]);
           if (active && cfgSnap.exists()) {
             const cred = cfgSnap.data()?.credential;
             if (typeof cred === 'string') setTmdbCredential(cred);
+          }
+          if (active && plexSnap.exists()) {
+            const pData = plexSnap.data();
+            setPlexConfig({
+              url: typeof pData?.url === 'string' ? pData.url : '',
+              token: typeof pData?.token === 'string' ? pData.token : '',
+            });
           }
         } catch {
           // Optional config may not exist yet
@@ -291,6 +304,25 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
         { merge: true }
       );
       setTmdbCredential(trimmed);
+    } catch (err) {
+      throw new Error(formatFirebaseError(err));
+    }
+  }, []);
+
+  const savePlexConfig = useCallback(async (url: string, token: string) => {
+    const db = getFirestoreInstance();
+    if (!db) throw new Error('Firebase가 설정되지 않았습니다.');
+    const nextConfig: PlexConfig = {
+      url: url.trim().replace(/\/+$/, ''),
+      token: token.trim(),
+    };
+    try {
+      await setDoc(
+        doc(db, 'admin_config', 'plex'),
+        { ...nextConfig, updatedAt: serverTimestamp() },
+        { merge: true }
+      );
+      setPlexConfig(nextConfig);
     } catch (err) {
       throw new Error(formatFirebaseError(err));
     }
@@ -417,6 +449,8 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     isAdmin,
     tmdbCredential,
     saveTmdbCredential,
+    plexConfig,
+    savePlexConfig,
     addCatalogMovie,
     deleteCatalogMovie,
     restoreCatalogMovie,

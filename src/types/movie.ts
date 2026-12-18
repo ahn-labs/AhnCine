@@ -4,7 +4,8 @@ export type FestivalId =
   | 'venice'
   | 'berlin'
   | 'blue_dragon'
-  | 'cesar';
+  | 'cesar'
+  | 'bafta';
 
 export type ListId =
   | 'bbc_21c'

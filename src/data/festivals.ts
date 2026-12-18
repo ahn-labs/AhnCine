@@ -16,6 +16,7 @@ export const FESTIVAL_ORDER: FestivalId[] = [
   'berlin',
   'blue_dragon',
   'cesar',
+  'bafta',
 ];
 
 export function pickPrimaryAward(
@@ -83,5 +84,14 @@ export const FESTIVALS: Record<FestivalId, FestivalMeta> = {
     accentColor: '#a78bfa',
     badgeClass:
       'bg-violet-50 text-violet-800 border-violet-300 dark:bg-violet-500/20 dark:text-violet-300 dark:border-violet-400/30',
+  },
+  bafta: {
+    id: 'bafta',
+    name: '영국 아카데미 (BAFTA)',
+    shortName: 'BAFTA',
+    country: '영국',
+    accentColor: '#14b8a6',
+    badgeClass:
+      'bg-teal-50 text-teal-800 border-teal-300 dark:bg-teal-500/20 dark:text-teal-300 dark:border-teal-400/30',
   },
 };

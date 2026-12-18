@@ -396,6 +396,12 @@
         "ceremony_year": 2026,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2026,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -1007,6 +1013,46 @@
     "kinolights_id": 4576
   },
   {
+    "tmdb_id": 974576,
+    "id": "974576",
+    "imdb_id": "tt20215234",
+    "title": "콘클라베",
+    "original_title": "Conclave",
+    "title_en": "Conclave",
+    "release_year": 2024,
+    "directors": [
+      "에드워드 버거"
+    ],
+    "directors_en": [
+      "Edward Berger"
+    ],
+    "poster_path": "/p1ELcxvzCa1uSCpRfDs4KddGn4x.jpg",
+    "backdrop_path": "/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
+    "overview": "교황의 예기치 못한 죽음 이후 새로운 교황을 선출하는 콘클라베가 시작되고, 로렌스는 단장으로서 선거를 총괄하게 된다. 한편 당선에 유력했던 후보들이 스캔들에 휘말리면서 교활한 음모와 탐욕이 수면 위로 드러나는데…",
+    "runtime": 120,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "스릴러"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2025,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.4,
+    "imdb_votes": 292764,
+    "kinolights_id": 138720
+  },
+  {
     "tmdb_id": 1159206,
     "id": "1159206",
     "title": "파더 마더 시스터 브라더",
@@ -1594,6 +1640,12 @@
         "ceremony_year": 2024,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2024,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [
@@ -2028,6 +2080,45 @@
     "imdb_rating": 6.6,
     "imdb_votes": 81597,
     "kinolights_id": 117514
+  },
+  {
+    "tmdb_id": 49046,
+    "id": "49046",
+    "imdb_id": "tt1016150",
+    "title": "서부 전선 이상 없다",
+    "original_title": "Im Westen nichts Neues",
+    "title_en": "All Quiet on the Western Front",
+    "release_year": 2022,
+    "directors": [
+      "에드워드 버거"
+    ],
+    "directors_en": [
+      "Edward Berger"
+    ],
+    "poster_path": "/gH4UTm1wY6HWiv1UBkT7IkiIxjD.jpg",
+    "backdrop_path": "/xBwtP27cx8WfjHJVFkpuV6F1RES.jpg",
+    "overview": "제1차 세계대전 당시 서부전선에서 싸운 독일군 청년의 강렬한 이야기.  젊은 사병과 전우들은 참호 속에서 사투를 벌이며,  처음 전쟁에 대해 느꼈던 환상과 도취감이  어떻게 절망과 공포로 변해가는지를 생생하게 체험한다.",
+    "runtime": 147,
+    "countries": [
+      "Germany"
+    ],
+    "genres": [
+      "전쟁",
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2023,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.8,
+    "imdb_votes": 352298,
+    "kinolights_id": 115070
   },
   {
     "tmdb_id": 747188,
@@ -2957,6 +3048,48 @@
     "kinolights_id": 114865
   },
   {
+    "tmdb_id": 600583,
+    "id": "600583",
+    "imdb_id": "tt10293406",
+    "title": "파워 오브 도그",
+    "original_title": "The Power of the Dog",
+    "title_en": "The Power of the Dog",
+    "release_year": 2021,
+    "directors": [
+      "제인 캠피온"
+    ],
+    "directors_en": [
+      "Jane Campion"
+    ],
+    "poster_path": "/fCoAzzfXniaYzz4JcFWT5yZmXh9.jpg",
+    "backdrop_path": "/gAsHuCQMN7mv4uFIvM4ACQ09hPr.jpg",
+    "overview": "사람들을 억누르면서도 사람들을 끌어당기는 묘한 매력의 목장주. 그의 동생이 새로운 부인과 아들을 집으로 데려오자, 그들을 잔인하게 조롱하고 괴롭힌다. 예상치 못한 일이 그곳을 덮칠 때까지.",
+    "runtime": 127,
+    "countries": [
+      "Australia",
+      "Canada",
+      "New Zealand",
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "서부"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2022,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 6.8,
+    "imdb_votes": 246313,
+    "kinolights_id": 98947
+  },
+  {
     "tmdb_id": 532639,
     "id": "532639",
     "imdb_id": "tt4593060",
@@ -3257,6 +3390,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 2021,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 2021,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -3987,6 +4126,49 @@
     "kinolights_id": 98169
   },
   {
+    "tmdb_id": 530915,
+    "id": "530915",
+    "imdb_id": "tt8579674",
+    "title": "1917",
+    "original_title": "1917",
+    "title_en": "1917",
+    "release_year": 2019,
+    "directors": [
+      "샘 멘데스"
+    ],
+    "directors_en": [
+      "Sam Mendes"
+    ],
+    "poster_path": "/u2oRQqUashBBIj5UNeOd5TN0bmB.jpg",
+    "backdrop_path": "/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+    "overview": "제1차 세계대전이 한창인 1917년 4월 6일. 독일군에 의해 모든 통신망이 파괴된 상황 속에서 서부전선의 영국군 병사 스코필드와 블레이크에게 하나의 미션이 주어졌다. 독일군의 함정에 빠진 영국군 부대의 수장 매켄지 중령에게 에린무어 장군의 공격 중지 명령을 전달하라는 것. 블레이크는 데본셔 연대에 있는 형을 구하기 위해 기꺼이 임무를 수행한다. 동료인 스코필드는 처음엔 당황스러워하지만 이내 1600명의 동료들을 구하기 위해 전쟁터 한가운데를 가로지르는 여정에 동참한다.",
+    "runtime": 119,
+    "countries": [
+      "United States",
+      "United Kingdom",
+      "Spain",
+      "India"
+    ],
+    "genres": [
+      "전쟁",
+      "드라마",
+      "역사"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2020,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 8.2,
+    "imdb_votes": 795419,
+    "kinolights_id": 76903
+  },
+  {
     "tmdb_id": 496243,
     "id": "496243",
     "title": "기생충",
@@ -4502,6 +4684,64 @@
     "director_collections": [],
     "title_en": "The Lighthouse",
     "kinolights_id": 75637
+  },
+  {
+    "tmdb_id": 426426,
+    "id": "426426",
+    "title": "로마",
+    "original_title": "Roma",
+    "release_year": 2018,
+    "directors": [
+      "알폰소 쿠아론"
+    ],
+    "directors_en": [
+      "Alfonso Cuarón"
+    ],
+    "poster_path": "/6TLjpyINLAL7gwlU4mZeoEPcX4c.jpg",
+    "backdrop_path": "/zl9uqCl5iUSb50sTk2BPzw6bJnU.jpg",
+    "overview": "1970년 멕시코시티의 로마 지구에서 가사노동자로 일하는 클레오는 소피아의 네 아이를 챙기고 집안일을 도맡는다. 바쁜 하루 중에도 동료 아델라와 수다를 나누고 남자 친구 페르민을 만나며 소박한 즐거움을 이어 간다. 출장으로 소피아의 남편이 집을 비우면서 불안이 감돌지만, 아이들의 생활을 돌보는 일은 멈출 수 없다. 그러던 중 임신을 의심한 클레오가 페르민에게 이야기를 꺼내자, 그는 대답을 피한 채 그녀를 혼자 남겨 둔다. 앞날이 두려운 클레오는 소피아에게 사실을 알리고, 서로 다른 처지에 있는 두 여성은 각자의 관계가 흔들리는 시간을 함께 견디게 된다. 도시의 시위와 충돌이 일상까지 위협하는 가운데, 남을 보살피던 클레오에게도 자신을 위한 선택과 도움이 절실해진다.",
+    "runtime": 135,
+    "countries": [
+      "United Kingdom",
+      "United States",
+      "Mexico"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2019,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "venice",
+        "ceremony_year": 2018,
+        "category": "황금사자상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [
+      {
+        "list": "nyt_21c",
+        "rank": 46
+      },
+      {
+        "list": "ldj_5star",
+        "rank": null,
+        "note": "특정한 시공간 속의 개인적 추억에 감동 넘치는 보편성의 날개를 달아준 기술, 예술, 마술."
+      }
+    ],
+    "imdb_id": "tt6155172",
+    "imdb_rating": 7.6,
+    "imdb_votes": 180706,
+    "director_collections": [
+      "alfonso_cuaron"
+    ],
+    "title_en": "Roma",
+    "kinolights_id": 68294
   },
   {
     "tmdb_id": 530385,
@@ -5319,58 +5559,6 @@
     "kinolights_id": 62264
   },
   {
-    "tmdb_id": 426426,
-    "id": "426426",
-    "title": "로마",
-    "original_title": "Roma",
-    "release_year": 2018,
-    "directors": [
-      "알폰소 쿠아론"
-    ],
-    "directors_en": [
-      "Alfonso Cuarón"
-    ],
-    "poster_path": "/6TLjpyINLAL7gwlU4mZeoEPcX4c.jpg",
-    "backdrop_path": "/zl9uqCl5iUSb50sTk2BPzw6bJnU.jpg",
-    "overview": "1970년 멕시코시티의 로마 지구에서 가사노동자로 일하는 클레오는 소피아의 네 아이를 챙기고 집안일을 도맡는다. 바쁜 하루 중에도 동료 아델라와 수다를 나누고 남자 친구 페르민을 만나며 소박한 즐거움을 이어 간다. 출장으로 소피아의 남편이 집을 비우면서 불안이 감돌지만, 아이들의 생활을 돌보는 일은 멈출 수 없다. 그러던 중 임신을 의심한 클레오가 페르민에게 이야기를 꺼내자, 그는 대답을 피한 채 그녀를 혼자 남겨 둔다. 앞날이 두려운 클레오는 소피아에게 사실을 알리고, 서로 다른 처지에 있는 두 여성은 각자의 관계가 흔들리는 시간을 함께 견디게 된다. 도시의 시위와 충돌이 일상까지 위협하는 가운데, 남을 보살피던 클레오에게도 자신을 위한 선택과 도움이 절실해진다.",
-    "runtime": 135,
-    "countries": [
-      "United Kingdom",
-      "United States",
-      "Mexico"
-    ],
-    "genres": [
-      "드라마"
-    ],
-    "awards": [
-      {
-        "festival": "venice",
-        "ceremony_year": 2018,
-        "category": "황금사자상",
-        "tier": "grand"
-      }
-    ],
-    "lists": [
-      {
-        "list": "nyt_21c",
-        "rank": 46
-      },
-      {
-        "list": "ldj_5star",
-        "rank": null,
-        "note": "특정한 시공간 속의 개인적 추억에 감동 넘치는 보편성의 날개를 달아준 기술, 예술, 마술."
-      }
-    ],
-    "imdb_id": "tt6155172",
-    "imdb_rating": 7.6,
-    "imdb_votes": 180706,
-    "director_collections": [
-      "alfonso_cuaron"
-    ],
-    "title_en": "Roma",
-    "kinolights_id": 68294
-  },
-  {
     "tmdb_id": 491584,
     "id": "491584",
     "title": "버닝",
@@ -5540,6 +5728,46 @@
     ],
     "title_en": "The Shape of Water",
     "kinolights_id": 61914
+  },
+  {
+    "tmdb_id": 359940,
+    "id": "359940",
+    "imdb_id": "tt5027774",
+    "title": "쓰리 빌보드",
+    "original_title": "Three Billboards Outside Ebbing, Missouri",
+    "title_en": "Three Billboards Outside Ebbing, Missouri",
+    "release_year": 2017,
+    "directors": [
+      "마틴 맥도나"
+    ],
+    "directors_en": [
+      "Martin McDonagh"
+    ],
+    "poster_path": "/5z6uHS30VhInm2MDkbVoa0SegLJ.jpg",
+    "backdrop_path": "/oQHF0Y4gCw6VdPmapjsbZoxY2ht.jpg",
+    "overview": "딸이 잔혹하게 살해된 뒤에도 범인을 잡지 못하자, 밀드레드는 미주리의 작은 마을 외곽에 버려진 광고판 세 개를 빌린다. 그녀가 큼직하게 적어 넣은 문구는 사건을 방치한 경찰과 월러비 서장을 공개적으로 추궁하며 잠잠해진 관심을 다시 끌어모은다. 하지만 주민들은 존경받는 서장을 공격하는 광고에 불쾌해하고, 경찰관 딕슨은 밀드레드와 주변 사람들을 거칠게 압박한다. 밀드레드는 물러설 생각이 없지만, 이 싸움은 아들과의 관계와 이미 상처 입은 일상에도 새로운 부담을 남긴다. 딸을 위한 절박한 요구가 이웃들의 반발과 맞부딪히면서 작은 마을에는 서로를 향한 분노가 번져 간다. 누구도 원하는 답을 내놓지 않는 동안, 세 개의 광고판은 감추고 싶었던 상처를 계속 드러낸다.",
+    "runtime": 115,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "genres": [
+      "범죄",
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2018,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 8.1,
+    "imdb_votes": 622864,
+    "kinolights_id": 62122
   },
   {
     "tmdb_id": 487850,
@@ -6148,6 +6376,52 @@
     ],
     "title_en": "Dunkirk",
     "kinolights_id": 1443
+  },
+  {
+    "tmdb_id": 313369,
+    "id": "313369",
+    "title": "라라랜드",
+    "original_title": "La La Land",
+    "release_year": 2016,
+    "directors": [
+      "데이미언 셔젤"
+    ],
+    "directors_en": [
+      "Damien Chazelle"
+    ],
+    "poster_path": "/ad9ndytwOckyShSc0A6tx1rZRkW.jpg",
+    "backdrop_path": "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+    "overview": "차들로 빽빽이 들어찬 LA의 고속도로. 거북이 걸음이던 도로가 뚫리기 시작하지만 미아 지금 손에 든 연기 오디션 대본을 놓지 못한다. 세바스찬은 경적을 누르며 미아를 노려보고는 사라진다. 악연의 시작. 이후 미아는 감미로운 피아노 선율에 이끌려 재즈바로 향하는데, 연주자가 바로 세바스찬이다. 미아가 세바스찬에게 인사를 건네려고 다가가던 순간은 하필 그가 재즈바의 레퍼토리를 무시하고 연주한 탓에 해고된 직후. 세바스찬은 인사를 건네려 다가온 미아를 쌩하니 스쳐 지나가버린다. 세 번째로 두 사람은 파티에 온 손님과 출장 밴드의 키보드 연주자로 다시 만나는데...",
+    "runtime": 127,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2017,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [
+      {
+        "list": "ldj_5star",
+        "rank": null,
+        "note": "달콤쌉싸름한 그 모든 감정에 화룡점정하는 마법 같은 순간."
+      }
+    ],
+    "imdb_id": "tt3783958",
+    "imdb_rating": 8,
+    "imdb_votes": 787517,
+    "director_collections": [],
+    "title_en": "La La Land",
+    "kinolights_id": 2184
   },
   {
     "tmdb_id": 391713,
@@ -7040,43 +7314,47 @@
     "kinolights_id": 6351
   },
   {
-    "tmdb_id": 313369,
-    "id": "313369",
-    "title": "라라랜드",
-    "original_title": "La La Land",
-    "release_year": 2016,
+    "tmdb_id": 281957,
+    "id": "281957",
+    "imdb_id": "tt1663202",
+    "title": "레버넌트: 죽음에서 돌아온 자",
+    "original_title": "The Revenant",
+    "title_en": "The Revenant",
+    "release_year": 2015,
     "directors": [
-      "데이미언 셔젤"
+      "알레한드로 곤살레스 이냐리투"
     ],
     "directors_en": [
-      "Damien Chazelle"
+      "Alejandro G. Iñárritu"
     ],
-    "poster_path": "/ad9ndytwOckyShSc0A6tx1rZRkW.jpg",
-    "backdrop_path": "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
-    "overview": "차들로 빽빽이 들어찬 LA의 고속도로. 거북이 걸음이던 도로가 뚫리기 시작하지만 미아 지금 손에 든 연기 오디션 대본을 놓지 못한다. 세바스찬은 경적을 누르며 미아를 노려보고는 사라진다. 악연의 시작. 이후 미아는 감미로운 피아노 선율에 이끌려 재즈바로 향하는데, 연주자가 바로 세바스찬이다. 미아가 세바스찬에게 인사를 건네려고 다가가던 순간은 하필 그가 재즈바의 레퍼토리를 무시하고 연주한 탓에 해고된 직후. 세바스찬은 인사를 건네려 다가온 미아를 쌩하니 스쳐 지나가버린다. 세 번째로 두 사람은 파티에 온 손님과 출장 밴드의 키보드 연주자로 다시 만나는데...",
-    "runtime": 127,
+    "poster_path": "/8LqhLTQHb3fJn4ddZtQva03cKC.jpg",
+    "backdrop_path": "/hEQYZq2CDB2LSJVxxlazdBOKeyW.jpg",
+    "overview": "1823년 북아메리카, 모피 사냥꾼들의 길잡이 휴 글래스는 아들 호크와 함께 황야를 지나며 일행의 귀환을 이끈다. 습격을 피해 이동하던 중 회색곰에게 크게 다친 그는 걷지도 못한 채, 동료들의 도움 없이는 버틸 수 없는 상태가 된다. 대장은 글래스를 돌볼 사람들에게 보수를 약속하지만, 남기로 한 피츠제럴드는 기다림보다 자신의 안전과 돈을 우선한다. 동료의 배신으로 아들마저 잃고 땅에 버려진 글래스는 가까스로 몸을 일으켜, 자신을 죽은 사람으로 만든 자의 흔적을 좇는다. 상처와 굶주림, 추위가 걸음마다 앞을 막고, 황야에서 마주치는 사람들 역시 아군인지 적인지 알 수 없다. 배신자에게 닿기 전에 먼저 오늘을 살아내야 하는 그는 남은 힘을 모두 끌어모아 앞으로 나아간다.",
+    "runtime": 156,
     "countries": [
+      "Canada",
+      "Hong Kong SAR China",
+      "Taiwan",
       "United States"
     ],
     "genres": [
-      "코미디",
+      "서부",
       "드라마",
-      "로맨스"
+      "모험"
     ],
-    "awards": [],
-    "lists": [
+    "awards": [
       {
-        "list": "ldj_5star",
-        "rank": null,
-        "note": "달콤쌉싸름한 그 모든 감정에 화룡점정하는 마법 같은 순간."
+        "festival": "bafta",
+        "ceremony_year": 2016,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
-    "imdb_id": "tt3783958",
-    "imdb_rating": 8,
-    "imdb_votes": 787517,
+    "lists": [],
     "director_collections": [],
-    "title_en": "La La Land",
-    "kinolights_id": 2184
+    "imdb_rating": 8,
+    "imdb_votes": 971677,
+    "kinolights_id": 10403
   },
   {
     "tmdb_id": 267935,
@@ -8086,6 +8364,57 @@
     "kinolights_id": 16280
   },
   {
+    "tmdb_id": 85350,
+    "id": "85350",
+    "title": "보이후드",
+    "original_title": "Boyhood",
+    "release_year": 2014,
+    "directors": [
+      "리처드 링클레이터"
+    ],
+    "directors_en": [
+      "Richard Linklater"
+    ],
+    "poster_path": "/8sF4DESzpmkS3ed2nrzjBcr3u86.jpg",
+    "backdrop_path": "/qRwkMMZhQRKM4uDaXpd2XbZZmkE.jpg",
+    "overview": "텍사스에서 엄마 올리비아와 누나 사만다와 함께 사는 여섯 살 메이슨에게, 세상은 아직 궁금한 것들로 가득하다. 따로 사는 아빠와 보내는 시간은 즐겁지만, 엄마의 공부와 일 때문에 집을 옮길 때마다 익숙한 친구들과 헤어져야 한다. 엄마의 새로운 결혼과 달라지는 가족 관계 속에서 메이슨은 어른들의 선택이 자신의 일상까지 바꾼다는 것을 알아간다. 학교에서 만나는 친구들, 처음 가까워진 이성, 카메라로 바라본 풍경은 말수가 적던 소년에게 조금씩 다른 가능성을 보여 준다. 몸과 생각이 자라는 동안 가족에게 기대고 싶은 마음과 자신만의 길을 찾고 싶은 마음도 나란히 커진다. 당장 특별해 보이지 않던 하루들이 쌓이며, 메이슨은 누구의 계획에도 없는 자신의 다음 장면을 기다린다.",
+    "runtime": 165,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2015,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [
+      {
+        "list": "bbc_21c",
+        "rank": 5
+      },
+      {
+        "list": "nyt_21c",
+        "rank": 23
+      },
+      {
+        "list": "ldj_5star",
+        "rank": null
+      }
+    ],
+    "imdb_id": "tt1065073",
+    "imdb_rating": 7.9,
+    "imdb_votes": 385237,
+    "director_collections": [],
+    "title_en": "Boyhood",
+    "kinolights_id": 16148
+  },
+  {
     "tmdb_id": 167073,
     "id": "167073",
     "title": "브루클린",
@@ -8894,6 +9223,12 @@
         "ceremony_year": 2014,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2014,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [
@@ -9065,50 +9400,6 @@
     "director_collections": [],
     "title_en": "The Attorney",
     "kinolights_id": 3526
-  },
-  {
-    "tmdb_id": 85350,
-    "id": "85350",
-    "title": "보이후드",
-    "original_title": "Boyhood",
-    "release_year": 2014,
-    "directors": [
-      "리처드 링클레이터"
-    ],
-    "directors_en": [
-      "Richard Linklater"
-    ],
-    "poster_path": "/8sF4DESzpmkS3ed2nrzjBcr3u86.jpg",
-    "backdrop_path": "/qRwkMMZhQRKM4uDaXpd2XbZZmkE.jpg",
-    "overview": "텍사스에서 엄마 올리비아와 누나 사만다와 함께 사는 여섯 살 메이슨에게, 세상은 아직 궁금한 것들로 가득하다. 따로 사는 아빠와 보내는 시간은 즐겁지만, 엄마의 공부와 일 때문에 집을 옮길 때마다 익숙한 친구들과 헤어져야 한다. 엄마의 새로운 결혼과 달라지는 가족 관계 속에서 메이슨은 어른들의 선택이 자신의 일상까지 바꾼다는 것을 알아간다. 학교에서 만나는 친구들, 처음 가까워진 이성, 카메라로 바라본 풍경은 말수가 적던 소년에게 조금씩 다른 가능성을 보여 준다. 몸과 생각이 자라는 동안 가족에게 기대고 싶은 마음과 자신만의 길을 찾고 싶은 마음도 나란히 커진다. 당장 특별해 보이지 않던 하루들이 쌓이며, 메이슨은 누구의 계획에도 없는 자신의 다음 장면을 기다린다.",
-    "runtime": 165,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "드라마"
-    ],
-    "awards": [],
-    "lists": [
-      {
-        "list": "bbc_21c",
-        "rank": 5
-      },
-      {
-        "list": "nyt_21c",
-        "rank": 23
-      },
-      {
-        "list": "ldj_5star",
-        "rank": null
-      }
-    ],
-    "imdb_id": "tt1065073",
-    "imdb_rating": 7.9,
-    "imdb_votes": 385237,
-    "director_collections": [],
-    "title_en": "Boyhood",
-    "kinolights_id": 16148
   },
   {
     "tmdb_id": 110390,
@@ -10302,6 +10593,12 @@
         "ceremony_year": 2013,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2013,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -11206,6 +11503,12 @@
       },
       {
         "festival": "cesar",
+        "ceremony_year": 2012,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 2012,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -12361,6 +12664,12 @@
         "ceremony_year": 2011,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2011,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -13395,6 +13704,12 @@
         "ceremony_year": 2010,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2010,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [
@@ -13813,6 +14128,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 2009,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 2009,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -15024,6 +15345,47 @@
     "kinolights_id": 5008
   },
   {
+    "tmdb_id": 4347,
+    "id": "4347",
+    "imdb_id": "tt0783233",
+    "title": "어톤먼트",
+    "original_title": "Atonement",
+    "title_en": "Atonement",
+    "release_year": 2007,
+    "directors": [
+      "조 라이트"
+    ],
+    "directors_en": [
+      "Joe Wright"
+    ],
+    "poster_path": "/xOwDTYsUUNriE7e9LauxB7k581J.jpg",
+    "backdrop_path": "/ffKYRCEVOzpb5y4tA7VW1DwhQw9.jpg",
+    "overview": "1935년 영국, 시골 저택에 머무는 세실리아와 가정부의 아들 로비는 서로에게 품어온 감정을 쉽게 드러내지 못한다. 신분의 차이와 어색한 말들이 두 사람을 가로막던 사이, 세실리아의 어린 동생 브라이오니는 우연히 본 장면을 자신만의 이야기로 받아들인다. 잘못 전달된 편지와 오해가 겹치고 저택에서 끔찍한 사건이 벌어지자, 소녀의 확신은 로비에게 돌이킬 수 없는 누명을 씌운다. 사랑을 확인한 순간 헤어지게 된 두 사람 앞에는 곧 유럽을 휩쓰는 전쟁마저 다가온다. 간호사가 된 세실리아는 다시 만날 약속을 붙들고, 전장에 선 로비는 그녀에게 돌아가겠다는 마음으로 하루를 버틴다. 한 사람의 말로 어긋난 시간이 세 사람의 삶을 가로질러, 끝나지 않는 기다림과 후회로 이어진다.",
+    "runtime": 122,
+    "countries": [
+      "France",
+      "United Kingdom",
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2008,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.8,
+    "imdb_votes": 336703,
+    "kinolights_id": 11070
+  },
+  {
     "tmdb_id": 7347,
     "id": "7347",
     "title": "엘리트 스쿼드",
@@ -15440,6 +15802,47 @@
     "lists": [],
     "title_en": "The Darjeeling Limited",
     "kinolights_id": 47612
+  },
+  {
+    "tmdb_id": 1165,
+    "id": "1165",
+    "imdb_id": "tt0436697",
+    "title": "더 퀸",
+    "original_title": "The Queen",
+    "title_en": "The Queen",
+    "release_year": 2006,
+    "directors": [
+      "스티븐 프리어스"
+    ],
+    "directors_en": [
+      "Stephen Frears"
+    ],
+    "poster_path": "/AvD64jvqHYiASAoTH7evB8qVwFw.jpg",
+    "backdrop_path": "/rGtA5izCGzWHXt3l7sfzv5Vr6xA.jpg",
+    "overview": "1997년 여름, 다이애나가 파리의 교통사고로 사망하자 영국 전역은 충격과 슬픔에 잠긴다. 엘리자베스 2세는 이미 왕실을 떠난 며느리의 죽음을 가족의 일로 받아들이고, 어머니를 잃은 손자들을 보호하며 발모럴에 머문다. 그러나 궁전 앞에 꽃을 바치는 시민들은 여왕의 공개적인 애도를 기다리고, 왕실의 침묵을 향한 언론의 비판도 거세진다. 취임한 지 얼마 되지 않은 총리 토니 블레어는 대중의 감정에 응답하면서 전통을 중시하는 여왕을 설득하려 애쓴다. 오랫동안 의무와 절제를 지켜온 여왕에게 총리의 조언은 익숙한 왕실의 방식과 달라 받아들이기 어렵다. 사적인 슬픔을 지키려는 선택이 공적인 위기로 번지는 가운데, 두 지도자는 왕실과 국민 사이에 벌어진 거리를 좁힐 길을 찾는다.",
+    "runtime": 103,
+    "countries": [
+      "France",
+      "Italy",
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "역사"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2007,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.3,
+    "imdb_votes": 120704,
+    "kinolights_id": 48174
   },
   {
     "tmdb_id": 1991,
@@ -16602,6 +17005,63 @@
     "kinolights_id": 65349
   },
   {
+    "tmdb_id": 142,
+    "id": "142",
+    "title": "브로크백 마운틴",
+    "original_title": "Brokeback Mountain",
+    "release_year": 2005,
+    "directors": [
+      "리안"
+    ],
+    "directors_en": [
+      "Ang Lee"
+    ],
+    "poster_path": "/o5oQC9GxEfClgnHvabpvGhkUoqe.jpg",
+    "backdrop_path": "/vXzqV2RtJlT9WhNEM4NYWCEC6ZI.jpg",
+    "overview": "1963년 와이오밍의 브로크백 마운틴에서 양 떼를 돌보게 된 에니스와 잭은 외딴 산중에서 함께 생활한다. 말수가 적은 에니스와 거침없는 잭은 일을 나누고 긴 밤을 보내면서 감춰왔던 외로움을 서로에게 털어놓는다. 가까워진 마음이 예상하지 못한 사랑으로 이어지지만, 방목철이 끝나자 두 사람은 그 감정을 설명하지 못한 채 각자의 생활로 돌아간다. 결혼하고 가정을 꾸린 뒤 다시 만난 이들은 산에서 느꼈던 마음이 시간이 흘러도 사라지지 않았음을 확인한다. 함께 살기를 꿈꾸는 잭과 가족, 주변의 시선을 두려워하는 에니스 사이에는 사랑만으로 좁히기 어려운 간격이 생긴다. 짧은 만남과 긴 기다림을 이어가며, 두 사람은 세상에 말할 수 없는 관계를 저마다 다른 방식으로 지키려 한다.",
+    "runtime": 135,
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2006,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "venice",
+        "ceremony_year": 2005,
+        "category": "황금사자상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [
+      {
+        "list": "bbc_21c",
+        "rank": 40
+      },
+      {
+        "list": "nyt_21c",
+        "rank": 17
+      }
+    ],
+    "imdb_id": "tt0388795",
+    "imdb_rating": 7.7,
+    "imdb_votes": 424926,
+    "director_collections": [
+      "ang_lee"
+    ],
+    "title_en": "Brokeback Mountain",
+    "kinolights_id": 8831
+  },
+  {
     "tmdb_id": 2266,
     "id": "2266",
     "imdb_id": "tt0401711",
@@ -17655,55 +18115,46 @@
     "kinolights_id": 5426
   },
   {
-    "tmdb_id": 142,
-    "id": "142",
-    "title": "브로크백 마운틴",
-    "original_title": "Brokeback Mountain",
-    "release_year": 2005,
+    "tmdb_id": 2567,
+    "id": "2567",
+    "imdb_id": "tt0338751",
+    "imdb_rating": 7.5,
+    "imdb_votes": 416166,
+    "title": "에비에이터",
+    "original_title": "The Aviator",
+    "release_year": 2004,
     "directors": [
-      "리안"
+      "마틴 스콜세지"
     ],
     "directors_en": [
-      "Ang Lee"
+      "Martin Scorsese"
     ],
-    "poster_path": "/o5oQC9GxEfClgnHvabpvGhkUoqe.jpg",
-    "backdrop_path": "/vXzqV2RtJlT9WhNEM4NYWCEC6ZI.jpg",
-    "overview": "1963년 와이오밍의 브로크백 마운틴에서 양 떼를 돌보게 된 에니스와 잭은 외딴 산중에서 함께 생활한다. 말수가 적은 에니스와 거침없는 잭은 일을 나누고 긴 밤을 보내면서 감춰왔던 외로움을 서로에게 털어놓는다. 가까워진 마음이 예상하지 못한 사랑으로 이어지지만, 방목철이 끝나자 두 사람은 그 감정을 설명하지 못한 채 각자의 생활로 돌아간다. 결혼하고 가정을 꾸린 뒤 다시 만난 이들은 산에서 느꼈던 마음이 시간이 흘러도 사라지지 않았음을 확인한다. 함께 살기를 꿈꾸는 잭과 가족, 주변의 시선을 두려워하는 에니스 사이에는 사랑만으로 좁히기 어려운 간격이 생긴다. 짧은 만남과 긴 기다림을 이어가며, 두 사람은 세상에 말할 수 없는 관계를 저마다 다른 방식으로 지키려 한다.",
-    "runtime": 135,
+    "director_collections": [
+      "martin_scorsese"
+    ],
+    "poster_path": "/mzCZhJwFN3J4vHnSc5BXDAYvhYw.jpg",
+    "backdrop_path": "/2RICPuzwGAVNktqiyptouqjgeXM.jpg",
+    "overview": "1920년대 후반, 막대한 유산을 물려받은 청년 하워드 휴즈는 할리우드로 건너가 전쟁 항공 영화 '지옥의 천사들'에 엄청난 돈과 시간을 쏟아붓는다. 모두가 무모하다고 비웃지만 그는 영화계의 거물로 떠오르고, 캐서린 헵번, 에바 가드너 같은 당대 최고의 스타들과 염문을 뿌린다. 그러나 그의 진짜 열정은 하늘에 있었다. 직접 설계한 비행기로 세계 속도 기록을 갈아치우고, 항공사 TWA를 인수해 거대 항공 재벌로 성장한 휴즈는 역사상 가장 거대한 비행정 허큘리스 제작에 도전한다. 하지만 경쟁 항공사와 정치권의 견제가 그를 옥죄어 오고, 어린 시절부터 그를 따라다닌 강박증은 성공의 정점에서 점점 그의 정신을 잠식해 간다.",
+    "runtime": 170,
     "countries": [
+      "United States",
       "Canada",
-      "United States"
+      "Germany"
     ],
     "genres": [
-      "드라마",
-      "로맨스"
+      "드라마"
     ],
     "awards": [
       {
-        "festival": "venice",
+        "festival": "bafta",
         "ceremony_year": 2005,
-        "category": "황금사자상",
+        "category": "최우수 작품상",
         "tier": "grand"
       }
     ],
-    "lists": [
-      {
-        "list": "bbc_21c",
-        "rank": 40
-      },
-      {
-        "list": "nyt_21c",
-        "rank": 17
-      }
-    ],
-    "imdb_id": "tt0388795",
-    "imdb_rating": 7.7,
-    "imdb_votes": 424926,
-    "director_collections": [
-      "ang_lee"
-    ],
-    "title_en": "Brokeback Mountain",
-    "kinolights_id": 8831
+    "lists": [],
+    "title_en": "The Aviator",
+    "kinolights_id": 46482
   },
   {
     "tmdb_id": 45035,
@@ -18206,6 +18657,12 @@
         "ceremony_year": 2004,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2004,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [
@@ -18630,41 +19087,6 @@
     "director_collections": [],
     "title_en": "The Barbarian Invasions",
     "kinolights_id": 25674
-  },
-  {
-    "tmdb_id": 2567,
-    "id": "2567",
-    "imdb_id": "tt0338751",
-    "imdb_rating": 7.5,
-    "imdb_votes": 416166,
-    "title": "에비에이터",
-    "original_title": "The Aviator",
-    "release_year": 2004,
-    "directors": [
-      "마틴 스콜세지"
-    ],
-    "directors_en": [
-      "Martin Scorsese"
-    ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/mzCZhJwFN3J4vHnSc5BXDAYvhYw.jpg",
-    "backdrop_path": "/2RICPuzwGAVNktqiyptouqjgeXM.jpg",
-    "overview": "1920년대 후반, 막대한 유산을 물려받은 청년 하워드 휴즈는 할리우드로 건너가 전쟁 항공 영화 '지옥의 천사들'에 엄청난 돈과 시간을 쏟아붓는다. 모두가 무모하다고 비웃지만 그는 영화계의 거물로 떠오르고, 캐서린 헵번, 에바 가드너 같은 당대 최고의 스타들과 염문을 뿌린다. 그러나 그의 진짜 열정은 하늘에 있었다. 직접 설계한 비행기로 세계 속도 기록을 갈아치우고, 항공사 TWA를 인수해 거대 항공 재벌로 성장한 휴즈는 역사상 가장 거대한 비행정 허큘리스 제작에 도전한다. 하지만 경쟁 항공사와 정치권의 견제가 그를 옥죄어 오고, 어린 시절부터 그를 따라다닌 강박증은 성공의 정점에서 점점 그의 정신을 잠식해 간다.",
-    "runtime": 170,
-    "countries": [
-      "United States",
-      "Canada",
-      "Germany"
-    ],
-    "genres": [
-      "드라마"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "The Aviator",
-    "kinolights_id": 46482
   },
   {
     "tmdb_id": 16447,
@@ -19737,6 +20159,12 @@
         "tier": "grand"
       },
       {
+        "festival": "bafta",
+        "ceremony_year": 2003,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
         "festival": "cannes",
         "ceremony_year": 2002,
         "category": "황금종려상",
@@ -20186,6 +20614,52 @@
     "director_collections": [],
     "title_en": "The Lord of the Rings: The Two Towers",
     "kinolights_id": 4821
+  },
+  {
+    "tmdb_id": 120,
+    "id": "120",
+    "title": "반지의 제왕: 반지 원정대",
+    "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+    "release_year": 2001,
+    "directors": [
+      "피터 잭슨"
+    ],
+    "directors_en": [
+      "Peter Jackson"
+    ],
+    "poster_path": "/r18JdjImbWDRwkbVDIzWoLQqkCo.jpg",
+    "backdrop_path": "/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+    "overview": "호빗이라 불리우는 난장이 종족 중의 한 명인 프로도는 자신의 삼촌에게서 우연히 절대 반지를 물려받게 되고, 마법사 간달프를 통해서 절대반지가 사우론의 손에 들어가면 악의 세력이 세상을 지배하게 된다는 것을 알게 된다. 하지만 절대반지를 영원히 파괴할 수 있는 유일한 방법은 반지가 만들어진 불의 산의 용암에 그것을 던져 넣는 길 뿐이다. 마침내 프로도와 그의 친구들, 엘프족인 레골라스, 난장이족 김리, 두명의 인간 전사 아라곤과 보로미르, 그리고 마법사 간달프로 구성된 반지 원정대가 길고도 험난한 여정을 떠나게 되는데...",
+    "runtime": 227,
+    "countries": [
+      "New Zealand",
+      "United States"
+    ],
+    "genres": [
+      "모험",
+      "판타지",
+      "액션"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 2002,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [
+      {
+        "list": "nyt_21c",
+        "rank": 87
+      }
+    ],
+    "imdb_id": "tt0120737",
+    "imdb_rating": 8.9,
+    "imdb_votes": 2259192,
+    "director_collections": [],
+    "title_en": "The Lord of the Rings: The Fellowship of the Ring",
+    "kinolights_id": 5269
   },
   {
     "tmdb_id": 4689,
@@ -20972,6 +21446,12 @@
         "ceremony_year": 2001,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2001,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [
@@ -21265,45 +21745,6 @@
     "director_collections": [],
     "title_en": "Moulin Rouge!",
     "kinolights_id": 15890
-  },
-  {
-    "tmdb_id": 120,
-    "id": "120",
-    "title": "반지의 제왕: 반지 원정대",
-    "original_title": "The Lord of the Rings: The Fellowship of the Ring",
-    "release_year": 2001,
-    "directors": [
-      "피터 잭슨"
-    ],
-    "directors_en": [
-      "Peter Jackson"
-    ],
-    "poster_path": "/r18JdjImbWDRwkbVDIzWoLQqkCo.jpg",
-    "backdrop_path": "/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
-    "overview": "호빗이라 불리우는 난장이 종족 중의 한 명인 프로도는 자신의 삼촌에게서 우연히 절대 반지를 물려받게 되고, 마법사 간달프를 통해서 절대반지가 사우론의 손에 들어가면 악의 세력이 세상을 지배하게 된다는 것을 알게 된다. 하지만 절대반지를 영원히 파괴할 수 있는 유일한 방법은 반지가 만들어진 불의 산의 용암에 그것을 던져 넣는 길 뿐이다. 마침내 프로도와 그의 친구들, 엘프족인 레골라스, 난장이족 김리, 두명의 인간 전사 아라곤과 보로미르, 그리고 마법사 간달프로 구성된 반지 원정대가 길고도 험난한 여정을 떠나게 되는데...",
-    "runtime": 227,
-    "countries": [
-      "New Zealand",
-      "United States"
-    ],
-    "genres": [
-      "모험",
-      "판타지",
-      "액션"
-    ],
-    "awards": [],
-    "lists": [
-      {
-        "list": "nyt_21c",
-        "rank": 87
-      }
-    ],
-    "imdb_id": "tt0120737",
-    "imdb_rating": 8.9,
-    "imdb_votes": 2259192,
-    "director_collections": [],
-    "title_en": "The Lord of the Rings: The Fellowship of the Ring",
-    "kinolights_id": 5269
   },
   {
     "tmdb_id": 23160,
@@ -22487,6 +22928,12 @@
         "ceremony_year": 2000,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 2000,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -23239,6 +23686,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 1999,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 1999,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -24313,6 +24766,44 @@
     "kinolights_id": 14043
   },
   {
+    "tmdb_id": 9427,
+    "id": "9427",
+    "imdb_id": "tt0119164",
+    "title": "풀 몬티",
+    "original_title": "The Full Monty",
+    "title_en": "The Full Monty",
+    "release_year": 1997,
+    "directors": [
+      "Peter Cattaneo"
+    ],
+    "directors_en": [
+      "Peter Cattaneo"
+    ],
+    "poster_path": "/p8BJniH23dNYqbBprHk41C2GGYV.jpg",
+    "backdrop_path": "/r8SwFiCeaADf0jIotMMtfNBzLEI.jpg",
+    "overview": "철강 산업이 쇠퇴한 영국 셰필드에서 일자리를 잃은 가즈는 아들의 양육비조차 마련하지 못한 채 친구 데이브와 막막한 날들을 보낸다. 그러다 남성 스트립 공연에 여성 관객들이 몰려드는 광경을 보고, 자신들도 무대에 서서 돈을 벌 수 있다는 생각을 떠올린다. 가즈는 춤을 출 줄 아는 전직 상사와 저마다 사정이 있는 남자들을 모아 서툰 공연 준비에 나선다. 하지만 생계가 절박하다고 해서 몸에 대한 열등감과 남들 앞에 나서는 두려움까지 쉽게 사라지는 것은 아니다. 연습이 이어질수록 이들은 실직 이후 가족에게 감춰 왔던 고민과 스스로에 대한 불신을 함께 드러낸다. 화려한 근육도 완벽한 박자도 없는 여섯 남자에게, 한 번의 공연은 다시 사람들 앞에 당당히 서기 위한 도전이 된다.",
+    "runtime": 91,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "코미디"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1998,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.2,
+    "imdb_votes": 121505,
+    "kinolights_id": 46318
+  },
+  {
     "tmdb_id": 262097,
     "id": "262097",
     "imdb_id": "tt0471369",
@@ -24811,6 +25302,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 1997,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 1997,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -25543,6 +26040,12 @@
         "ceremony_year": 1996,
         "category": "황금곰상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 1996,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -25890,6 +26393,47 @@
     "director_collections": [],
     "title_en": "The Murmuring",
     "kinolights_id": 9925
+  },
+  {
+    "tmdb_id": 712,
+    "id": "712",
+    "imdb_id": "tt0109831",
+    "title": "네 번의 결혼식과 한 번의 장례식",
+    "original_title": "Four Weddings and a Funeral",
+    "title_en": "Four Weddings and a Funeral",
+    "release_year": 1994,
+    "directors": [
+      "마이크 뉴웰"
+    ],
+    "directors_en": [
+      "Mike Newell"
+    ],
+    "poster_path": "/xrQJdAWgEfF3Bkxmj7F0GPXQ17q.jpg",
+    "backdrop_path": "/ejFaHWnDP29z7ePw2cJVOsWvOvH.jpg",
+    "overview": "런던의 매력적인 독신남 찰스는 친구들의 결혼식이라면 빠짐없이 들러리를 서지만, 정작 자신은 결혼이라는 단어만 들어도 고개를 젓는 남자다. 그날도 어김없이 늦잠을 자다 허겁지겁 달려간 친구의 결혼식에서 찰스는 아름다운 미국인 여성 캐리에게 한눈에 마음을 빼앗기고, 꿈같은 하룻밤을 보낸다. 하지만 다음 날 아침 그녀는 미국으로 떠나 버리고, 두 사람은 또 다른 결혼식에서 다시 마주치지만 캐리 곁에는 이미 약혼자가 서 있다. 개성 넘치는 친구들과 함께 네 번의 결혼식과 한 번의 장례식을 오가는 동안, 엇갈리는 타이밍 속에서 찰스는 처음으로 진짜 사랑이 무엇인지 고민하기 시작한다. 사랑 앞에서 언제나 한 박자 늦는 이 남자는 과연 놓쳐서는 안 될 단 한 사람을 붙잡을 수 있을까?",
+    "runtime": 117,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1995,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.1,
+    "imdb_votes": 186183,
+    "kinolights_id": 27043
   },
   {
     "tmdb_id": 38414,
@@ -26520,6 +27064,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 1994,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 1994,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -27420,6 +27970,46 @@
     "kinolights_id": 15952
   },
   {
+    "tmdb_id": 8293,
+    "id": "8293",
+    "imdb_id": "tt0104454",
+    "title": "하워즈 엔드",
+    "original_title": "Howards End",
+    "title_en": "Howards End",
+    "release_year": 1992,
+    "directors": [
+      "제임스 아이보리"
+    ],
+    "directors_en": [
+      "James Ivory"
+    ],
+    "poster_path": "/p8xBBC0y0yimZENNfHYPOpXmXGF.jpg",
+    "backdrop_path": "/novvibtQv0B4psRxuqvd8g2qS5M.jpg",
+    "overview": "인습에 구애받지 않는 자매 마가렛과 헬렌은 부유하지만 보수적인 윌콕스 가문과 교류를 가지게 된다. 헬렌은 윌콕스의 아들과 사랑에 빠지지만 좋지 않게 끝이 나고, 이 일로 인해 두 가문은 반목하게 되지만, 마가렛은 여전히 윌콕스 부인과 친분 관계를 유지한다. 윌콕스 부인이 죽은 후 공개된 유서에는 하워즈 엔드라는 집을 마가렛에게 남긴다는 내용이 있었고, 윌콕스의 자녀들은 이에 분노한다. 그러나 마가렛은 여전히 윌콕스와 좋은 관계를 유지하는데...",
+    "runtime": 142,
+    "countries": [
+      "United Kingdom",
+      "Japan"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1993,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.3,
+    "imdb_votes": 39401,
+    "kinolights_id": 44692
+  },
+  {
     "tmdb_id": 162841,
     "id": "162841",
     "title": "향혼녀",
@@ -27925,6 +28515,47 @@
     "kinolights_id": 56681
   },
   {
+    "tmdb_id": 11663,
+    "id": "11663",
+    "imdb_id": "tt0101605",
+    "title": "커미트먼트",
+    "original_title": "The Commitments",
+    "title_en": "The Commitments",
+    "release_year": 1991,
+    "directors": [
+      "앨런 파커"
+    ],
+    "directors_en": [
+      "Alan Parker"
+    ],
+    "poster_path": "/iccBDq9aS1gwi6b8aJjBgPU4t2D.jpg",
+    "backdrop_path": "/bQHHEFYBZc23nhbo0z0qB7nxW31.jpg",
+    "overview": "허술한 옷차림과 구성원 조차 모자라는 하급 그룹 '앤드 앤드 앤드(And, And, And)'. 이 불협화음에 지칠대로 지친 딘, 죠이 그리고 데릭과 빌리, 가난한 아일랜드 더블린의 노동자이지만 팝의 선두가 되고 싶은 공통점을 갖고 있다. 결국 그 지름길을 찾아 할리우드 행을 결심하는 청년들. 당연히 그들의 고생은 말이 아니고 진로마저 불투명한 상태. 그때 앞으로 그들의 매내져가 될 밀가루 투성이의 지미 래빗이 나타난다. 우선 지미는 천년들에게 지정한 영혼을 소유한 음악 - \"소울\"을 가르친다. 핵심은 간단하다. 소울의 왕인 제임스 브라운은 그가 흑인이라는 것을 자랑스레 노래하지 않는가! 결국 이 그룹도 자신들이 노동자이고 아일랜드인 이라는것 그리고 분명한 고향 더블린 시민임을 긍지로 갖게 된다. 이때부터 우여곡절끝에 모인 10여명의 음악광들은 팝고 록, 그밖의 펑크 음악에 밀려난 소울을 재건하기 위해 힘과 정열을 기울인다. 그러나 그들의 음악이 궤도를 찾고 정신적 성숙을 가져올 즈음 개인의 이기주의와 지나친 개성 때문에 이 팀은 깨어 버린다. 영혼을 노래하기 위해 부귀를 외면한 젊은이들 이건만.",
+    "runtime": 118,
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "genres": [
+      "코미디",
+      "드라마",
+      "음악"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1992,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.6,
+    "imdb_votes": 44219,
+    "kinolights_id": 62746
+  },
+  {
     "tmdb_id": 49971,
     "id": "49971",
     "imdb_id": "tt0102958",
@@ -28426,6 +29057,52 @@
     "director_collections": [],
     "title_en": "Children of Nature",
     "kinolights_id": 31106
+  },
+  {
+    "tmdb_id": 769,
+    "id": "769",
+    "title": "좋은 친구들",
+    "original_title": "GoodFellas",
+    "release_year": 1990,
+    "directors": [
+      "마틴 스콜세지"
+    ],
+    "directors_en": [
+      "Martin Scorsese"
+    ],
+    "poster_path": "/zF9hSBS1t7PVFLo01GrJ3OjGi67.jpg",
+    "backdrop_path": "/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+    "overview": "브루클린의 소년 헨리 힐은 동네를 장악한 마피아들의 돈과 위세에 매료되어, 평범한 직업 대신 그들의 심부름을 하며 자란다. 조직의 보호 아래 범죄를 배우는 그는 노련한 지미와 성미가 급한 토미를 만나 화물을 훔치고 장물을 거래하는 일에 깊이 빠져든다. 두려움보다 존경을 받는다고 믿게 된 헨리에게 특별 대접과 손쉬운 돈은 일상의 당연한 몫이 된다. 그가 만난 캐런도 처음에는 낯설어하던 세계의 화려함에 이끌려 결혼하고, 두 사람은 조직과 연결된 삶을 꾸린다. 그러나 친구들의 충성심이 모든 일을 해결해 주지는 않고, 순간적인 모욕과 분노가 감당하기 어려운 폭력으로 이어진다. 더 큰 돈을 향해 움직이는 헨리는 서로를 지켜준다는 약속이 욕심과 공포 앞에서도 유효한지 시험받는다.",
+    "runtime": 146,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "범죄"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1991,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [
+      {
+        "list": "ldj_5star",
+        "rank": null
+      }
+    ],
+    "imdb_id": "tt0099685",
+    "imdb_rating": 8.7,
+    "imdb_votes": 1427683,
+    "director_collections": [
+      "martin_scorsese"
+    ],
+    "title_en": "GoodFellas",
+    "kinolights_id": 41157
   },
   {
     "tmdb_id": 1598,
@@ -29071,43 +29748,42 @@
     "kinolights_id": 10031
   },
   {
-    "tmdb_id": 769,
-    "id": "769",
-    "title": "좋은 친구들",
-    "original_title": "GoodFellas",
-    "release_year": 1990,
+    "tmdb_id": 207,
+    "id": "207",
+    "imdb_id": "tt0097165",
+    "title": "죽은 시인의 사회",
+    "original_title": "Dead Poets Society",
+    "title_en": "Dead Poets Society",
+    "release_year": 1989,
     "directors": [
-      "마틴 스콜세지"
+      "피터 위어"
     ],
     "directors_en": [
-      "Martin Scorsese"
+      "Peter Weir"
     ],
-    "poster_path": "/zF9hSBS1t7PVFLo01GrJ3OjGi67.jpg",
-    "backdrop_path": "/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
-    "overview": "브루클린의 소년 헨리 힐은 동네를 장악한 마피아들의 돈과 위세에 매료되어, 평범한 직업 대신 그들의 심부름을 하며 자란다. 조직의 보호 아래 범죄를 배우는 그는 노련한 지미와 성미가 급한 토미를 만나 화물을 훔치고 장물을 거래하는 일에 깊이 빠져든다. 두려움보다 존경을 받는다고 믿게 된 헨리에게 특별 대접과 손쉬운 돈은 일상의 당연한 몫이 된다. 그가 만난 캐런도 처음에는 낯설어하던 세계의 화려함에 이끌려 결혼하고, 두 사람은 조직과 연결된 삶을 꾸린다. 그러나 친구들의 충성심이 모든 일을 해결해 주지는 않고, 순간적인 모욕과 분노가 감당하기 어려운 폭력으로 이어진다. 더 큰 돈을 향해 움직이는 헨리는 서로를 지켜준다는 약속이 욕심과 공포 앞에서도 유효한지 시험받는다.",
-    "runtime": 146,
+    "poster_path": "/41AJ4X5TRWpECsiMIKS8so4MSsD.jpg",
+    "backdrop_path": "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+    "overview": "1959년, 엄격한 규율과 진학 성적을 중시하는 웰튼 학교에 새로 온 토드는 자신감 넘치는 룸메이트 닐과 함께 새 학기를 맞는다. 모교로 돌아온 영어교사 키팅은 시를 정답으로 해석하기보다 자신의 눈으로 세상을 보라며 낯선 방식의 수업을 시작한다. 책상 위에 올라 교실을 바라보고 마음속 문장을 말하는 경험은 학생들이 당연하게 받아들였던 삶의 기준을 흔든다. 닐과 친구들은 키팅의 학창 시절 모임을 알게 된 뒤 밤마다 몰래 모여 시를 읽는 죽은 시인의 사회를 되살린다. 연극을 하고 싶은 닐과 자기 목소리를 찾고 싶은 토드에게 이 시간은 특별하지만, 학교와 부모가 기대하는 미래는 확고하다. 처음으로 자신의 바람을 말하기 시작한 소년들은 그 목소리를 일상에서도 지킬 수 있을까?",
+    "runtime": 129,
     "countries": [
       "United States"
     ],
     "genres": [
-      "드라마",
-      "범죄"
+      "드라마"
     ],
-    "awards": [],
-    "lists": [
+    "awards": [
       {
-        "list": "ldj_5star",
-        "rank": null
+        "festival": "bafta",
+        "ceremony_year": 1990,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
-    "imdb_id": "tt0099685",
-    "imdb_rating": 8.7,
-    "imdb_votes": 1427683,
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "title_en": "GoodFellas",
-    "kinolights_id": 41157
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 8.1,
+    "imdb_votes": 679817,
+    "kinolights_id": 7120
   },
   {
     "tmdb_id": 12078,
@@ -29490,6 +30166,54 @@
     "director_collections": [],
     "title_en": "Rain Man",
     "kinolights_id": 17114
+  },
+  {
+    "tmdb_id": 746,
+    "id": "746",
+    "title": "마지막 황제",
+    "original_title": "The Last Emperor",
+    "release_year": 1987,
+    "directors": [
+      "베르나르도 베르톨루치"
+    ],
+    "directors_en": [
+      "Bernardo Bertolucci"
+    ],
+    "poster_path": "/rlJiZaUHE5aUf8DEqhn7Cx2pV3J.jpg",
+    "backdrop_path": "/k29qVmwWwR0i5A1UMIws1Vmv6hV.jpg",
+    "overview": "1950년, 44세의 푸이는 소련군의 감시 아래 중국인 800명과 함께 조국으로 돌아가는 동안 자기 비판의 생애를 기록하며 황제였던 과거를 회상한다. 1906년 자식이 없는 광서제의 뒤를 이어 황제가 된 4살의 푸이는 즉위 3년째에 발발한 신해 혁명으로 궁중 생활의 마지막을 맞는다. 자금성에서 연금 생활을 하며 결혼을 하고 시대 상황을 깨달은 푸이는 영국인 가정교사의 영향으로 유학의 꿈을 가진다. 그러나 1924년의 군사 쿠데타로 일본으로 도피한 푸이는 유학의 꿈을 상실한 채 일본 특무기간원의 감언에 넘어가 만주국의 집정이 되고 2년 후에는 황제로 등극하게 되는데...",
+    "runtime": 162,
+    "countries": [
+      "China",
+      "France",
+      "Italy",
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "역사"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1989,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "oscars",
+        "ceremony_year": 1988,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "imdb_id": "tt0093389",
+    "imdb_rating": 7.7,
+    "imdb_votes": 121914,
+    "director_collections": [],
+    "title_en": "The Last Emperor",
+    "kinolights_id": 16434
   },
   {
     "tmdb_id": 34870,
@@ -29944,46 +30668,42 @@
     "kinolights_id": 17373
   },
   {
-    "tmdb_id": 746,
-    "id": "746",
-    "title": "마지막 황제",
-    "original_title": "The Last Emperor",
-    "release_year": 1987,
+    "tmdb_id": 4480,
+    "id": "4480",
+    "imdb_id": "tt0091288",
+    "title": "마농의 샘 1부",
+    "original_title": "Jean de Florette",
+    "title_en": "Jean de Florette",
+    "release_year": 1986,
     "directors": [
-      "베르나르도 베르톨루치"
+      "Claude Berri"
     ],
     "directors_en": [
-      "Bernardo Bertolucci"
+      "Claude Berri"
     ],
-    "poster_path": "/rlJiZaUHE5aUf8DEqhn7Cx2pV3J.jpg",
-    "backdrop_path": "/k29qVmwWwR0i5A1UMIws1Vmv6hV.jpg",
-    "overview": "1950년, 44세의 푸이는 소련군의 감시 아래 중국인 800명과 함께 조국으로 돌아가는 동안 자기 비판의 생애를 기록하며 황제였던 과거를 회상한다. 1906년 자식이 없는 광서제의 뒤를 이어 황제가 된 4살의 푸이는 즉위 3년째에 발발한 신해 혁명으로 궁중 생활의 마지막을 맞는다. 자금성에서 연금 생활을 하며 결혼을 하고 시대 상황을 깨달은 푸이는 영국인 가정교사의 영향으로 유학의 꿈을 가진다. 그러나 1924년의 군사 쿠데타로 일본으로 도피한 푸이는 유학의 꿈을 상실한 채 일본 특무기간원의 감언에 넘어가 만주국의 집정이 되고 2년 후에는 황제로 등극하게 되는데...",
-    "runtime": 162,
+    "poster_path": "/sH9FP9Flff1bGiHkPEKCmOwnzDw.jpg",
+    "backdrop_path": "/qNBxyt60hnzBRSHo1uRkRU34fYE.jpg",
+    "overview": "제1차 세계대전이 끝난 직후 프랑스 프로방스의 시골 마을, 병역을 마치고 돌아온 위골랭은 카네이션 재배에 뛰어들고, 처음에는 미심쩍어하던 백부 세자르도 꽃이 시장에서 좋은 값을 받자 사업을 키우기로 한다. 문제는 물이었다. 이웃 땅에 숨은 샘이 있다는 것을 아는 두 사람은 그 땅을 손에 넣기 위해 몰래 샘을 시멘트와 흙으로 막아 버린다. 그런데 그 땅을 물려받은 사람은 도시에서 세금 징수원으로 일하던 꼽추 장이었고, 그는 아내 에메와 어린 딸 마농을 데리고 내려와 2년 안에 농장을 일으키겠다는 희망에 부푼다. 샘의 존재를 모르는 장은 빗물에 기대어 메마른 땅과 싸우기 시작하고, 위골랭은 친절한 이웃의 얼굴로 그의 곁을 맴돈다.",
+    "runtime": 122,
     "countries": [
-      "China",
-      "France",
-      "Italy",
-      "United Kingdom"
+      "France"
     ],
     "genres": [
-      "드라마",
-      "역사"
+      "드라마"
     ],
     "awards": [
       {
-        "festival": "oscars",
+        "festival": "bafta",
         "ceremony_year": 1988,
         "category": "최우수 작품상",
         "tier": "grand"
       }
     ],
     "lists": [],
-    "imdb_id": "tt0093389",
-    "imdb_rating": 7.7,
-    "imdb_votes": 121914,
     "director_collections": [],
-    "title_en": "The Last Emperor",
-    "kinolights_id": 16434
+    "imdb_rating": 8.1,
+    "imdb_votes": 29914,
+    "kinolights_id": 17371
   },
   {
     "tmdb_id": 42006,
@@ -30499,6 +31219,45 @@
     "kinolights_id": 60391
   },
   {
+    "tmdb_id": 11257,
+    "id": "11257",
+    "imdb_id": "tt0091867",
+    "title": "전망 좋은 방",
+    "original_title": "A Room with a View",
+    "title_en": "A Room with a View",
+    "release_year": 1986,
+    "directors": [
+      "제임스 아이보리"
+    ],
+    "directors_en": [
+      "James Ivory"
+    ],
+    "poster_path": "/xc6Y9zG0oLpH8lqe4hBrJiOxTqG.jpg",
+    "backdrop_path": "/7BawlYbO8j434ovY0xTHpaNNE0Y.jpg",
+    "overview": "20세기 초, 영국의 젊은 여성 루시는 예절과 체면을 중시하는 사촌 샬롯을 보호자로 삼아 이탈리아 피렌체를 여행한다. 약속과 달리 전망이 없는 방에 실망하던 두 사람에게 같은 숙소의 에머슨 부자가 방을 바꾸자고 제안하면서 인연이 맺어진다. 자유분방한 조지 에머슨과 가까워진 루시는 익숙한 규범 밖에서 처음 느껴 보는 감정에 당황하고, 샬롯은 두 사람을 경계한다. 영국으로 돌아온 루시는 집안과 격식에 어울리는 세실과 약혼하며 여행지에서의 일을 묻어 두려 한다. 그런데 에머슨 부자가 이웃으로 이사 오면서 잊었다고 생각한 조지와 다시 마주하게 된다. 자신에게 어울리는 결혼과 자신이 원하는 사랑이 다를지도 모른다는 생각 앞에서, 루시는 남들이 정한 답을 다시 들여다본다.",
+    "runtime": 117,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1987,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.2,
+    "imdb_votes": 53624,
+    "kinolights_id": 7048
+  },
+  {
     "tmdb_id": 10110,
     "id": "10110",
     "imdb_id": "tt0092965",
@@ -30957,6 +31716,46 @@
     "lists": [],
     "title_en": "Aliens",
     "kinolights_id": 60250
+  },
+  {
+    "tmdb_id": 10849,
+    "id": "10849",
+    "imdb_id": "tt0089853",
+    "title": "카이로의 붉은 장미",
+    "original_title": "The Purple Rose of Cairo",
+    "title_en": "The Purple Rose of Cairo",
+    "release_year": 1985,
+    "directors": [
+      "우디 앨런"
+    ],
+    "directors_en": [
+      "Woody Allen"
+    ],
+    "poster_path": "/roQe0DDZ0nLqtLzDSa9ugiL3XSR.jpg",
+    "backdrop_path": "/afbfZtBOZIfxlzzvHCOfauI6pna.jpg",
+    "overview": "대공황과 맞물린 경제적 어려움과 남편의 가정폭력을 겪는 시칠리아의 유일한 낙은 영화를 보는 것이다. 오늘도 극장을 찾아 <카이로의 붉은 장미>에 푹 빠져있던 중, 놀랍게도 영화 속 주인공인 톰이 시칠리아에게 말을 걸며 스크린 밖으로 빠져나오는 사건이 벌어진다. 극장에서는 한바탕 소동이 벌어지고, 톰과 시칠리아는 운명적인 사랑에 빠지고 만다.",
+    "runtime": 82,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "판타지",
+      "코미디",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1986,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.6,
+    "imdb_votes": 58846,
+    "kinolights_id": 57868
   },
   {
     "tmdb_id": 11873,
@@ -31507,6 +32306,46 @@
     "kinolights_id": 60603
   },
   {
+    "tmdb_id": 625,
+    "id": "625",
+    "imdb_id": "tt0087553",
+    "title": "킬링 필드",
+    "original_title": "The Killing Fields",
+    "title_en": "The Killing Fields",
+    "release_year": 1984,
+    "directors": [
+      "Roland Joffé"
+    ],
+    "directors_en": [
+      "Roland Joffé"
+    ],
+    "poster_path": "/vgvLl0OSc79op1HqKvzzMKgQMWX.jpg",
+    "backdrop_path": "/c7OeJd34rc9bI1DXqd4ucb1wVrf.jpg",
+    "overview": "내전이 한창인 1973년 캄보디아에 도착한 미국 기자 시드니는 현지 기자이자 통역인 디스 프란과 함께 전쟁의 실상을 취재한다. 군의 통제를 피해 폭격 현장에 들어가고 위험한 검문을 넘는 동안, 두 사람은 서로의 판단과 용기에 의지하게 된다. 시간이 흘러 크메르루주의 수도 진입이 임박하자 외국인들은 철수를 서두르고, 시드니는 프란의 가족이 탈출할 수 있도록 돕는다. 그러나 프란은 가족을 보낸 뒤에도 남아 동료와 함께 마지막까지 현장을 기록하기로 한다. 정권이 바뀌고 도시의 질서가 무너지면서 같은 기자로 일하던 두 사람은 국적에 따라 전혀 다른 위험에 놓인다. 세상에 진실을 전하려던 선택이 삶을 위협하는 가운데, 이들이 쌓아온 신뢰는 총성보다 잔혹한 현실 앞에서 시험받는다.",
+    "runtime": 142,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "역사",
+      "전쟁"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1985,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.8,
+    "imdb_votes": 64853,
+    "kinolights_id": 60629
+  },
+  {
     "tmdb_id": 10843,
     "id": "10843",
     "imdb_id": "tt0088680",
@@ -31612,6 +32451,45 @@
     "lists": [],
     "title_en": "Romancing the Stone",
     "kinolights_id": 59737
+  },
+  {
+    "tmdb_id": 38291,
+    "id": "38291",
+    "imdb_id": "tt0085478",
+    "title": "리타 길들이기",
+    "original_title": "Educating Rita",
+    "title_en": "Educating Rita",
+    "release_year": 1983,
+    "directors": [
+      "Lewis Gilbert"
+    ],
+    "directors_en": [
+      "Lewis Gilbert"
+    ],
+    "poster_path": "/xwxgiRzw2zxzWNIYp98faJ0rUy5.jpg",
+    "backdrop_path": "/4WaqsTQUhGzRRuuY7FXPVM1lLda.jpg",
+    "overview": "반복되는 일상에서 벗어나고 싶은 미용사 리타는 대학의 문학 수업을 듣기 시작한다. 그녀를 맡은 교수 프랭크는 술과 냉소에 빠져 있지만, 거침없이 질문하는 리타의 열정에 조금씩 자극을 받는다. 책에서 발견한 새로운 가능성은 리타가 당연하게 받아들였던 일상과 결혼생활까지 흔들기 시작한다.",
+    "runtime": 106,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "코미디"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1984,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.2,
+    "imdb_votes": 16331,
+    "kinolights_id": 43937
   },
   {
     "tmdb_id": 60612,
@@ -32058,6 +32936,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 1983,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 1983,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -32654,6 +33538,12 @@
         "ceremony_year": 1982,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 1982,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -33158,6 +34048,46 @@
     "kinolights_id": 1210
   },
   {
+    "tmdb_id": 1955,
+    "id": "1955",
+    "imdb_id": "tt0080678",
+    "title": "엘리펀트 맨",
+    "original_title": "The Elephant Man",
+    "title_en": "The Elephant Man",
+    "release_year": 1980,
+    "directors": [
+      "데이비드 린치"
+    ],
+    "directors_en": [
+      "David Lynch"
+    ],
+    "poster_path": "/bQnsWfKx84msuplRbieAzmzAXWj.jpg",
+    "backdrop_path": "/6huSptAsqYg3wbsi1jbMognSgmp.jpg",
+    "overview": "차마 보기 힘들 만큼의 선천적인 기형을 가지고 태어나 시장에서 사람들에게 비인간적인 학대를 받으며 살아가는 '엘리펀트 맨', 존을 발견한 의사 프레디는 그를 병원으로 데려와 보살펴준다. 존은 흉측한 외모와는 달리 지적이고 선한 마음을 지닌 인물이였다. 그에 대한 기사와 연구논문이 세상에 알려지자 사람들은 그를 보기 위해 찾아오기 시작한다.",
+    "runtime": 124,
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "역사"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1981,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 8.2,
+    "imdb_votes": 287284,
+    "kinolights_id": 58302
+  },
+  {
     "tmdb_id": 92711,
     "id": "92711",
     "imdb_id": "tt0082678",
@@ -33382,6 +34312,46 @@
     "director_collections": [],
     "title_en": "Gloria",
     "kinolights_id": 37242
+  },
+  {
+    "tmdb_id": 696,
+    "id": "696",
+    "imdb_id": "tt0079522",
+    "title": "맨하탄",
+    "original_title": "Manhattan",
+    "title_en": "Manhattan",
+    "release_year": 1979,
+    "directors": [
+      "우디 앨런"
+    ],
+    "directors_en": [
+      "Woody Allen"
+    ],
+    "poster_path": "/av1pRxo3SxNYb1zis59NXV1icjg.jpg",
+    "backdrop_path": "/adnSTomHU9YyqV2lx38CgM0UxLS.jpg",
+    "overview": "맨하탄에 사는 이혼남 아이삭은 자신의 직업에 회의를 느끼는 TV 쇼 작가다. 아이삭은 17세 소녀와 내키지 않는 불편한 데이트를 하고, 그의 유부남 친구 예일은 메리와 바람을 핀다. 아이삭은 예일에게 메리와의 관계를 정리하라고 충고를 하는데, 메리를 만난 아이삭은 오히려 사랑을 느끼게 된다.\r 재즈음악가이기도 한 우디 앨런이 자신이 좋아하는 조지 거쉰의 음악과 자신이 아끼고 좋아하는 배우들과 함께 만든 ‘뉴욕 예찬’으로, 섬세한 연출력으로 맨하탄의 남녀 관계를 자전적 요소와 함께 로맨틱 코미디로 만들어냈다. 맨하탄의 도심 풍경이 세련되게 빛나는 흑백 영화로 동틀 무렵 앨런과 다이안 키튼이 다리를 배경으로 앉아 있는 아름다운 장면이 인상적이다.",
+    "runtime": 96,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1980,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.8,
+    "imdb_votes": 154237,
+    "kinolights_id": 58355
   },
   {
     "tmdb_id": 265340,
@@ -34122,6 +35092,45 @@
     "kinolights_id": 31686
   },
   {
+    "tmdb_id": 42222,
+    "id": "42222",
+    "imdb_id": "tt0076245",
+    "title": "줄리아",
+    "original_title": "Julia",
+    "title_en": "Julia",
+    "release_year": 1977,
+    "directors": [
+      "프레드 진네만"
+    ],
+    "directors_en": [
+      "Fred Zinnemann"
+    ],
+    "poster_path": "/qHtPzs9eVCilp88c1arq73gH6xk.jpg",
+    "backdrop_path": "/iAgMjPnY0jsQnIQkZbVHQu9Cbpk.jpg",
+    "overview": "어린 시절부터 서로를 의지해온 릴리언과 줄리아는 성인이 된 뒤 각각 미국에서 글을 쓰고 유럽에서 의학을 공부하며 다른 길을 걷는다. 첫 희곡을 고치며 고전하던 릴리언은 비엔나의 줄리아가 나치의 폭력에 맞서다 크게 다쳤다는 소식을 듣고 달려간다. 하지만 병원에서 친구의 행방은 갑자기 끊기고, 그녀는 줄리아를 찾지 못한 채 불안한 시간을 보낸다. 이후 작가로 인정받아 소련의 행사에 초청된 릴리언에게 반나치 활동을 하는 줄리아의 비밀스러운 부탁이 전해진다. 박해받는 사람들을 구할 돈을 독일로 운반해야 하는 임무는 친구를 돕고 싶다는 마음만으로 감당하기에는 위험하다. 낯선 연락책들의 지시에 따라 베를린행 기차에 오른 릴리언은 익숙했던 우정을 지키기 위해 낯선 용기를 끌어낸다.",
+    "runtime": 117,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "역사"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1979,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7,
+    "imdb_votes": 11667,
+    "kinolights_id": 35988
+  },
+  {
     "tmdb_id": 28,
     "id": "28",
     "title": "지옥의 묵시록",
@@ -34448,6 +35457,12 @@
         "ceremony_year": 1978,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 1978,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -34760,6 +35775,50 @@
     "title_en": "Padre Padrone"
   },
   {
+    "tmdb_id": 510,
+    "id": "510",
+    "title": "뻐꾸기 둥지 위로 날아간 새",
+    "original_title": "One Flew Over the Cuckoo's Nest",
+    "release_year": 1975,
+    "directors": [
+      "밀로시 포르만"
+    ],
+    "directors_en": [
+      "Miloš Forman"
+    ],
+    "poster_path": "/9FfIRtY1BpUHDeYQ6CyOEXnJXLn.jpg",
+    "backdrop_path": "/vMylmakO2K9cZexNUze8wa9muJp.jpg",
+    "overview": "교도소보다 정신병원에서 지내는 편이 나으리라 생각한 맥머피는 병원으로 옮겨온 뒤 예상과 전혀 다른 질서와 마주한다. 환자들의 하루는 엄격한 규칙에 따라 움직이고, 간호사 래치드는 차분한 태도로 병동의 모든 일을 통제한다. 거침없이 말하고 행동하는 맥머피는 환자들이 자신의 뜻을 드러내기보다 주어진 생활에 순응하는 모습에 답답함을 느낀다. 그는 함께 웃고 즐길 일을 만들며 병동의 일상을 흔들고, 작은 요구조차 쉽게 허락하지 않는 래치드에게 번번이 맞선다. 맥머피의 행동에 다른 환자들이 반응하기 시작하자, 개인의 장난 같던 반항은 병원의 권위와 충돌하는 문제로 커진다. 자유롭고 싶다는 바람과 질서를 지켜야 한다는 명분 사이에서, 닫힌 병동의 긴장은 점점 팽팽해진다.",
+    "runtime": 135,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1977,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "oscars",
+        "ceremony_year": 1976,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "imdb_id": "tt0073486",
+    "imdb_rating": 8.6,
+    "imdb_votes": 1176459,
+    "director_collections": [],
+    "title_en": "One Flew Over the Cuckoo's Nest",
+    "kinolights_id": 38364
+  },
+  {
     "tmdb_id": 104310,
     "id": "104310",
     "title": "이어도",
@@ -34841,42 +35900,45 @@
     "kinolights_id": 67625
   },
   {
-    "tmdb_id": 510,
-    "id": "510",
-    "title": "뻐꾸기 둥지 위로 날아간 새",
-    "original_title": "One Flew Over the Cuckoo's Nest",
-    "release_year": 1975,
+    "tmdb_id": 16153,
+    "id": "16153",
+    "imdb_id": "tt0071115",
+    "imdb_rating": 7.3,
+    "imdb_votes": 31001,
+    "title": "엘리스는 이제 여기 살지 않는다",
+    "original_title": "Alice Doesn't Live Here Anymore",
+    "release_year": 1974,
     "directors": [
-      "밀로시 포르만"
+      "마틴 스콜세지"
     ],
     "directors_en": [
-      "Miloš Forman"
+      "Martin Scorsese"
     ],
-    "poster_path": "/9FfIRtY1BpUHDeYQ6CyOEXnJXLn.jpg",
-    "backdrop_path": "/vMylmakO2K9cZexNUze8wa9muJp.jpg",
-    "overview": "교도소보다 정신병원에서 지내는 편이 나으리라 생각한 맥머피는 병원으로 옮겨온 뒤 예상과 전혀 다른 질서와 마주한다. 환자들의 하루는 엄격한 규칙에 따라 움직이고, 간호사 래치드는 차분한 태도로 병동의 모든 일을 통제한다. 거침없이 말하고 행동하는 맥머피는 환자들이 자신의 뜻을 드러내기보다 주어진 생활에 순응하는 모습에 답답함을 느낀다. 그는 함께 웃고 즐길 일을 만들며 병동의 일상을 흔들고, 작은 요구조차 쉽게 허락하지 않는 래치드에게 번번이 맞선다. 맥머피의 행동에 다른 환자들이 반응하기 시작하자, 개인의 장난 같던 반항은 병원의 권위와 충돌하는 문제로 커진다. 자유롭고 싶다는 바람과 질서를 지켜야 한다는 명분 사이에서, 닫힌 병동의 긴장은 점점 팽팽해진다.",
-    "runtime": 135,
+    "director_collections": [
+      "martin_scorsese"
+    ],
+    "poster_path": "/A99yzz1W3NCG6zR2HXSwn2kWlse.jpg",
+    "backdrop_path": "/5AibuYyzAlJesXvZVjW4vFeqKpj.jpg",
+    "overview": "미국 남서부에 사는 가정주부 앨리스는 건달이었던 남편이 죽자, 어린 시절부터 꿈꿔왔던 것이지만 결혼으로 인해 접어야했던 가수의 꿈을 이루기 위해 조숙한 아들 토미와 함께 여행을 떠나기로 한다. 맨 처음 피닉스에 짐을 푼 그녀는 라운지의 가수 자리를 얻게 되지만 나이트클럽에서 만난 벤이 죽은 남편과 다름없이 비열하고 폭력적인 사람임을 알게 되자 툭손으로 도망친다. 식당에서 웨이트리스 자리를 얻게 된 앨리스는 처음에는 그 일을 너무나 싫어하지만 동료 웨이트리스인 플로와 베라의 도움을 받아가며 차츰 적응해간다. 그 과정에서 조금씩 자신의 가치를 발견해가는 앨리스에게 목장 주인인 데이빗이 구애를 하는데...",
+    "runtime": 112,
     "countries": [
       "United States"
     ],
     "genres": [
+      "로맨스",
       "드라마"
     ],
     "awards": [
       {
-        "festival": "oscars",
+        "festival": "bafta",
         "ceremony_year": 1976,
         "category": "최우수 작품상",
         "tier": "grand"
       }
     ],
     "lists": [],
-    "imdb_id": "tt0073486",
-    "imdb_rating": 8.6,
-    "imdb_votes": 1176459,
-    "director_collections": [],
-    "title_en": "One Flew Over the Cuckoo's Nest",
-    "kinolights_id": 38364
+    "title_en": "Alice Doesn't Live Here Anymore",
+    "kinolights_id": 58631
   },
   {
     "tmdb_id": 991,
@@ -35074,6 +36136,47 @@
     "director_collections": [],
     "title_en": "The Godfather Part II",
     "kinolights_id": 13413
+  },
+  {
+    "tmdb_id": 55368,
+    "id": "55368",
+    "imdb_id": "tt0071733",
+    "title": "라콤 루시앙",
+    "original_title": "Lacombe Lucien",
+    "title_en": "Lacombe, Lucien",
+    "release_year": 1974,
+    "directors": [
+      "루이 말"
+    ],
+    "directors_en": [
+      "Louis Malle"
+    ],
+    "poster_path": "/kOaJ8lAHnF5MfIKow3nRcd182K6.jpg",
+    "backdrop_path": "/ikO0koqdi0V7Z9CJXwwKf5tiTrs.jpg",
+    "overview": "1944년 독일 점령하의 프랑스에서 요양원 일을 하던 열일곱 살 루시앙은 고향에 돌아오지만, 집에서도 머물 곳을 찾지 못한다. 저항운동에 가담하려던 부탁마저 옛 교사에게 거절당한 그는, 통행금지 시간을 어긴 밤 독일군에 협력하는 프랑스인들과 얽힌다. 술에 취해 교사의 정체를 말해버린 일을 계기로 조직에 들어간 루시앙은, 총과 신분이 주는 권력에 빠져든다. 어느 날 옷을 맞추러 간 유대인 재단사의 집에서 딸 프랑스를 만난 뒤, 그 가족의 생활 속으로 거침없이 들어선다. 숨어 지내는 이들에게 자신의 존재가 어떤 위협인지 헤아리지 못한 채, 루시앙은 프랑스에게 가까워지려 한다. 전쟁의 형세가 달라지는 동안, 소속감을 원했던 청년의 선택은 사랑과 폭력의 경계를 흐린다.",
+    "runtime": 138,
+    "countries": [
+      "Germany",
+      "France",
+      "Italy"
+    ],
+    "genres": [
+      "드라마",
+      "전쟁"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1975,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.6,
+    "imdb_votes": 8618,
+    "kinolights_id": 39707
   },
   {
     "tmdb_id": 165658,
@@ -35483,38 +36586,44 @@
     "kinolights_id": 38361
   },
   {
-    "tmdb_id": 16153,
-    "id": "16153",
-    "imdb_id": "tt0071115",
-    "imdb_rating": 7.3,
-    "imdb_votes": 31001,
-    "title": "엘리스는 이제 여기 살지 않는다",
-    "original_title": "Alice Doesn't Live Here Anymore",
-    "release_year": 1974,
+    "tmdb_id": 1675,
+    "id": "1675",
+    "imdb_id": "tt0070460",
+    "title": "아메리카의 밤",
+    "original_title": "La Nuit américaine",
+    "title_en": "Day for Night",
+    "release_year": 1973,
     "directors": [
-      "마틴 스콜세지"
+      "프랑수아 트뤼포"
     ],
     "directors_en": [
-      "Martin Scorsese"
+      "François Truffaut"
     ],
-    "director_collections": [
-      "martin_scorsese"
-    ],
-    "poster_path": "/A99yzz1W3NCG6zR2HXSwn2kWlse.jpg",
-    "backdrop_path": "/5AibuYyzAlJesXvZVjW4vFeqKpj.jpg",
-    "overview": "미국 남서부에 사는 가정주부 앨리스는 건달이었던 남편이 죽자, 어린 시절부터 꿈꿔왔던 것이지만 결혼으로 인해 접어야했던 가수의 꿈을 이루기 위해 조숙한 아들 토미와 함께 여행을 떠나기로 한다. 맨 처음 피닉스에 짐을 푼 그녀는 라운지의 가수 자리를 얻게 되지만 나이트클럽에서 만난 벤이 죽은 남편과 다름없이 비열하고 폭력적인 사람임을 알게 되자 툭손으로 도망친다. 식당에서 웨이트리스 자리를 얻게 된 앨리스는 처음에는 그 일을 너무나 싫어하지만 동료 웨이트리스인 플로와 베라의 도움을 받아가며 차츰 적응해간다. 그 과정에서 조금씩 자신의 가치를 발견해가는 앨리스에게 목장 주인인 데이빗이 구애를 하는데...",
-    "runtime": 112,
+    "poster_path": "/b4lrRaLFdOn6zy57EhDMQ34HGfF.jpg",
+    "backdrop_path": "/6MbFN88F27WvGC9WhAXq5KUIgTj.jpg",
+    "overview": "프랑스 니스의 촬영소에서 감독 페랑은 며느리와 시아버지의 사랑을 다룬 영화를 찍기 위해 배우와 스태프들을 불러 모은다. 할리우드에서 온 주연배우 쥘리는 신경쇠약에서 회복 중이고, 젊은 배우 알퐁스는 연기보다 여자친구의 마음에 더 신경을 쓴다. 왕년의 스타 세브린은 술에 의지한 채 대사를 잊기 일쑤이며, 현장에서는 사소한 소품 하나에도 수많은 결정이 필요하다. 페랑은 배우들의 불안과 제작 일정 사이를 오가며 그날 찍어야 할 장면을 어떻게든 완성하려 한다. 하지만 함께 지내는 시간이 길어질수록 사랑과 질투, 예기치 못한 사정이 촬영장 안으로 밀려들어 준비한 계획을 바꾸어 놓는다. 카메라 앞의 비극을 완성해야 하는 이들에게는 카메라 뒤의 하루를 무사히 넘기는 일부터가 모험이다.",
+    "runtime": 116,
     "countries": [
-      "United States"
+      "France",
+      "Italy"
     ],
     "genres": [
-      "로맨스",
+      "코미디",
       "드라마"
     ],
-    "awards": [],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1974,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
     "lists": [],
-    "title_en": "Alice Doesn't Live Here Anymore",
-    "kinolights_id": 58631
+    "director_collections": [],
+    "imdb_rating": 8,
+    "imdb_votes": 26882,
+    "kinolights_id": 42757
   },
   {
     "tmdb_id": 592,
@@ -35743,6 +36852,46 @@
     "kinolights_id": 27039
   },
   {
+    "tmdb_id": 10784,
+    "id": "10784",
+    "imdb_id": "tt0068327",
+    "title": "캬바레",
+    "original_title": "Cabaret",
+    "title_en": "Cabaret",
+    "release_year": 1972,
+    "directors": [
+      "밥 포스"
+    ],
+    "directors_en": [
+      "Bob Fosse"
+    ],
+    "poster_path": "/fMhOeJ2TvuY46iYGmsowhgRXfnr.jpg",
+    "backdrop_path": "/yInvVRrCmEypIt5hm0WvXkjxsQX.jpg",
+    "overview": "샐리보울은 30년대 베를린의 킷캇 클럽에서 명성을 떨친 전설적인 댄서다. 그녀는 최고의 매너를 지닌 영국 신사 브라이언 로버츠와 사랑에 빠지지만 그남자는 양성애자다. 샐리와 브라이언 두 사람은 동시에 부유한 플레이 보이 막시밀리언 폰 헤우네의 유혹을 받는다, 흔히 볼 수 있는 삼각 관계가 아닌 양성애가 얽힌 이중의 이 삼각관계에 끼어드는 것은 정치다. 샐리의 동료인 유대인 여자 나탈리는 바람둥이인 프리트와 사랑을 나누지만 나치가 득세하자 자신의 유대인 신분을 감춘채 살아남기위해 전전긍긍한다. 샐리는 브라이언의 아이를 임신하지만 자신의 직업적인 미래를 위해 아이를 지운다. 그러자 브라이언은 영국으로 돌아간다.",
+    "runtime": 124,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "음악",
+      "로맨스",
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1973,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.8,
+    "imdb_votes": 65055,
+    "kinolights_id": 2188
+  },
+  {
     "tmdb_id": 80382,
     "id": "80382",
     "title": "하수인",
@@ -35853,6 +37002,44 @@
     "lists": [],
     "title_en": "Boxcar Bertha",
     "kinolights_id": 58691
+  },
+  {
+    "tmdb_id": 45938,
+    "id": "45938",
+    "imdb_id": "tt0067805",
+    "title": "사랑의 여로",
+    "original_title": "Sunday Bloody Sunday",
+    "title_en": "Sunday Bloody Sunday",
+    "release_year": 1971,
+    "directors": [
+      "존 슐레진저"
+    ],
+    "directors_en": [
+      "John Schlesinger"
+    ],
+    "poster_path": "/7q1h3M1vDlsHDKRhoPOzKjmFCVq.jpg",
+    "backdrop_path": "/xkIaVZo98JFCteffdXRgZfcW5A.jpg",
+    "overview": "도시의 바쁘고 틀에 박힌 생활 속에 서로 필요에 의해 사랑을 주고 받는 알렉스와 다니엘. 변화없는 생활중에 자신들도 모르게 양성연애자인 봅을 동시에 사랑하고 공유하게된 두사람. 완벽한 듯 보였던 그들의 사이는 이제 질투와 의심만이 짙어가고, 사랑과 미래에 대한 갈등으로 흔들리는 두 사람은...",
+    "runtime": 110,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1972,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 6.9,
+    "imdb_votes": 8097,
+    "kinolights_id": 331
   },
   {
     "tmdb_id": 10669,
@@ -36195,6 +37382,46 @@
     "kinolights_id": 58749
   },
   {
+    "tmdb_id": 642,
+    "id": "642",
+    "imdb_id": "tt0064115",
+    "title": "내일을 향해 쏴라",
+    "original_title": "Butch Cassidy and the Sundance Kid",
+    "title_en": "Butch Cassidy and the Sundance Kid",
+    "release_year": 1969,
+    "directors": [
+      "George Roy Hill"
+    ],
+    "directors_en": [
+      "George Roy Hill"
+    ],
+    "poster_path": "/8f13WsmcCKI0BrV8juzko83WaLu.jpg",
+    "backdrop_path": "/C6jcUqld8M6hZQmzBxgwHuQ4qT.jpg",
+    "overview": "1890년대 미국 서부. 부치 캐시디와 선댄스 키드는 갱단을 이끌고 은행만 전문적으로 터는 은행 강도들로, 사람들을 해치는 것을 최대한으로 피하는 양심적인 강도들이다. 보스인 부치는 머리 회전이 빠르고 인심은 좋지만 총솜씨는 별로 없고 반면, 선댄스는 부치와는 정반대로 구변은 별로 없지만 총솜씨는 당해낼 사람이 없다. 미래에 대한 희망도 없이 돈이 생기면 써버리고 없으면 은행을 터는 그들이지만 세상을 바라보는 눈은 매우 낙천적이며 낭만적이기도 하다. 그러다 모처럼 몇차례 열차를 턴 것이 화근이 되어 추적을 받게 된 부치와 선댄스, 선댄스의 애인 에타는 하는 수 없이 볼리비아로 간다. 하지만 볼리비아는 그들이 생각했던 것보다 가난한 나라로 영어가 통하지 않아 부치와 선댄스는 에타에게서 스페인어를 배운다. 볼리비아에서도 털고 도망치고를 반복하는 은행 털이가 순조롭게 이어지는데..",
+    "runtime": 111,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "서부",
+      "범죄",
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1971,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 8,
+    "imdb_votes": 240925,
+    "kinolights_id": 26615
+  },
+  {
     "tmdb_id": 36194,
     "id": "36194",
     "title": "사랑의 메신저",
@@ -36490,6 +37717,12 @@
         "ceremony_year": 1970,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 1970,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -36651,6 +37884,46 @@
     "kinolights_id": 8867
   },
   {
+    "tmdb_id": 37247,
+    "id": "37247",
+    "imdb_id": "tt0061722",
+    "title": "졸업",
+    "original_title": "The Graduate",
+    "title_en": "The Graduate",
+    "release_year": 1967,
+    "directors": [
+      "마이크 니콜스"
+    ],
+    "directors_en": [
+      "Mike Nichols"
+    ],
+    "poster_path": "/4eKzatXQnuWzH0fiLkXXoNmpl5F.jpg",
+    "backdrop_path": "/lIY8ZTp6OJTAMfiorDGsPsJ5LT.jpg",
+    "overview": "이스턴 대학을 우수한 성적으로 졸업하고 귀가한 벤저민은 주변 사람들로부터 기대를 한 몸에 받고 있지만 졸업 후 자신이 무엇을 해야 할 지에 대해선 아무런 계획이나 이상도 갖고 있지 못한 인물. 그는 파티석상에서부터 시작된 미세스 로빈슨의 끈질긴 유혹에 걸려들어 마침내 무질서한 생활에 빠져든다. 그녀의 조카 엘레인을 로빈슨으로부터 소개받은 벤은 미세스 로빈슨의 강요로 엘레인을 따돌리려 하나, 그녀의 진실을 깨닫게 되어 둘은 사랑에 빠진다. 그러나 이모와의 불륜을 알게 되어 고민하던 엘레인은 학교로 돌아가 의대생인 칼 스미스와의 결혼을 생각하게 된다.",
+    "runtime": 107,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스",
+      "코미디"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1969,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 8,
+    "imdb_votes": 305938,
+    "kinolights_id": 39876
+  },
+  {
     "tmdb_id": 162421,
     "id": "162421",
     "title": "초기 작업 (얼리 웍스)",
@@ -36760,6 +38033,51 @@
     "lists": [],
     "title_en": "2001: A Space Odyssey",
     "kinolights_id": 16865
+  },
+  {
+    "tmdb_id": 874,
+    "id": "874",
+    "title": "4계절의 사나이",
+    "original_title": "A Man for All Seasons",
+    "release_year": 1966,
+    "directors": [
+      "프레드 진네만"
+    ],
+    "directors_en": [
+      "Fred Zinnemann"
+    ],
+    "poster_path": "/vq1OQFvbpFuxX0iqRgUpjo9pi1R.jpg",
+    "backdrop_path": "/wRMUl6PuWh3YmNU4pQMT5eNScwr.jpg",
+    "overview": "영국 왕 헨리 8세에게 신임받는 법률가 토머스 모어는 뛰어난 판단력과 굳건한 신앙, 양심을 지닌 인물이다. 왕이 혼인을 무효로 하고 새 결혼을 하려 하자, 모어는 교회의 권위를 거스르는 방식에 동의하지 않는다. 대법관의 자리에 오른 뒤에도 왕에게 동조하지 않는 그를 향해, 호의와 설득은 차츰 협박과 감시로 변한다. 왕이 스스로 영국 교회의 수장이 되려 하면서 모어는 관직을 내려놓고, 침묵과 법의 원칙으로 가족과 신념을 함께 지키려 한다. 궁정의 야심가들은 그의 침묵마저 불복종의 증거로 삼으려 하고, 충성을 맹세하라는 요구는 피할 수 없는 선택이 된다. 한마디면 모든 것을 지킬 수 있다는 유혹 앞에서, 모어는 자신에게 거짓말하지 않을 자유를 어디까지 지켜낼 수 있을까?",
+    "runtime": 120,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "역사"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1968,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "oscars",
+        "ceremony_year": 1967,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "imdb_id": "tt0060665",
+    "imdb_rating": 7.7,
+    "imdb_votes": 41084,
+    "director_collections": [],
+    "title_en": "A Man for All Seasons",
+    "kinolights_id": 59052
   },
   {
     "tmdb_id": 122671,
@@ -37019,45 +38337,6 @@
     "kinolights_id": 3765
   },
   {
-    "tmdb_id": 874,
-    "id": "874",
-    "title": "4계절의 사나이",
-    "original_title": "A Man for All Seasons",
-    "release_year": 1966,
-    "directors": [
-      "프레드 진네만"
-    ],
-    "directors_en": [
-      "Fred Zinnemann"
-    ],
-    "poster_path": "/vq1OQFvbpFuxX0iqRgUpjo9pi1R.jpg",
-    "backdrop_path": "/wRMUl6PuWh3YmNU4pQMT5eNScwr.jpg",
-    "overview": "영국 왕 헨리 8세에게 신임받는 법률가 토머스 모어는 뛰어난 판단력과 굳건한 신앙, 양심을 지닌 인물이다. 왕이 혼인을 무효로 하고 새 결혼을 하려 하자, 모어는 교회의 권위를 거스르는 방식에 동의하지 않는다. 대법관의 자리에 오른 뒤에도 왕에게 동조하지 않는 그를 향해, 호의와 설득은 차츰 협박과 감시로 변한다. 왕이 스스로 영국 교회의 수장이 되려 하면서 모어는 관직을 내려놓고, 침묵과 법의 원칙으로 가족과 신념을 함께 지키려 한다. 궁정의 야심가들은 그의 침묵마저 불복종의 증거로 삼으려 하고, 충성을 맹세하라는 요구는 피할 수 없는 선택이 된다. 한마디면 모든 것을 지킬 수 있다는 유혹 앞에서, 모어는 자신에게 거짓말하지 않을 자유를 어디까지 지켜낼 수 있을까?",
-    "runtime": 120,
-    "countries": [
-      "United Kingdom"
-    ],
-    "genres": [
-      "드라마",
-      "역사"
-    ],
-    "awards": [
-      {
-        "festival": "oscars",
-        "ceremony_year": 1967,
-        "category": "최우수 작품상",
-        "tier": "grand"
-      }
-    ],
-    "lists": [],
-    "imdb_id": "tt0060665",
-    "imdb_rating": 7.7,
-    "imdb_votes": 41084,
-    "director_collections": [],
-    "title_en": "A Man for All Seasons",
-    "kinolights_id": 59052
-  },
-  {
     "tmdb_id": 267487,
     "id": "267487",
     "title": "귀로",
@@ -37093,6 +38372,44 @@
     "director_collections": [],
     "title_en": "Homebound",
     "kinolights_id": 12419
+  },
+  {
+    "tmdb_id": 396,
+    "id": "396",
+    "imdb_id": "tt0061184",
+    "title": "누가 버지니아 울프를 두려워하랴",
+    "original_title": "Who's Afraid of Virginia Woolf?",
+    "title_en": "Who's Afraid of Virginia Woolf?",
+    "release_year": 1966,
+    "directors": [
+      "마이크 니콜스"
+    ],
+    "directors_en": [
+      "Mike Nichols"
+    ],
+    "poster_path": "/wF7ihB5V5gSm6zxjv3ZhHOpgREI.jpg",
+    "backdrop_path": "/sZxPKiNCK8piKBtXAbm3Ucj6RQk.jpg",
+    "overview": "뉴잉글랜드의 작은 대학에서 역사를 가르치는 중년 교수 조지와 총장의 딸인 아내 마사는 교수 모임을 마치고 새벽 2시가 넘어 술에 취한 채 집으로 돌아온다. 마사는 남편과 상의도 없이 파티에서 만난 젊은 부부를 술자리에 초대했다고 통보하고, 곧 신임 생물학 교수 닉과 그의 소심한 아내 허니가 문을 두드린다. 술잔이 오갈수록 조지와 마사는 손님들 앞에서도 아랑곳하지 않고 서로를 향해 날 선 독설과 조롱을 퍼붓고, 마사는 노골적으로 닉에게 추파를 던진다. 처음에는 당황하던 닉과 허니도 어느새 두 사람이 벌이는 잔인한 심리 게임에 휘말려 감춰 두었던 비밀을 하나씩 드러내게 된다. 그리고 이 부부가 절대 입에 올리지 않기로 했던 아들에 관한 이야기가 꺼내지면서, 새벽까지 이어지는 술자리는 누구도 빠져나올 수 없는 감정의 전쟁터로 변해 가는데...",
+    "runtime": 131,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1967,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 8,
+    "imdb_votes": 84306,
+    "kinolights_id": 36838
   },
   {
     "tmdb_id": 76072,
@@ -37438,6 +38755,52 @@
     "kinolights_id": 63860
   },
   {
+    "tmdb_id": 11113,
+    "id": "11113",
+    "title": "마이 페어 레이디",
+    "original_title": "My Fair Lady",
+    "release_year": 1964,
+    "directors": [
+      "조지 큐커"
+    ],
+    "directors_en": [
+      "George Cukor"
+    ],
+    "poster_path": "/yzcoWv7NVsBc5Eh4gkmIqJTCM7J.jpg",
+    "backdrop_path": "/xMoQjqa3JUc2unO4nF9PmM1JTQu.jpg",
+    "overview": "런던 거리에서 꽃을 파는 일라이자는 거친 억양 때문에 꽃가게에 취직하기조차 어렵지만, 지금보다 나은 삶을 꿈꾼다. 그녀의 말을 듣던 음성학자 히긴스는 발음만 고치면 상류층 숙녀로 통하게 할 수 있다고 자신만만하게 장담한다. 이 말을 기억한 일라이자가 수업을 청하러 오자, 피커링 대령은 히긴스의 도전을 내기로 받아들이며 교육 비용을 대기로 한다. 히긴스의 집에 머물게 된 일라이자는 말하는 법부터 사교 예절까지 혹독하게 배우며 익숙한 자신을 조금씩 바꾸어 간다. 그러나 가르치는 데만 몰두하는 교수와 존중받고 싶은 제자 사이에는 발음 문제로 해결되지 않는 갈등이 쌓인다. 사람들은 그녀의 말투가 달라지면 다른 눈으로 바라보겠지만, 일라이자가 원하는 삶도 그 시선 안에 있을까?",
+    "runtime": 170,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "음악",
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1966,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "oscars",
+        "ceremony_year": 1965,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "imdb_id": "tt0058385",
+    "imdb_rating": 7.7,
+    "imdb_votes": 109246,
+    "director_collections": [],
+    "title_en": "My Fair Lady",
+    "kinolights_id": 36072
+  },
+  {
     "tmdb_id": 4772,
     "id": "4772",
     "title": "막다른 골목",
@@ -37740,6 +39103,48 @@
     "title_en": "Cathy Come Home"
   },
   {
+    "tmdb_id": 935,
+    "id": "935",
+    "imdb_id": "tt0057012",
+    "imdb_rating": 8.3,
+    "imdb_votes": 558162,
+    "title": "닥터 스트레인지러브",
+    "original_title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "release_year": 1964,
+    "directors": [
+      "스탠리 큐브릭"
+    ],
+    "directors_en": [
+      "Stanley Kubrick"
+    ],
+    "director_collections": [
+      "stanley_kubrick"
+    ],
+    "poster_path": "/2VrsnlM63ab3oAuMt3XOnbGYMY6.jpg",
+    "backdrop_path": "/7i0L2ee4Iy0aXV6vR5u1ZmblOrx.jpg",
+    "overview": "미 공군의 잭 리퍼 장군은 공산주의자들이 미국인의 신성한 혈통을 오염시킬 음모를 꾸미고 있다는 망상에 사로잡혀 핵폭격기를 출격시킨다. 미국 대통령은 절대절명의 위기를 해결 하기 위해 자문회를 소집하는데, 그 자리에서 소련 대사는 만일 소련이 핵공격을 당한다면 지구상의 모든 동식물이 파멸되는 운명의 날이 다가오게 될 것이라고 경고한다. 전 나치주의자였던 천재 과학자 스트레인지러브 박사는 핵무기에 지구의 운명이 달려있다는 사실이 너무 명백하므로 핵무기로 상황을 대응할 수 없다는 결론을 내린다. 과연 폭격기는 제 시간에 제거될 수 있을 것인가? 아니면 잭 리퍼 장군이 전세계를 파멸시키는데 성공 할 것인가?",
+    "runtime": 95,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "genres": [
+      "코미디",
+      "전쟁"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1965,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "title_en": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "kinolights_id": 10396
+  },
+  {
     "tmdb_id": 42744,
     "id": "42744",
     "title": "더 낵... 앤드 하우 투 겟 잇",
@@ -37777,46 +39182,6 @@
     "director_collections": [],
     "title_en": "The Knack... and How to Get It",
     "kinolights_id": 63842
-  },
-  {
-    "tmdb_id": 11113,
-    "id": "11113",
-    "title": "마이 페어 레이디",
-    "original_title": "My Fair Lady",
-    "release_year": 1964,
-    "directors": [
-      "조지 큐커"
-    ],
-    "directors_en": [
-      "George Cukor"
-    ],
-    "poster_path": "/yzcoWv7NVsBc5Eh4gkmIqJTCM7J.jpg",
-    "backdrop_path": "/xMoQjqa3JUc2unO4nF9PmM1JTQu.jpg",
-    "overview": "런던 거리에서 꽃을 파는 일라이자는 거친 억양 때문에 꽃가게에 취직하기조차 어렵지만, 지금보다 나은 삶을 꿈꾼다. 그녀의 말을 듣던 음성학자 히긴스는 발음만 고치면 상류층 숙녀로 통하게 할 수 있다고 자신만만하게 장담한다. 이 말을 기억한 일라이자가 수업을 청하러 오자, 피커링 대령은 히긴스의 도전을 내기로 받아들이며 교육 비용을 대기로 한다. 히긴스의 집에 머물게 된 일라이자는 말하는 법부터 사교 예절까지 혹독하게 배우며 익숙한 자신을 조금씩 바꾸어 간다. 그러나 가르치는 데만 몰두하는 교수와 존중받고 싶은 제자 사이에는 발음 문제로 해결되지 않는 갈등이 쌓인다. 사람들은 그녀의 말투가 달라지면 다른 눈으로 바라보겠지만, 일라이자가 원하는 삶도 그 시선 안에 있을까?",
-    "runtime": 170,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "코미디",
-      "음악",
-      "드라마"
-    ],
-    "awards": [
-      {
-        "festival": "oscars",
-        "ceremony_year": 1965,
-        "category": "최우수 작품상",
-        "tier": "grand"
-      }
-    ],
-    "lists": [],
-    "imdb_id": "tt0058385",
-    "imdb_rating": 7.7,
-    "imdb_votes": 109246,
-    "director_collections": [],
-    "title_en": "My Fair Lady",
-    "kinolights_id": 36072
   },
   {
     "tmdb_id": 49457,
@@ -37968,41 +39333,6 @@
     "director_collections": [],
     "title_en": "Sandra",
     "kinolights_id": 20427
-  },
-  {
-    "tmdb_id": 935,
-    "id": "935",
-    "imdb_id": "tt0057012",
-    "imdb_rating": 8.3,
-    "imdb_votes": 558162,
-    "title": "닥터 스트레인지러브",
-    "original_title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
-    "release_year": 1964,
-    "directors": [
-      "스탠리 큐브릭"
-    ],
-    "directors_en": [
-      "Stanley Kubrick"
-    ],
-    "director_collections": [
-      "stanley_kubrick"
-    ],
-    "poster_path": "/2VrsnlM63ab3oAuMt3XOnbGYMY6.jpg",
-    "backdrop_path": "/7i0L2ee4Iy0aXV6vR5u1ZmblOrx.jpg",
-    "overview": "미 공군의 잭 리퍼 장군은 공산주의자들이 미국인의 신성한 혈통을 오염시킬 음모를 꾸미고 있다는 망상에 사로잡혀 핵폭격기를 출격시킨다. 미국 대통령은 절대절명의 위기를 해결 하기 위해 자문회를 소집하는데, 그 자리에서 소련 대사는 만일 소련이 핵공격을 당한다면 지구상의 모든 동식물이 파멸되는 운명의 날이 다가오게 될 것이라고 경고한다. 전 나치주의자였던 천재 과학자 스트레인지러브 박사는 핵무기에 지구의 운명이 달려있다는 사실이 너무 명백하므로 핵무기로 상황을 대응할 수 없다는 결론을 내린다. 과연 폭격기는 제 시간에 제거될 수 있을 것인가? 아니면 잭 리퍼 장군이 전세계를 파멸시키는데 성공 할 것인가?",
-    "runtime": 95,
-    "countries": [
-      "United Kingdom",
-      "United States"
-    ],
-    "genres": [
-      "코미디",
-      "전쟁"
-    ],
-    "awards": [],
-    "lists": [],
-    "title_en": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
-    "kinolights_id": 10396
   },
   {
     "tmdb_id": 58897,
@@ -38225,6 +39555,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 1964,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 1964,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -38497,6 +39833,12 @@
         "ceremony_year": 1963,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 1963,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -38650,6 +39992,46 @@
     "lists": [],
     "title_en": "Lolita",
     "kinolights_id": 40103
+  },
+  {
+    "tmdb_id": 46592,
+    "id": "46592",
+    "imdb_id": "tt0052600",
+    "imdb_rating": 8.2,
+    "imdb_votes": 12564,
+    "title": "병사의 발라드",
+    "original_title": "Баллада о солдате",
+    "title_en": "Ballad of a Soldier",
+    "release_year": 1959,
+    "directors": [
+      "Григорий Чухрай"
+    ],
+    "directors_en": [
+      "Grigoriy Chukhray"
+    ],
+    "poster_path": "/bBkSnq2LgAHiX3Aq3zScpyHQ13s.jpg",
+    "backdrop_path": "/dt580H0MCP5Epuc0sI9TxmtjqnU.jpg",
+    "overview": "독일군과의 전투에서 큰 공을 세워 휴가를 받은 알료사는 고향으로 가는 열차 안에서 위기에 처한 소녀를 도와준다. 이 일을 계기로 알료사와 소녀는 가까워지지만, 짧은 휴가 기간은 끝나간다. 해빙기의 대표적인 작품으로 전쟁의 폐해와 실상을 그리기보다는 한 병사의 일상과 남겨진 가족의 모습을 그려 기존의 전쟁영화와 차별성을 보여주었다.",
+    "runtime": 89,
+    "countries": [
+      "Soviet Union"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스",
+      "전쟁"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1962,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "kinolights_id": 66319
   },
   {
     "tmdb_id": 33765,
@@ -38807,6 +40189,45 @@
     "director_collections": [],
     "title_en": "Ivan's Childhood",
     "kinolights_id": 18554
+  },
+  {
+    "tmdb_id": 990,
+    "id": "990",
+    "imdb_id": "tt0054997",
+    "title": "허슬러",
+    "original_title": "The Hustler",
+    "title_en": "The Hustler",
+    "release_year": 1961,
+    "directors": [
+      "로버트 로센"
+    ],
+    "directors_en": [
+      "Robert Rossen"
+    ],
+    "poster_path": "/snItsSViawjaadW9mlWUmGwR41R.jpg",
+    "backdrop_path": "/tGOfacXHjOSjsFCOcGN7IwdeipF.jpg",
+    "overview": "당구장을 떠돌며 내기로 돈을 버는 에디는 뛰어난 실력을 믿고 전설적인 선수 미네소타 팻에게 도전한다. 긴 승부에서 크게 앞서 나가지만 그만둘 때를 놓친 그는 술과 자만에 휘말려 판돈을 잃고, 후견인 찰리마저 떠나보낸다. 도시를 헤매던 에디는 버스 터미널에서 외롭게 살아가는 사라를 만나 함께 지내며 서로의 상처에 기대기 시작한다. 그러나 팻을 이겨야 자신을 증명할 수 있다는 집착은 사라와의 평온보다 강하게 그를 당구장으로 끌어당긴다. 냉혹한 도박꾼 버트는 에디에게 재능은 있지만 승자의 품성은 없다며, 수익의 대부분을 받는 조건으로 다음 도전을 지원하겠다고 제안한다. 다시 큐를 잡을 기회를 얻으려는 에디는 자신이 진정으로 걸고 있는 것이 무엇인지 아직 알지 못한다.",
+    "runtime": 135,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1962,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.9,
+    "imdb_votes": 91001,
+    "kinolights_id": 59243
   },
   {
     "tmdb_id": 31104,
@@ -39022,6 +40443,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 1961,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 1961,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -39299,6 +40726,12 @@
         "ceremony_year": 1960,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 1960,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -39497,6 +40930,45 @@
     "director_collections": [],
     "title_en": "The 400 Blows",
     "kinolights_id": 6888
+  },
+  {
+    "tmdb_id": 43103,
+    "id": "43103",
+    "imdb_id": "tt0053226",
+    "title": "꼭대기 방",
+    "original_title": "Room at the Top",
+    "title_en": "Room at the Top",
+    "release_year": 1958,
+    "directors": [
+      "잭 클레이튼"
+    ],
+    "directors_en": [
+      "Jack Clayton"
+    ],
+    "poster_path": "/uuyruoqh7oBtjwN1mJyOF04CPjO.jpg",
+    "backdrop_path": "/3U5CUwhmJuPzWxlOfiIoJqy6dgi.jpg",
+    "overview": "영국의 황량한 공장 지대. 냉혹하고 잇속이 밝은 노동자 조 램튼(로렌스 하비 분)은 백만장자 도날드 울핏이 경영하는 노스 컨트리의 공장에서 일자리를 잡게 된다. 조 램튼은 밤 시간의 무료함을 달래기 위해 극장의 단원이 되고, 그곳에서 수잔이라는 순진한 소녀를 만나게 된다.  그런데 그녀가 자신이 다 니는 공장 사장의 딸이라는 사실을 알게 되고, 조 램튼은 그녀를 유혹해 반드시 성공하고 말겠다는 야심을 불태운다. 램튼은 그러면서도 다른 한편으로 같은 극단원인 프랑스의 유부녀(시몬 시뇨레 분)와 불륜의 관계에 빠 져든다. 램튼은 프랑스의 유부녀를 한낱 노리개 정도로 여기고 있었지만 유부녀는 수잔이 램튼의 아이를 임신했다는 사실을 알고 자살해버리고 만다. 영혼을 담보로 한 램튼의 야망은 성공할 수 있을까?",
+    "runtime": 115,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1959,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.5,
+    "imdb_votes": 8454,
+    "kinolights_id": 7463
   },
   {
     "tmdb_id": 43100,
@@ -39948,6 +41420,12 @@
         "ceremony_year": 1958,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 1958,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -40113,6 +41591,45 @@
     "kinolights_id": 44184
   },
   {
+    "tmdb_id": 52726,
+    "id": "52726",
+    "imdb_id": "tt0049259",
+    "title": "목로주점",
+    "original_title": "Gervaise",
+    "title_en": "Gervaise",
+    "release_year": 1956,
+    "directors": [
+      "르네 클레망"
+    ],
+    "directors_en": [
+      "René Clément"
+    ],
+    "poster_path": "/lyE99xFGW1bHGvDRYLrpTO5oFej.jpg",
+    "backdrop_path": "/8KN3dO60kxzcLHEbAUghlKZKF2k.jpg",
+    "overview": "19세기 경제 공황 때, 빈곤과 퇴페에 찌든 파리 뒷골목. 남편이 바람나 떠나버린 후, 절름발이 제르베즈는 두 아이와 함께 어렵게 살아간다. 그러던 어느날 그녀는 마음씨 착한 쿠포와 재혼을 하게 된다. 그러나 행복도 잠시 쿠포가 다치면서 비극은 시작된다. 한 여자와 두 남자와의 기구한 동거생활, 마침내 실성해버린 제르베즈는 술주정뱅이로 전락하고 만다.",
+    "runtime": 112,
+    "countries": [
+      "France"
+    ],
+    "genres": [
+      "로맨스",
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1957,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.3,
+    "imdb_votes": 1872,
+    "kinolights_id": 14030
+  },
+  {
     "tmdb_id": 897,
     "id": "897",
     "title": "아푸 제2부: 아파라지토",
@@ -40222,6 +41739,45 @@
     "director_collections": [],
     "title_en": "Friendly Persuasion",
     "kinolights_id": 9274
+  },
+  {
+    "tmdb_id": 43323,
+    "id": "43323",
+    "imdb_id": "tt0049674",
+    "title": "리차드 3세",
+    "original_title": "Richard III",
+    "title_en": "Richard III",
+    "release_year": 1955,
+    "directors": [
+      "로렌스 올리비에"
+    ],
+    "directors_en": [
+      "Laurence Olivier"
+    ],
+    "poster_path": "/3zp2Kg5bvlFkKmWiQLmuWQAIEgG.jpg",
+    "backdrop_path": "/yVPt70dRNKG5ki3WCDuinK7sjRF.jpg",
+    "overview": "1930년대 영국, 왕의 암살로 끝난 시민 전쟁으로 요오크카의 맏이 에드워드가 왕위에 오르나 그의 왕권에 불만을 품은 막내 동생 리차드 글로쎄스터(Richard III: 로렌스 올리비에 분)은 마음에 두고 있던 앤(Lady Anne Neville: 클레어 브룸 분)을 얻기 위해 그녀의 남편을 처참히 죽이고 아내로 맞게 된다. 리차드는 자신의 집권에 방해가 되는 사람들을 하나씩 제거해 나갈 계획을 세운다. 맨처음 희생자는 자신의 정치적 야심에 걸림돌로 여기는 큰 형 클러랜스(George, Duke of Clarence: 존 제일거드 분)를 탑에 가두어 끝내 심복 타이렛(James Tyrell: 패트릭 드로튼 분)을 시켜 살해한다. 이어 엘리자베스(Elizabeth Woodville, Queen Elizabeth: 매리 커리지 분) 오빠 리버스(Antony Woodville, Earl Rivers: 클리브 모톤 분)는 정부와 정사 중 리차드에 의해 비참하게 살해된다. 또한 리차드는 어린 승계자 웨일즈 왕자(Edward, Prince Of Wales: 폴 휴스턴 분)와 웨일즈의 동생 제임스도 탑에 가두어 살해한 후 호민관의 지위에 오른다. 그런 다음 카리스마적인 리차드를 추앙하는 무리들에 의해 '리차드 3세'로 추대됨으로써 그의 숙원인 제왕의 자리에 서게 된다. 그러나 새로운 왕, 리차드 3세에 반대하는 세력은 점점 더 거세게 밀려온다. 한편 색마 리차드는 엘리자베스 여왕을 설득해 그녀의 딸과 결혼하려 하나 자신과 숙명의 대결자 헨리 리치몬드에게 빼앗기고 만다. 결국 '이기기 전엔 죽어도 물러서지 않는다'던 리차드는 민의의 대변자, 헨리 리치몬드가 이끄는 군대에 도전을 받아 불길 속에서 추락하는 비참한 최후를 맞는다.",
+    "runtime": 155,
+    "countries": [
+      "United Kingdom"
+    ],
+    "genres": [
+      "드라마",
+      "역사"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1956,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.3,
+    "imdb_votes": 6023,
+    "kinolights_id": 12082
   },
   {
     "tmdb_id": 15919,
@@ -40418,6 +41974,64 @@
     "lists": [],
     "title_en": "The Killing",
     "kinolights_id": 61506
+  },
+  {
+    "tmdb_id": 204,
+    "id": "204",
+    "title": "공포의 보수",
+    "original_title": "Le Salaire de la peur",
+    "release_year": 1953,
+    "directors": [
+      "앙리조르주 클루조"
+    ],
+    "directors_en": [
+      "Henri-Georges Clouzot"
+    ],
+    "poster_path": "/zmd8wphrI1MHO6LB215VtQGXVXW.jpg",
+    "backdrop_path": "/pYj2esro7xK6uqt7Kjk3Jicjigr.jpg",
+    "overview": "남미의 외딴 마을에 발이 묶인 마리오는 일자리도 떠날 여비도 없이 하루하루를 보내며 고향으로 돌아갈 기회만 기다린다. 근처 유전에 큰불이 나자 석유 회사는 불길을 잡을 폭약을 운반할 운전사 네 명을 모집하고 거액의 보수를 내건다. 마리오와 조, 루이지와 빔바는 두 대의 낡은 트럭에 작은 충격에도 폭발하는 니트로글리세린을 싣고 출발한다. 목적지까지 이어진 험로에는 요철과 절벽, 길을 가로막은 바위가 차례로 나타나며 운전대를 잡은 손을 긴장시킨다. 평소 큰소리치던 조가 두려움에 흔들리자 마리오와의 관계도 갈수록 날카로워진다. 마을을 벗어날 돈을 얻으려면, 네 사람은 서로에게 의지하면서도 바로 옆에 실린 죽음을 끝까지 움직여야 한다.",
+    "runtime": 148,
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "genres": [
+      "드라마",
+      "스릴러",
+      "모험"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1955,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "cannes",
+        "ceremony_year": 1953,
+        "category": "황금종려상",
+        "tier": "grand"
+      },
+      {
+        "festival": "berlin",
+        "ceremony_year": 1953,
+        "category": "황금곰상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [
+      {
+        "list": "bong_picks",
+        "rank": null
+      }
+    ],
+    "imdb_id": "tt0046268",
+    "imdb_rating": 8.1,
+    "imdb_votes": 75010,
+    "director_collections": [],
+    "title_en": "The Wages of Fear",
+    "kinolights_id": 14585
   },
   {
     "tmdb_id": 148836,
@@ -40683,6 +42297,51 @@
     "kinolights_id": 12292
   },
   {
+    "tmdb_id": 5000,
+    "id": "5000",
+    "title": "금지된 장난",
+    "original_title": "Jeux interdits",
+    "release_year": 1952,
+    "directors": [
+      "르네 클레망"
+    ],
+    "directors_en": [
+      "René Clément"
+    ],
+    "poster_path": "/ehuwkjyFxfPQkiO2Aa1u1liIgS2.jpg",
+    "backdrop_path": "/iNkgF4uBzcFTrY3NN6JrlCD5Ho.jpg",
+    "overview": "독일군의 폭격으로 부모를 잃은 뽈레뜨는 자기의 귀여운 강아지를 안고 헤메다가 근처 농가에서 사는 미셀을 만난다. 미셀은 뽈레트가 고아가 되었음을 알아채고 자기 집으로 데려와 미셀과 함께 강아지를 묻어준 뒤 무덤에 십자가를 세워준다. 살아있는 것이 죽었을 때는 이렇게 묻어주는 것이라고 알게된 뽈레트는 새든, 벌레든 죽은 동물을 모아 무덤을 만들고 십자가를 세워준다. 무덤은 점점 늘어가고 십자가가 더욱 많이 필요해지자 미셀은 교회 제단에 놓여진 십자가를 훔치려 하고, 거기에 그치지 않고 형의 묘지에서 십자가를 뽑아온다. 그러나 뽈레트를 고아수용소로 데려 가기 위해 헌병이 찾아오고 미셀과 헤어진다. 전쟁 고아라는 딱지를 붙이고 혼잡한 정류장 대합실 구석에 서있던 뽈레트는 어디선가 미셀이라고 부르는 듯한 소리를 듣고 계속 미셀을 외치며 군중들 속으로 사라진다.",
+    "runtime": 86,
+    "countries": [
+      "France"
+    ],
+    "genres": [
+      "드라마",
+      "전쟁"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1954,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "venice",
+        "ceremony_year": 1952,
+        "category": "황금사자상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "imdb_id": "tt0043686",
+    "imdb_rating": 8,
+    "imdb_votes": 14456,
+    "director_collections": [],
+    "title_en": "Forbidden Games",
+    "kinolights_id": 36651
+  },
+  {
     "tmdb_id": 92784,
     "id": "92784",
     "title": "로미오와 줄리엣",
@@ -40877,56 +42536,44 @@
     "kinolights_id": 62467
   },
   {
-    "tmdb_id": 204,
-    "id": "204",
-    "title": "공포의 보수",
-    "original_title": "Le Salaire de la peur",
-    "release_year": 1953,
+    "tmdb_id": 51619,
+    "id": "51619",
+    "imdb_id": "tt0044446",
+    "title": "소리의 장벽",
+    "original_title": "The Sound Barrier",
+    "title_en": "The Sound Barrier",
+    "release_year": 1952,
     "directors": [
-      "앙리조르주 클루조"
+      "데이비드 린"
     ],
     "directors_en": [
-      "Henri-Georges Clouzot"
+      "David Lean"
     ],
-    "poster_path": "/zmd8wphrI1MHO6LB215VtQGXVXW.jpg",
-    "backdrop_path": "/pYj2esro7xK6uqt7Kjk3Jicjigr.jpg",
-    "overview": "남미의 외딴 마을에 발이 묶인 마리오는 일자리도 떠날 여비도 없이 하루하루를 보내며 고향으로 돌아갈 기회만 기다린다. 근처 유전에 큰불이 나자 석유 회사는 불길을 잡을 폭약을 운반할 운전사 네 명을 모집하고 거액의 보수를 내건다. 마리오와 조, 루이지와 빔바는 두 대의 낡은 트럭에 작은 충격에도 폭발하는 니트로글리세린을 싣고 출발한다. 목적지까지 이어진 험로에는 요철과 절벽, 길을 가로막은 바위가 차례로 나타나며 운전대를 잡은 손을 긴장시킨다. 평소 큰소리치던 조가 두려움에 흔들리자 마리오와의 관계도 갈수록 날카로워진다. 마을을 벗어날 돈을 얻으려면, 네 사람은 서로에게 의지하면서도 바로 옆에 실린 죽음을 끝까지 움직여야 한다.",
-    "runtime": 148,
+    "poster_path": "/cExgxdISr0gEvVr74mmpEL4yLh4.jpg",
+    "backdrop_path": "/ycw1LTBimIrYIKegutP0SGULZG8.jpg",
+    "overview": "2차대전의 영웅 토니(Tony Garthwaite: 니젤 패트릭 분)는 비행기 개발 회사의 사장 딸 수잔(Susan Garthwaite: 앤 토드 분)과 결혼을 한다. 장인은 초성능의 비행기 개발에만 집착한 나머지 뛰어난 비행사들을 실험용으로 희생시켜 딸과 갈등한다.",
+    "runtime": 117,
     "countries": [
-      "France",
-      "Italy"
+      "United Kingdom"
     ],
     "genres": [
       "드라마",
-      "스릴러",
-      "모험"
+      "로맨스",
+      "전쟁"
     ],
     "awards": [
       {
-        "festival": "cannes",
+        "festival": "bafta",
         "ceremony_year": 1953,
-        "category": "황금종려상",
-        "tier": "grand"
-      },
-      {
-        "festival": "berlin",
-        "ceremony_year": 1953,
-        "category": "황금곰상",
+        "category": "최우수 작품상",
         "tier": "grand"
       }
     ],
-    "lists": [
-      {
-        "list": "bong_picks",
-        "rank": null
-      }
-    ],
-    "imdb_id": "tt0046268",
-    "imdb_rating": 8.1,
-    "imdb_votes": 75010,
+    "lists": [],
     "director_collections": [],
-    "title_en": "The Wages of Fear",
-    "kinolights_id": 14585
+    "imdb_rating": 6.7,
+    "imdb_votes": 2734,
+    "kinolights_id": 32002
   },
   {
     "tmdb_id": 27191,
@@ -40966,45 +42613,6 @@
     "director_collections": [],
     "title_en": "The Greatest Show on Earth",
     "kinolights_id": 59329
-  },
-  {
-    "tmdb_id": 5000,
-    "id": "5000",
-    "title": "금지된 장난",
-    "original_title": "Jeux interdits",
-    "release_year": 1952,
-    "directors": [
-      "르네 클레망"
-    ],
-    "directors_en": [
-      "René Clément"
-    ],
-    "poster_path": "/ehuwkjyFxfPQkiO2Aa1u1liIgS2.jpg",
-    "backdrop_path": "/iNkgF4uBzcFTrY3NN6JrlCD5Ho.jpg",
-    "overview": "독일군의 폭격으로 부모를 잃은 뽈레뜨는 자기의 귀여운 강아지를 안고 헤메다가 근처 농가에서 사는 미셀을 만난다. 미셀은 뽈레트가 고아가 되었음을 알아채고 자기 집으로 데려와 미셀과 함께 강아지를 묻어준 뒤 무덤에 십자가를 세워준다. 살아있는 것이 죽었을 때는 이렇게 묻어주는 것이라고 알게된 뽈레트는 새든, 벌레든 죽은 동물을 모아 무덤을 만들고 십자가를 세워준다. 무덤은 점점 늘어가고 십자가가 더욱 많이 필요해지자 미셀은 교회 제단에 놓여진 십자가를 훔치려 하고, 거기에 그치지 않고 형의 묘지에서 십자가를 뽑아온다. 그러나 뽈레트를 고아수용소로 데려 가기 위해 헌병이 찾아오고 미셀과 헤어진다. 전쟁 고아라는 딱지를 붙이고 혼잡한 정류장 대합실 구석에 서있던 뽈레트는 어디선가 미셀이라고 부르는 듯한 소리를 듣고 계속 미셀을 외치며 군중들 속으로 사라진다.",
-    "runtime": 86,
-    "countries": [
-      "France"
-    ],
-    "genres": [
-      "드라마",
-      "전쟁"
-    ],
-    "awards": [
-      {
-        "festival": "venice",
-        "ceremony_year": 1952,
-        "category": "황금사자상",
-        "tier": "grand"
-      }
-    ],
-    "lists": [],
-    "imdb_id": "tt0043686",
-    "imdb_rating": 8,
-    "imdb_votes": 14456,
-    "director_collections": [],
-    "title_en": "Forbidden Games",
-    "kinolights_id": 36651
   },
   {
     "tmdb_id": 117478,
@@ -41082,6 +42690,46 @@
     "director_collections": [],
     "title_en": "Othello",
     "kinolights_id": 14337
+  },
+  {
+    "tmdb_id": 50030,
+    "id": "50030",
+    "imdb_id": "tt0042906",
+    "title": "요정의 춤",
+    "original_title": "La Ronde",
+    "title_en": "La Ronde",
+    "release_year": 1950,
+    "directors": [
+      "Max Ophüls"
+    ],
+    "directors_en": [
+      "Max Ophüls"
+    ],
+    "poster_path": "/apOi5LddTtI2EPhLQjzIGsGoEqZ.jpg",
+    "backdrop_path": "/2zOnLOEn9AsK2bT0pkf1QeJWZon.jpg",
+    "overview": "1900년 빈, 매춘부 리오카디는 젊은 군인 프란츠를 사랑하고 있다. 그녀는 그를 억지로 유혹하려고 하지만, 정작 프란츠는 가련한 하녀 마리를 속여 순결을 빼앗는다. 한편 하녀의 젊은 주인 알프레드는 바람둥이 소설가로 먼저 그녀를 상대로 연애방법을 시험해 본 후, 상류층 유부녀 엠마를 유혹하는데 성공하는데...",
+    "runtime": 95,
+    "countries": [
+      "France"
+    ],
+    "genres": [
+      "로맨스",
+      "코미디",
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1952,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 7.4,
+    "imdb_votes": 6628,
+    "kinolights_id": 63898
   },
   {
     "tmdb_id": 56719,
@@ -41386,6 +43034,12 @@
         "ceremony_year": 1951,
         "category": "최우수 작품상",
         "tier": "grand"
+      },
+      {
+        "festival": "bafta",
+        "ceremony_year": 1951,
+        "category": "최우수 작품상",
+        "tier": "grand"
       }
     ],
     "lists": [],
@@ -41556,6 +43210,44 @@
     "kinolights_id": 44099
   },
   {
+    "tmdb_id": 5156,
+    "id": "5156",
+    "imdb_id": "tt0040522",
+    "title": "자전거 도둑",
+    "original_title": "Ladri di biciclette",
+    "title_en": "Bicycle Thieves",
+    "release_year": 1948,
+    "directors": [
+      "비토리오 데 시카"
+    ],
+    "directors_en": [
+      "Vittorio De Sica"
+    ],
+    "poster_path": "/6o83cFToNeEp4MdXPXqooW0zSGD.jpg",
+    "backdrop_path": "/kTUUiKGKrdRhJsCcYT3Ivtfuuzh.jpg",
+    "overview": "전쟁이 끝난 로마에서 일자리를 구하지 못하던 안토니오는 마침내 거리의 포스터를 붙이는 일을 얻게 된다. 반드시 자전거가 있어야 한다는 조건에 아내는 집안의 침대 시트를 맡기고 전당포에 잡혀 있던 자전거를 되찾아준다. 이제 가족을 먹여 살릴 수 있다는 기대도 잠시, 첫 출근 날 일을 하던 사이 누군가 자전거를 훔쳐 달아난다. 경찰의 도움만 기다릴 수 없는 안토니오는 어린 아들 브루노와 함께 시장과 거리 곳곳을 뒤지기 시작한다. 수많은 자전거와 무심한 사람들 사이에서 단서를 좇을수록 시간은 줄고, 아버지는 일자리까지 잃을지 모른다는 공포에 쫓긴다. 아들의 눈앞에서 어떻게든 가족의 내일을 되찾으려는 그는, 하루의 끝이 다가올수록 가난이 몰아붙이는 선택의 무게를 느낀다.",
+    "runtime": 89,
+    "countries": [
+      "Italy"
+    ],
+    "genres": [
+      "드라마"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1950,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "director_collections": [],
+    "imdb_rating": 8.2,
+    "imdb_votes": 194749,
+    "kinolights_id": 49307
+  },
+  {
     "tmdb_id": 132332,
     "id": "132332",
     "title": "마농",
@@ -41632,6 +43324,52 @@
     "kinolights_id": 12423
   },
   {
+    "tmdb_id": 887,
+    "id": "887",
+    "title": "우리 생애 최고의 해",
+    "original_title": "The Best Years of Our Lives",
+    "release_year": 1946,
+    "directors": [
+      "윌리엄 와일러"
+    ],
+    "directors_en": [
+      "William Wyler"
+    ],
+    "poster_path": "/gd5EoAU4MM57sW3vlWxJ0NMM8cV.jpg",
+    "backdrop_path": "/n0og4mDtl08x9RLTWXt8zUKpqXQ.jpg",
+    "overview": "제2차 세계대전이 끝나고 고향 분 시티로 향하는 비행기에서 세 명의 귀환 군인이 만난다. 폭격수로 활약했던 프레드는 전쟁 전 약국 판매원이었고, 서둘러 결혼한 아내 마리가 그를 기다리고 있다. 육군 부사관 앨은 은행 간부로 아내 밀리와 딸 페기, 아들 롭이 있는 안락한 집으로 돌아가고, 해군 출신 호머는 전쟁에서 두 손을 잃은 채 결혼을 약속한 이웃 연인 윌마에게 돌아간다. 꿈에 그리던 귀향이지만 세 사람은 저마다 일상에 다시 적응하는 일에 어려움을 겪는다. 호머는 자신을 동정 어린 눈으로 바라보는 가족과 윌마를 피하고, 앨은 술에 기대며, 프레드는 전쟁의 악몽과 일자리 문제에 시달린다.",
+    "runtime": 171,
+    "countries": [
+      "United States"
+    ],
+    "genres": [
+      "드라마",
+      "로맨스",
+      "전쟁"
+    ],
+    "awards": [
+      {
+        "festival": "bafta",
+        "ceremony_year": 1949,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "oscars",
+        "ceremony_year": 1947,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      }
+    ],
+    "lists": [],
+    "imdb_id": "tt0036868",
+    "imdb_rating": 8.1,
+    "imdb_votes": 77861,
+    "director_collections": [],
+    "title_en": "The Best Years of Our Lives",
+    "kinolights_id": 36845
+  },
+  {
     "tmdb_id": 1092,
     "id": "1092",
     "title": "제3의 사나이",
@@ -41696,6 +43434,12 @@
     "awards": [
       {
         "festival": "oscars",
+        "ceremony_year": 1949,
+        "category": "최우수 작품상",
+        "tier": "grand"
+      },
+      {
+        "festival": "bafta",
         "ceremony_year": 1949,
         "category": "최우수 작품상",
         "tier": "grand"
@@ -41877,46 +43621,6 @@
     "imdb_rating": 7.2,
     "imdb_votes": 11145,
     "kinolights_id": 1090
-  },
-  {
-    "tmdb_id": 887,
-    "id": "887",
-    "title": "우리 생애 최고의 해",
-    "original_title": "The Best Years of Our Lives",
-    "release_year": 1946,
-    "directors": [
-      "윌리엄 와일러"
-    ],
-    "directors_en": [
-      "William Wyler"
-    ],
-    "poster_path": "/gd5EoAU4MM57sW3vlWxJ0NMM8cV.jpg",
-    "backdrop_path": "/n0og4mDtl08x9RLTWXt8zUKpqXQ.jpg",
-    "overview": "제2차 세계대전이 끝나고 고향 분 시티로 향하는 비행기에서 세 명의 귀환 군인이 만난다. 폭격수로 활약했던 프레드는 전쟁 전 약국 판매원이었고, 서둘러 결혼한 아내 마리가 그를 기다리고 있다. 육군 부사관 앨은 은행 간부로 아내 밀리와 딸 페기, 아들 롭이 있는 안락한 집으로 돌아가고, 해군 출신 호머는 전쟁에서 두 손을 잃은 채 결혼을 약속한 이웃 연인 윌마에게 돌아간다. 꿈에 그리던 귀향이지만 세 사람은 저마다 일상에 다시 적응하는 일에 어려움을 겪는다. 호머는 자신을 동정 어린 눈으로 바라보는 가족과 윌마를 피하고, 앨은 술에 기대며, 프레드는 전쟁의 악몽과 일자리 문제에 시달린다.",
-    "runtime": 171,
-    "countries": [
-      "United States"
-    ],
-    "genres": [
-      "드라마",
-      "로맨스",
-      "전쟁"
-    ],
-    "awards": [
-      {
-        "festival": "oscars",
-        "ceremony_year": 1947,
-        "category": "최우수 작품상",
-        "tier": "grand"
-      }
-    ],
-    "lists": [],
-    "imdb_id": "tt0036868",
-    "imdb_rating": 8.1,
-    "imdb_votes": 77861,
-    "director_collections": [],
-    "title_en": "The Best Years of Our Lives",
-    "kinolights_id": 36845
   },
   {
     "tmdb_id": 43176,
