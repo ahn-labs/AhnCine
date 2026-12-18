@@ -112,6 +112,8 @@ export function App() {
     saveTmdbCredential,
     plexConfig,
     savePlexConfig,
+    visibleFilters,
+    saveVisibleFilters,
     addCatalogMovie,
     deleteCatalogMovie,
     restoreCatalogMovie,
@@ -346,6 +348,7 @@ export function App() {
         availableFestivals={availableFestivals}
         availableLists={availableLists}
         availableDirectors={availableDirectors}
+        visibleFilters={visibleFilters}
         collectionCounts={collectionCounts}
         selectedCollection={selectedCollection}
         onCollectionChange={handleCollectionChange}
@@ -478,6 +481,8 @@ export function App() {
         onSaveTmdbCredential={saveTmdbCredential}
         plexConfig={plexConfig}
         onSavePlexConfig={savePlexConfig}
+        visibleFilters={visibleFilters}
+        onSaveVisibleFilters={saveVisibleFilters}
         watchedMap={watchedMap}
         onSyncWatchedFromPlex={markMoviesWatchedBatch}
         onAddMovie={addCatalogMovie}

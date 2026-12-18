@@ -9,13 +9,15 @@ import {
   RotateCcw,
   Search,
   ShieldCheck,
+  SlidersHorizontal,
   Trash2,
   Trophy,
   Tv,
   X,
 } from 'lucide-react';
-import { DIRECTORS_META } from '../data/directors';
+import { DIRECTOR_ORDER, DIRECTORS_META } from '../data/directors';
 import { FESTIVAL_ORDER, FESTIVALS } from '../data/festivals';
+import { CURATED_LISTS, LIST_ORDER } from '../data/lists';
 import type {
   AwardRecord,
   FestivalId,
@@ -23,9 +25,11 @@ import type {
   MovieEntry,
   WatchedMap,
 } from '../types/movie';
-import type {
-  CustomCatalogRecord,
-  DeletedCatalogRecord,
+import {
+  DEFAULT_VISIBLE_FILTERS,
+  type CustomCatalogRecord,
+  type DeletedCatalogRecord,
+  type QuickFilterId,
 } from '../hooks/useCatalogMovies';
 import { getPosterUrl } from '../utils/poster';
 import { fetchPlexWatchedUpdates, type PlexConfig } from '../utils/plexClient';
@@ -57,6 +61,8 @@ interface AdminModalProps {
   onSaveTmdbCredential: (credential: string) => Promise<void>;
   plexConfig: PlexConfig;
   onSavePlexConfig: (url: string, token: string) => Promise<void>;
+  visibleFilters: QuickFilterId[];
+  onSaveVisibleFilters: (next: QuickFilterId[]) => Promise<void>;
   watchedMap: WatchedMap;
   onSyncWatchedFromPlex: (
     updates: Array<{ key: string; watchedAt: string }>
@@ -82,6 +88,8 @@ export function AdminModal({
   onSaveTmdbCredential,
   plexConfig,
   onSavePlexConfig,
+  visibleFilters,
+  onSaveVisibleFilters,
   watchedMap,
   onSyncWatchedFromPlex,
   onAddMovie,
@@ -111,6 +119,10 @@ export function AdminModal({
   const [syncingPlex, setSyncingPlex] = useState(false);
   const [plexSyncSummary, setPlexSyncSummary] = useState<string | null>(null);
 
+  const [showFiltersForm, setShowFiltersForm] = useState(false);
+  const [filterDraft, setFilterDraft] = useState<QuickFilterId[]>(visibleFilters);
+  const [savingFilters, setSavingFilters] = useState(false);
+
   // Reset search results & transient form state whenever entering/leaving the modal
   useEffect(() => {
     if (!isOpen) {
@@ -122,6 +134,7 @@ export function AdminModal({
       setTmdbHits([]);
       setError(null);
       setPlexSyncSummary(null);
+      setShowFiltersForm(false);
       return;
     }
 
@@ -131,12 +144,13 @@ export function AdminModal({
     setShowPlexForm(!plexConfig.token);
     setPlexUrlInput(plexConfig.url);
     setPlexTokenInput('');
+    setFilterDraft(visibleFilters);
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [isOpen, onClose, tmdbCredential, plexConfig.token, plexConfig.url]);
+  }, [isOpen, onClose, tmdbCredential, plexConfig.token, plexConfig.url, visibleFilters]);
 
   if (!isOpen) return null;
 
@@ -163,6 +177,26 @@ export function AdminModal({
       setError(err instanceof Error ? err.message : 'TMDB 키 저장 실패');
     } finally {
       setSavingKey(false);
+    }
+  };
+
+  const toggleDraftFilter = (id: QuickFilterId) => {
+    setFilterDraft((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+    );
+  };
+
+  const handleSaveVisibleFilters = async () => {
+    setSavingFilters(true);
+    setError(null);
+    try {
+      await onSaveVisibleFilters(filterDraft);
+      setShowFiltersForm(false);
+      onToast('메인 화면 개별 필터가 저장되었습니다.');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '개별 필터 저장 실패');
+    } finally {
+      setSavingFilters(false);
     }
   };
 
@@ -525,6 +559,134 @@ export function AdminModal({
                   </button>
                 </div>
               </form>
+            )}
+          </div>
+
+          {/* Visible Quick Filters Config */}
+          <div className="rounded-xl border border-neutral-200 bg-neutral-50 p-3 dark:border-neutral-800 dark:bg-neutral-900/50">
+            <div className="flex items-center justify-between gap-2 text-xs">
+              <span className="inline-flex items-center gap-1.5 font-medium text-neutral-700 dark:text-neutral-300">
+                <SlidersHorizontal className="h-3.5 w-3.5 text-cyan-600 dark:text-cyan-400" />
+                <span>
+                  메인 화면 개별 필터:{' '}
+                  <strong className="text-neutral-900 dark:text-neutral-100">
+                    {visibleFilters.length}개
+                  </strong>{' '}
+                  표시 중
+                </span>
+              </span>
+              <button
+                type="button"
+                onClick={() => setShowFiltersForm((prev) => !prev)}
+                className="text-[11px] font-medium text-neutral-500 underline hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white"
+              >
+                {showFiltersForm ? '접기' : '필터 설정'}
+              </button>
+            </div>
+
+            {showFiltersForm && (
+              <div className="mt-3 space-y-3 border-t border-neutral-200 pt-2.5 dark:border-neutral-800">
+                <p className="text-[11px] text-neutral-500 dark:text-neutral-400">
+                  필터 선택창과는 별개로 메인 화면에 버튼으로 바로 표시할 필터를 선택하세요.
+                </p>
+
+                <div>
+                  <p className="mb-1.5 text-[11px] font-semibold text-neutral-600 dark:text-neutral-300">
+                    영화제
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {FESTIVAL_ORDER.map((fid) => {
+                      const active = filterDraft.includes(fid);
+                      return (
+                        <button
+                          key={fid}
+                          type="button"
+                          onClick={() => toggleDraftFilter(fid)}
+                          className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition ${
+                            active
+                              ? FESTIVALS[fid].badgeClass
+                              : 'border-neutral-200 bg-white text-neutral-500 hover:text-neutral-900 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-200'
+                          }`}
+                        >
+                          {active && <Check className="h-3 w-3" />}
+                          <span>{FESTIVALS[fid].shortName}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div>
+                  <p className="mb-1.5 text-[11px] font-semibold text-neutral-600 dark:text-neutral-300">
+                    추천목록
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {LIST_ORDER.map((lid) => {
+                      const active = filterDraft.includes(lid);
+                      return (
+                        <button
+                          key={lid}
+                          type="button"
+                          onClick={() => toggleDraftFilter(lid)}
+                          className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition ${
+                            active
+                              ? CURATED_LISTS[lid].badgeClass
+                              : 'border-neutral-200 bg-white text-neutral-500 hover:text-neutral-900 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-200'
+                          }`}
+                        >
+                          {active && <Check className="h-3 w-3" />}
+                          <span>{CURATED_LISTS[lid].shortName}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div>
+                  <p className="mb-1.5 text-[11px] font-semibold text-neutral-600 dark:text-neutral-300">
+                    감독
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {DIRECTOR_ORDER.map((did) => {
+                      const active = filterDraft.includes(did);
+                      return (
+                        <button
+                          key={did}
+                          type="button"
+                          onClick={() => toggleDraftFilter(did)}
+                          className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition ${
+                            active
+                              ? 'border-emerald-400 bg-emerald-50 text-emerald-800 dark:border-emerald-400/60 dark:bg-emerald-500/20 dark:text-emerald-200'
+                              : 'border-neutral-200 bg-white text-neutral-500 hover:text-neutral-900 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-200'
+                          }`}
+                        >
+                          {active && <Check className="h-3 w-3" />}
+                          <span>{DIRECTORS_META[did].name}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-between gap-2 pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setFilterDraft([...DEFAULT_VISIBLE_FILTERS])}
+                    className="inline-flex items-center gap-1 rounded-lg border border-neutral-200 bg-white px-2.5 py-1.5 text-[11px] font-medium text-neutral-600 transition hover:bg-neutral-100 hover:text-neutral-900 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-300 dark:hover:bg-neutral-800"
+                  >
+                    <RotateCcw className="h-3 w-3" />
+                    <span>기본값 복원</span>
+                  </button>
+                  <button
+                    type="button"
+                    disabled={savingFilters}
+                    onClick={handleSaveVisibleFilters}
+                    className="rounded-lg bg-amber-400 px-3 py-1.5 text-xs font-semibold text-neutral-950 hover:bg-amber-300 disabled:opacity-50"
+                  >
+                    {savingFilters ? '저장 중' : '필터 설정 저장'}
+                  </button>
+                </div>
+              </div>
             )}
           </div>
 

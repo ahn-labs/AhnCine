@@ -9,8 +9,12 @@ import {
   serverTimestamp,
   setDoc,
 } from 'firebase/firestore';
+import { DIRECTOR_ORDER } from '../data/directors';
+import { FESTIVAL_ORDER } from '../data/festivals';
+import { LIST_ORDER } from '../data/lists';
 import type {
   AwardRecord,
+  CollectionFilter,
   DirectorId,
   ListRecord,
   MovieEntry,
@@ -19,6 +23,54 @@ import { formatFirebaseError, getFirestoreInstance } from '../utils/firebase';
 import type { PlexConfig } from '../utils/plexClient';
 
 const ADMIN_EMAIL = 'zeal4gsm@gmail.com';
+const VISIBLE_FILTERS_STORAGE_KEY = 'ahncine:visible-filters:v1';
+
+export type QuickFilterId = Exclude<CollectionFilter, 'all'>;
+
+export const DEFAULT_VISIBLE_FILTERS: QuickFilterId[] = [
+  'oscars',
+  'cannes',
+  'venice',
+  'berlin',
+  'bbc_21c',
+  'kofa_100',
+  'ldj_5star',
+];
+
+const VALID_QUICK_FILTER_SET = new Set<string>([
+  ...FESTIVAL_ORDER,
+  ...LIST_ORDER,
+  ...DIRECTOR_ORDER,
+]);
+
+function normalizeVisibleFilters(raw: unknown): QuickFilterId[] {
+  if (!Array.isArray(raw)) return DEFAULT_VISIBLE_FILTERS;
+  const seen = new Set<QuickFilterId>();
+  for (const item of raw) {
+    if (typeof item === 'string' && VALID_QUICK_FILTER_SET.has(item)) {
+      seen.add(item as QuickFilterId);
+    }
+  }
+  return Array.from(seen);
+}
+
+function loadLocalVisibleFilters(): QuickFilterId[] {
+  try {
+    const raw = localStorage.getItem(VISIBLE_FILTERS_STORAGE_KEY);
+    if (!raw) return DEFAULT_VISIBLE_FILTERS;
+    return normalizeVisibleFilters(JSON.parse(raw));
+  } catch {
+    return DEFAULT_VISIBLE_FILTERS;
+  }
+}
+
+function persistLocalVisibleFilters(filters: QuickFilterId[]): void {
+  try {
+    localStorage.setItem(VISIBLE_FILTERS_STORAGE_KEY, JSON.stringify(filters));
+  } catch {
+    // Ignore storage errors
+  }
+}
 
 export interface CustomCatalogRecord extends MovieEntry {
   updatedAt?: unknown;
@@ -91,6 +143,9 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
   const [isAdminDoc, setIsAdminDoc] = useState(false);
   const [tmdbCredential, setTmdbCredential] = useState('');
   const [plexConfig, setPlexConfig] = useState<PlexConfig>({ url: '', token: '' });
+  const [visibleFilters, setVisibleFilters] = useState<QuickFilterId[]>(() =>
+    loadLocalVisibleFilters()
+  );
 
   const isEmailAdmin =
     Boolean(firebaseUser?.email) && firebaseUser!.email!.toLowerCase() === ADMIN_EMAIL;
@@ -140,6 +195,28 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
           });
         });
         setDeletedRecords(items);
+      },
+      () => {
+        // Ignore read errors if Firestore rules haven't been published yet
+      }
+    );
+  }, [firebaseUser]);
+
+  // Subscribe to public Firestore catalog_config/filters for visible quick filters
+  useEffect(() => {
+    const db = getFirestoreInstance();
+    if (!db) return;
+
+    return onSnapshot(
+      doc(db, 'catalog_config', 'filters'),
+      (snap) => {
+        if (!snap.exists()) return;
+        const data = snap.data();
+        if (Array.isArray(data?.visibleFilters)) {
+          const normalized = normalizeVisibleFilters(data.visibleFilters);
+          setVisibleFilters(normalized);
+          persistLocalVisibleFilters(normalized);
+        }
       },
       () => {
         // Ignore read errors if Firestore rules haven't been published yet
@@ -328,6 +405,25 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     }
   }, []);
 
+  const saveVisibleFilters = useCallback(async (next: QuickFilterId[]) => {
+    const normalized = normalizeVisibleFilters(next);
+    setVisibleFilters(normalized);
+    persistLocalVisibleFilters(normalized);
+
+    const db = getFirestoreInstance();
+    if (!db) return;
+
+    try {
+      await setDoc(
+        doc(db, 'catalog_config', 'filters'),
+        { visibleFilters: normalized, updatedAt: serverTimestamp() },
+        { merge: true }
+      );
+    } catch (err) {
+      throw new Error(formatFirebaseError(err));
+    }
+  }, []);
+
   const addCatalogMovie = useCallback(
     async (
       entry: MovieEntry,
@@ -451,6 +547,8 @@ export function useCatalogMovies(baseMovies: MovieEntry[], firebaseUser: User | 
     saveTmdbCredential,
     plexConfig,
     savePlexConfig,
+    visibleFilters,
+    saveVisibleFilters,
     addCatalogMovie,
     deleteCatalogMovie,
     restoreCatalogMovie,
