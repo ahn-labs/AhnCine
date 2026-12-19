@@ -10,6 +10,11 @@
     color-scheme: dark;
   }
 
+  html,
+  body {
+    overscroll-behavior-y: none;
+  }
+
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Pretendard Variable", "Pretendard",
       "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;

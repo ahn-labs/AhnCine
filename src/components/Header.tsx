@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useState, type RefObject } from 'react';
 import {
   Cloud,
   CloudOff,
@@ -21,6 +21,7 @@ interface HeaderProps {
   onOpenAdmin: () => void;
   theme: 'dark' | 'light';
   onToggleTheme: () => void;
+  scrollContainerRef: RefObject<HTMLDivElement | null>;
 }
 
 export function Header({
@@ -35,52 +36,27 @@ export function Header({
   onOpenAdmin,
   theme,
   onToggleTheme,
+  scrollContainerRef,
 }: HeaderProps) {
-  const headerRef = useRef<HTMLElement>(null);
-  const [expandedHeight, setExpandedHeight] = useState<number | null>(null);
   const [isScrolled, setIsScrolled] = useState(false);
 
-  // Measure the expanded header height before compression so the document flow spacer
-  // keeps a constant height and never shifts scrollY or triggers sticky height oscillation.
-  useLayoutEffect(() => {
-    const el = headerRef.current;
-    if (!el) return;
-    setExpandedHeight(el.offsetHeight);
-  }, []);
-
   useEffect(() => {
-    const el = headerRef.current;
+    const el = scrollContainerRef.current;
     if (!el) return;
 
-    const updateHeight = () => {
-      if (!isScrolled || window.innerWidth >= 640) {
-        setExpandedHeight(el.offsetHeight);
-      }
-    };
-
-    const observer =
-      typeof ResizeObserver !== 'undefined' ? new ResizeObserver(updateHeight) : null;
-    observer?.observe(el);
-    window.addEventListener('resize', updateHeight, { passive: true });
-    return () => {
-      observer?.disconnect();
-      window.removeEventListener('resize', updateHeight);
-    };
-  }, [isScrolled]);
-
-  useEffect(() => {
     const onScroll = () => {
-      const y = window.scrollY;
+      const y = el.scrollTop;
+      const maxScroll = el.scrollHeight - el.clientHeight;
       setIsScrolled((prev) => {
-        if (!prev && y > 60) return true;
-        if (prev && y < 50) return false;
+        if (!prev && y > 60 && maxScroll > 180) return true;
+        if (prev && y < 16) return false;
         return prev;
       });
     };
     onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+    el.addEventListener('scroll', onScroll, { passive: true });
+    return () => el.removeEventListener('scroll', onScroll);
+  }, [scrollContainerRef]);
 
   const overallPercent =
     totalCount > 0 ? Math.round((watchedCount / totalCount) * 100) : 0;
@@ -95,19 +71,7 @@ export function Header({
     'inline-flex items-center gap-1 rounded-md border border-neutral-200 bg-neutral-100 px-1.5 py-1 text-[10px] font-medium text-neutral-700 transition hover:border-neutral-300 hover:bg-neutral-200/70 hover:text-neutral-950 sm:px-2 sm:py-1 sm:text-[11px] dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:bg-neutral-800 dark:hover:text-white';
 
   return (
-    <div
-      style={
-        expandedHeight !== null
-          ? { height: expandedHeight, overflowAnchor: 'none' }
-          : { overflowAnchor: 'none' }
-      }
-    >
-      <header
-        ref={headerRef}
-        className={`${
-          expandedHeight !== null ? 'fixed top-0 right-0 left-0' : 'sticky top-0'
-        } z-30 border-b border-neutral-200 bg-white/95 backdrop-blur-md transition-[padding] duration-200 dark:border-neutral-800/80 dark:bg-neutral-950/95`}
-      >
+    <header className="z-30 shrink-0 border-b border-neutral-200 bg-white/95 backdrop-blur-md transition-[padding] duration-200 dark:border-neutral-800/80 dark:bg-neutral-950/95">
       <div
         className={`mx-auto flex max-w-7xl flex-col px-3 transition-all duration-200 sm:gap-2.5 sm:px-6 sm:py-3.5 ${
           isScrolled ? 'gap-1 py-1.5' : 'gap-2 py-2.5'
@@ -243,6 +207,5 @@ export function Header({
         </div>
       </div>
     </header>
-    </div>
   );
 }

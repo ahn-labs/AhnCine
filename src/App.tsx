@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Film, Info, X } from 'lucide-react';
 import { DIRECTOR_ORDER, DIRECTORS_META } from './data/directors';
 import { FESTIVAL_ORDER, FESTIVALS } from './data/festivals';
@@ -86,6 +86,7 @@ export function App() {
   const [syncModalOpen, setSyncModalOpen] = useState(false);
   const [adminModalOpen, setAdminModalOpen] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   const {
     watchedMap,
@@ -327,7 +328,7 @@ export function App() {
   }, [moviesData, selectedMovieId]);
 
   return (
-    <div className="min-h-screen bg-neutral-50 text-neutral-900 transition-colors dark:bg-neutral-950 dark:text-neutral-100">
+    <div className="flex h-dvh flex-col overflow-hidden bg-neutral-50 text-neutral-900 transition-colors dark:bg-neutral-950 dark:text-neutral-100">
       <Header
         totalCount={moviesData.length}
         watchedCount={totalWatchedCount}
@@ -340,9 +341,14 @@ export function App() {
         onOpenAdmin={() => setAdminModalOpen(true)}
         theme={theme}
         onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+        scrollContainerRef={scrollContainerRef}
       />
 
-      <FilterBar
+      <div
+        ref={scrollContainerRef}
+        className="min-h-0 flex-1 overflow-y-auto overscroll-y-none"
+      >
+        <FilterBar
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         availableFestivals={availableFestivals}
@@ -447,6 +453,7 @@ export function App() {
           {' · '}IMDb ratings via official IMDb datasets.
         </p>
       </footer>
+      </div>
 
       <MovieModal
         movie={selectedMovie}
