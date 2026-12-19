@@ -73,3 +73,33 @@
 .progress-sheen {
   animation: progress-sheen 2.4s ease-in-out infinite;
 }
+
+@keyframes progress-twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: translateY(-50%) scale(0.7);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.25);
+  }
+}
+
+@keyframes progress-gold-glow {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.18);
+  }
+}
+
+.progress-twinkle {
+  animation: progress-twinkle 1.6s ease-in-out infinite;
+}
+
+.progress-gold-glow {
+  animation: progress-gold-glow 2s ease-in-out infinite;
+}
