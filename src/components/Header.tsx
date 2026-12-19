@@ -72,7 +72,7 @@ export function Header({
       : activePercent >= 70
         ? 'bg-gradient-to-r from-slate-400 via-zinc-200 to-slate-300 shadow-[0_0_8px_rgba(148,163,184,0.65)] dark:from-slate-400 dark:via-slate-100 dark:to-slate-300 dark:shadow-[0_0_8px_rgba(226,232,240,0.55)]'
         : activePercent >= 30
-          ? 'bg-gradient-to-r from-amber-700 via-orange-600 to-amber-500 shadow-[0_0_8px_rgba(217,119,6,0.55)] dark:from-amber-700 dark:via-orange-500 dark:to-amber-400 dark:shadow-[0_0_8px_rgba(245,158,11,0.5)]'
+          ? 'bg-gradient-to-r from-rose-500 via-pink-300 to-rose-400 shadow-[0_0_8px_rgba(244,63,94,0.5)] dark:from-rose-400 dark:via-pink-200 dark:to-rose-300 dark:shadow-[0_0_8px_rgba(251,113,133,0.55)]'
           : 'bg-slate-400 dark:bg-slate-500';
 
   const compactBtnClass =
@@ -194,10 +194,10 @@ export function Header({
                     className={`relative h-full overflow-hidden rounded-full transition-all duration-300 ${progressBarClass}`}
                     style={{ width: `${activePercent}%` }}
                   >
-                    {activePercent > 0 && (
+                    {activePercent >= 30 && (
                       <span
                         aria-hidden="true"
-                        className="progress-sheen pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/55 to-transparent dark:via-white/45"
+                        className="progress-sheen pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/90 to-transparent"
                       />
                     )}
                   </div>
@@ -217,10 +217,10 @@ export function Header({
                 className={`relative h-full overflow-hidden rounded-full transition-all duration-300 ${progressBarClass}`}
                 style={{ width: `${activePercent}%` }}
               >
-                {activePercent > 0 && (
+                {activePercent >= 30 && (
                   <span
                     aria-hidden="true"
-                    className="progress-sheen pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/55 to-transparent dark:via-white/45"
+                    className="progress-sheen pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/90 to-transparent"
                   />
                 )}
               </div>
