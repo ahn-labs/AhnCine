@@ -65,8 +65,9 @@
   0% {
     transform: translateX(-120%);
   }
+  62%,
   100% {
-    transform: translateX(260%);
+    transform: translateX(220%);
   }
 }
 
@@ -74,32 +75,58 @@
   animation: progress-sheen 2.4s ease-in-out infinite;
 }
 
-@keyframes progress-twinkle {
+@keyframes progress-tip-glow {
   0%,
-  100% {
-    opacity: 0.15;
-    transform: translateY(-50%) scale(0.7);
+  46% {
+    opacity: 0.2;
+    transform: translate(35%, -50%) scale(0.75);
   }
-  50% {
+  58% {
     opacity: 1;
-    transform: translateY(-50%) scale(1.25);
+    transform: translate(35%, -50%) scale(1.45);
+  }
+  78% {
+    opacity: 0.72;
+    transform: translate(35%, -50%) scale(1.1);
+  }
+  100% {
+    opacity: 0.2;
+    transform: translate(35%, -50%) scale(0.75);
   }
 }
 
-@keyframes progress-gold-glow {
+.progress-tip-glow {
+  animation: progress-tip-glow 2.4s ease-out infinite;
+}
+
+@keyframes progress-complete-flash {
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.progress-complete-flash {
+  animation: progress-complete-flash 0.7s ease-out forwards;
+}
+
+@keyframes progress-gold-pulse {
   0%,
   100% {
     filter: brightness(1);
+    box-shadow: 0 0 10px rgba(251, 191, 36, 0.7);
   }
   50% {
-    filter: brightness(1.18);
+    filter: brightness(1.24);
+    box-shadow: 0 0 16px rgba(253, 224, 71, 0.95);
   }
 }
 
-.progress-twinkle {
-  animation: progress-twinkle 1.6s ease-in-out infinite;
-}
-
-.progress-gold-glow {
-  animation: progress-gold-glow 2s ease-in-out infinite;
+.progress-gold-pulse {
+  animation: progress-gold-pulse 1.8s ease-in-out infinite;
 }

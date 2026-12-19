@@ -70,7 +70,7 @@ export function Header({
   const progressBarClass =
     activePercent >= 90
       ? `bg-gradient-to-r from-amber-500 via-yellow-300 to-amber-400 shadow-[0_0_10px_rgba(251,191,36,0.75)] dark:from-amber-400 dark:via-yellow-200 dark:to-amber-400 dark:shadow-[0_0_10px_rgba(253,224,71,0.65)] ${
-          isComplete ? 'progress-gold-glow' : ''
+          isComplete ? 'progress-gold-pulse' : ''
         }`
       : activePercent >= 60
         ? 'bg-gradient-to-r from-slate-400 via-zinc-200 to-slate-300 shadow-[0_0_8px_rgba(148,163,184,0.65)] dark:from-slate-400 dark:via-slate-100 dark:to-slate-300 dark:shadow-[0_0_8px_rgba(226,232,240,0.55)]'
@@ -80,31 +80,29 @@ export function Header({
 
   const renderProgressFill = () => (
     <div
-      className={`relative h-full overflow-hidden rounded-full transition-all duration-300 ${progressBarClass}`}
+      className={`relative h-full rounded-full transition-all duration-300 ${progressBarClass}`}
       style={{ width: `${activePercent}%` }}
     >
       {isComplete ? (
-        <>
-          {[
-            { left: '16%', delay: '0s' },
-            { left: '38%', delay: '0.4s' },
-            { left: '64%', delay: '0.8s' },
-            { left: '86%', delay: '1.2s' },
-          ].map((spark) => (
-            <span
-              key={spark.left}
-              aria-hidden="true"
-              style={{ left: spark.left, animationDelay: spark.delay }}
-              className="progress-twinkle pointer-events-none absolute top-1/2 h-1.5 w-1.5 rounded-full bg-white shadow-[0_0_6px_2px_rgba(255,255,255,0.95)]"
-            />
-          ))}
-        </>
+        <span
+          key="complete-flash"
+          aria-hidden="true"
+          className="progress-complete-flash pointer-events-none absolute inset-0 rounded-full bg-white"
+        />
       ) : (
         activePercent >= 30 && (
-          <span
-            aria-hidden="true"
-            className="progress-sheen pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/90 to-transparent"
-          />
+          <>
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 overflow-hidden rounded-full"
+            >
+              <span className="progress-sheen absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/90 to-transparent" />
+            </span>
+            <span
+              aria-hidden="true"
+              className="progress-tip-glow pointer-events-none absolute top-1/2 right-0 h-2 w-2 rounded-full bg-white shadow-[0_0_8px_2px_rgba(255,255,255,0.95)]"
+            />
+          </>
         )
       )}
     </div>
