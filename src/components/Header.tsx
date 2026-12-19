@@ -66,6 +66,14 @@ export function Header({
   const activeCount = isFiltered ? filteredWatched : watchedCount;
   const activeTotal = isFiltered ? filteredTotal : totalCount;
   const activePercent = isFiltered ? filteredPercent : overallPercent;
+  const progressBarClass =
+    activePercent >= 100
+      ? 'bg-gradient-to-r from-amber-500 via-yellow-300 to-amber-400 shadow-[0_0_10px_rgba(251,191,36,0.75)] dark:from-amber-400 dark:via-yellow-200 dark:to-amber-400 dark:shadow-[0_0_10px_rgba(253,224,71,0.65)]'
+      : activePercent >= 70
+        ? 'bg-gradient-to-r from-slate-400 via-zinc-200 to-slate-300 shadow-[0_0_8px_rgba(148,163,184,0.65)] dark:from-slate-400 dark:via-slate-100 dark:to-slate-300 dark:shadow-[0_0_8px_rgba(226,232,240,0.55)]'
+        : activePercent >= 30
+          ? 'bg-gradient-to-r from-amber-700 via-orange-600 to-amber-500 shadow-[0_0_8px_rgba(217,119,6,0.55)] dark:from-amber-700 dark:via-orange-500 dark:to-amber-400 dark:shadow-[0_0_8px_rgba(245,158,11,0.5)]'
+          : 'bg-slate-400 dark:bg-slate-500';
 
   const compactBtnClass =
     'inline-flex items-center gap-1 rounded-md border border-neutral-200 bg-neutral-100 px-1.5 py-1 text-[10px] font-medium text-neutral-700 transition hover:border-neutral-300 hover:bg-neutral-200/70 hover:text-neutral-950 sm:px-2 sm:py-1 sm:text-[11px] dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:border-neutral-700 dark:hover:bg-neutral-800 dark:hover:text-white';
@@ -178,12 +186,12 @@ export function Header({
               }`}
             >
               <span className="shrink-0 font-medium text-neutral-600 dark:text-neutral-300">
-                {isFiltered ? '현재 조건 시청률' : '전체 시청률'}
+                {isFiltered ? '현재 조건 관람률' : '전체 관람률'}
               </span>
               {isScrolled && (
-                <div className="h-1 min-w-0 flex-1 overflow-hidden rounded-full bg-neutral-200 sm:hidden dark:bg-neutral-800">
+                <div className="h-1 min-w-0 flex-1 rounded-full bg-neutral-200 sm:hidden dark:bg-neutral-800">
                   <div
-                    className="h-full rounded-full bg-gradient-to-r from-amber-500 to-amber-400 transition-all duration-300 dark:to-amber-300"
+                    className={`h-full rounded-full transition-all duration-300 ${progressBarClass}`}
                     style={{ width: `${activePercent}%` }}
                   />
                 </div>
@@ -194,12 +202,12 @@ export function Header({
               </span>
             </div>
             <div
-              className={`h-1.5 w-full overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-800 ${
+              className={`h-1.5 w-full rounded-full bg-neutral-200 dark:bg-neutral-800 ${
                 isScrolled ? 'hidden sm:block' : 'block'
               }`}
             >
               <div
-                className="h-full rounded-full bg-gradient-to-r from-amber-500 to-amber-400 transition-all duration-300 dark:to-amber-300"
+                className={`h-full rounded-full transition-all duration-300 ${progressBarClass}`}
                 style={{ width: `${activePercent}%` }}
               />
             </div>

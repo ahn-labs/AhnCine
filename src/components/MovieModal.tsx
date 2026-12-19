@@ -276,15 +276,6 @@ export function MovieModal({
           {/* External Discovery Links */}
           <div className="mt-6 flex flex-wrap gap-2 border-t border-neutral-200 pt-5 dark:border-neutral-800">
             <a
-              href={getTmdbMovieUrl(movie.tmdb_id, movie.original_title)}
-              target="_blank"
-              rel="noreferrer"
-              className={externalLinkClass}
-            >
-              <span>TMDB에서 보기</span>
-              <ExternalLink className="h-3.5 w-3.5" />
-            </a>
-            <a
               href={getKinolightsMovieUrl(movie.kinolights_id, movie.title)}
               target="_blank"
               rel="noreferrer"
@@ -294,12 +285,12 @@ export function MovieModal({
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
             <a
-              href={getGoogleSearchUrl(movie.title, movie.release_year)}
+              href={getTmdbMovieUrl(movie.tmdb_id, movie.original_title)}
               target="_blank"
               rel="noreferrer"
               className={externalLinkClass}
             >
-              <span>구글 영화 검색</span>
+              <span>TMDB 정보</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
             <a
@@ -309,6 +300,15 @@ export function MovieModal({
               className={externalLinkClass}
             >
               <span>Blu-ray.com</span>
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+            <a
+              href={getGoogleSearchUrl(movie.title, movie.release_year)}
+              target="_blank"
+              rel="noreferrer"
+              className={externalLinkClass}
+            >
+              <span>구글 영화 검색</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
           </div>

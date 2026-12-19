@@ -184,8 +184,8 @@ export function FilterBar({
       onClick={() => onCollectionChange('all')}
       className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${
         compact
-          ? 'gap-1 px-1.5 py-0.5 text-[10px] leading-tight tracking-tight'
-          : 'gap-1.5 px-3 py-1 text-xs'
+          ? 'px-1.5 py-0.5 text-[10px] leading-tight tracking-tight'
+          : 'px-3 py-1 text-xs'
       } ${
         selectedCollection === 'all'
           ? 'border-amber-400 bg-amber-50 text-amber-900 dark:border-amber-400/60 dark:bg-amber-400/15 dark:text-amber-200'
@@ -193,9 +193,6 @@ export function FilterBar({
       }`}
     >
       <span>전체</span>
-      <span className={`${compact ? 'text-[9px]' : 'text-[10px]'} opacity-70 tabular-nums`}>
-        {totalUniqueCount.toLocaleString()}
-      </span>
     </button>
   );
 
@@ -208,6 +205,12 @@ export function FilterBar({
     const countClass = `${compact ? 'text-[9px]' : 'text-[10px]'} opacity-70 tabular-nums`;
     const inactiveClass =
       'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200';
+    const awardActiveClass =
+      'border-amber-400 bg-amber-50 text-amber-800 dark:border-amber-400/60 dark:bg-amber-400/15 dark:text-amber-200';
+    const listActiveClass =
+      'border-cyan-400 bg-cyan-50 text-cyan-800 dark:border-cyan-400/60 dark:bg-cyan-500/20 dark:text-cyan-200';
+    const directorActiveClass =
+      'border-emerald-400 bg-emerald-50 text-emerald-800 dark:border-emerald-400/60 dark:bg-emerald-500/20 dark:text-emerald-200';
 
     if (id in FESTIVALS) {
       const fid = id as FestivalId;
@@ -218,7 +221,7 @@ export function FilterBar({
           type="button"
           onClick={() => onCollectionChange(active ? 'all' : fid)}
           className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${sizeClass} ${
-            active ? meta.badgeClass : inactiveClass
+            active ? awardActiveClass : inactiveClass
           }`}
         >
           {!compact && <FestivalIcon festival={fid} className="h-3.5 w-3.5 shrink-0" />}
@@ -238,7 +241,7 @@ export function FilterBar({
           onClick={() => onCollectionChange(active ? 'all' : lid)}
           title={meta.description}
           className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${sizeClass} ${
-            active ? meta.badgeClass : inactiveClass
+            active ? listActiveClass : inactiveClass
           }`}
         >
           <span>{meta.shortName}</span>
@@ -255,9 +258,7 @@ export function FilterBar({
         type="button"
         onClick={() => onCollectionChange(active ? 'all' : did)}
         className={`inline-flex shrink-0 items-center rounded-full border font-medium transition ${sizeClass} ${
-          active
-            ? 'border-emerald-400 bg-emerald-50 text-emerald-800 dark:border-emerald-400/60 dark:bg-emerald-500/20 dark:text-emerald-200'
-            : inactiveClass
+          active ? directorActiveClass : inactiveClass
         }`}
       >
         <span>{meta.name}</span>
