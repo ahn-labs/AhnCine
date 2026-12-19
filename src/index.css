@@ -60,3 +60,16 @@
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+@keyframes progress-sheen {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(260%);
+  }
+}
+
+.progress-sheen {
+  animation: progress-sheen 2.4s ease-in-out infinite;
+}

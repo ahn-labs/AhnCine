@@ -191,9 +191,16 @@ export function Header({
               {isScrolled && (
                 <div className="h-1 min-w-0 flex-1 rounded-full bg-neutral-200 sm:hidden dark:bg-neutral-800">
                   <div
-                    className={`h-full rounded-full transition-all duration-300 ${progressBarClass}`}
+                    className={`relative h-full overflow-hidden rounded-full transition-all duration-300 ${progressBarClass}`}
                     style={{ width: `${activePercent}%` }}
-                  />
+                  >
+                    {activePercent > 0 && (
+                      <span
+                        aria-hidden="true"
+                        className="progress-sheen pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/55 to-transparent dark:via-white/45"
+                      />
+                    )}
+                  </div>
                 </div>
               )}
               <span className="shrink-0 tabular-nums text-amber-700 dark:text-amber-300">
@@ -207,9 +214,16 @@ export function Header({
               }`}
             >
               <div
-                className={`h-full rounded-full transition-all duration-300 ${progressBarClass}`}
+                className={`relative h-full overflow-hidden rounded-full transition-all duration-300 ${progressBarClass}`}
                 style={{ width: `${activePercent}%` }}
-              />
+              >
+                {activePercent > 0 && (
+                  <span
+                    aria-hidden="true"
+                    className="progress-sheen pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/55 to-transparent dark:via-white/45"
+                  />
+                )}
+              </div>
             </div>
           </div>
         </div>

@@ -604,7 +604,7 @@ export function AdminModal({
                           onClick={() => toggleDraftFilter(fid)}
                           className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition ${
                             active
-                              ? FESTIVALS[fid].badgeClass
+                              ? 'border-amber-400 bg-amber-50 text-amber-800 dark:border-amber-400/60 dark:bg-amber-400/15 dark:text-amber-200'
                               : 'border-neutral-200 bg-white text-neutral-500 hover:text-neutral-900 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-200'
                           }`}
                         >
@@ -630,7 +630,7 @@ export function AdminModal({
                           onClick={() => toggleDraftFilter(lid)}
                           className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition ${
                             active
-                              ? CURATED_LISTS[lid].badgeClass
+                              ? 'border-cyan-400 bg-cyan-50 text-cyan-800 dark:border-cyan-400/60 dark:bg-cyan-500/20 dark:text-cyan-200'
                               : 'border-neutral-200 bg-white text-neutral-500 hover:text-neutral-900 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-200'
                           }`}
                         >
