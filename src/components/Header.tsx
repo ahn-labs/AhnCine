@@ -100,7 +100,7 @@ export function Header({
             </span>
             <span
               aria-hidden="true"
-              className="progress-tip-glow pointer-events-none absolute top-1/2 right-0 h-2 w-2 rounded-full bg-white shadow-[0_0_8px_2px_rgba(255,255,255,0.95)]"
+              className="progress-tip-glow pointer-events-none absolute top-1/2 right-0 h-1 w-1 rounded-full bg-white/80 shadow-[0_0_4px_1px_rgba(255,255,255,0.65)]"
             />
           </>
         )
